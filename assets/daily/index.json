@@ -27322,6 +27322,700 @@
         "comparisonDate": "2026-11-26",
         "reviewedAt": "2026-11-27T04:38:13+08:00"
       }
+    },
+    {
+      "id": "20261130-100740",
+      "date": "2026-11-30",
+      "time": "10:07:40",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/11/30/20261130-100740/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/11/30/20261130-100740/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1691545,
+          "sha256": "55584b02c80abb0705ca2b9ea21bc9687d31854375720d985f94dbbb9cbb0034",
+          "recordedAt": "2026-11-30T10:09:09+08:00",
+          "generationWindow": {
+            "startedAt": "2026-11-30T10:07:43+08:00",
+            "resultObservedAt": "2026-11-30T10:08:52+08:00"
+          },
+          "sourceFile": "exec-3e35f522-a315-4edc-9295-9eb871bf261f.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "canvasClippingObserved": false,
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-01T04:33:16+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/11/30/20261130-100740/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1742193,
+          "sha256": "8ed37189236d7289da3f29c38044c0e793c2d0d19fc08c5eed54539f20eca7f8",
+          "recordedAt": "2026-11-30T10:10:34+08:00",
+          "generationWindow": {
+            "startedAt": "2026-11-30T10:09:11+08:00",
+            "resultObservedAt": "2026-11-30T10:10:17+08:00"
+          },
+          "sourceFile": "exec-173da2e8-ba0a-432e-8a92-c7843dabb258.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "grid": [
+              4,
+              2
+            ],
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "canvasClippingObserved": false,
+            "requestedCellMarginMet": false,
+            "visibleGridLinesObserved": true,
+            "noVisibleGridRequirementMet": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  21,
+                  29,
+                  36
+                ],
+                [
+                  20,
+                  27,
+                  35
+                ],
+                [
+                  21,
+                  28,
+                  37
+                ],
+                [
+                  18,
+                  24,
+                  31
+                ]
+              ]
+            },
+            "textOrWatermarkObserved": false,
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-01T04:33:16+08:00"
+          }
+        },
+        {
+          "id": "chibi-one-eyed-warden-portrait-v1",
+          "label": "灰发独眼女守望者头像",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "prompt": "Use case: stylized-concept. Asset type: reusable head-and-shoulders character portrait for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi-fantasy art, oversized head and compact approximately two-head-tall character design, broad clean cocoa #654c3f outlines, warm cream #fff7e7, rounded chunky forms, matte hand-painted toy-like 3D volume and restrained broad upper-left highlights. Friendly clearly readable facial features, no realistic adult proportions or gritty dark-metal texture. Honey gold #ffc857 for reward/action fittings; sky cyan #60c9e8 only for a restrained magical energy rim; coral red only for life/danger, mint only healing, lavender only epic rarity, so omit those three from this ordinary portrait. Create ONE requested square PNG 1024x1024, fully opaque quiet uniform cream #fff7e7 background, NOT transparent. A centered head-and-shoulders portrait, slight three-quarter turn, entire head, hair, hood or helmet completely visible. Leave AT LEAST 12 PERCENT EMPTY CANVAS ABOVE the highest headgear or hair, and comfortable side padding. Face should remain in the central 70 percent for later round-avatar cropping; shoulders and upper chest may be naturally cropped by the bottom edge, but do not cut off hair, headgear or the face. No portrait frame, UI border, text, letters, numbers, logos, watermark, scenery, particles or bright magic. This is one character, not a character sheet. A seasoned adult woman warden with warm deep-brown skin, short silver-gray cropped hair visible at the temples, one clearly readable dark-brown LEFT eye and a plain oval COCOA EYEPATCH covering her RIGHT eye, with a narrow cocoa strap. A calm confident closed-mouth smile, thick silver-gray eyebrows, a small rounded nose and two subtle expression creases at the visible eye. No wound, blood or injury scene. She wears a sculpted CREAM HORNLESS HELMET, compact with a smooth center ridge, cocoa padded side inserts and short rounded cheek guards, face open; cream heavy shoulder armor over a cocoa padded collar and one small plain honey-gold sun-shaped clasp. No beard, braids, long hair, weapon or shield. Slight three-quarter turn toward the viewer's left, restrained thin sky-cyan energy rim along the rear helmet edge only. Keep the complete helmet and silver hair separated from the cream background by cocoa outlines. Distinct from both the old curly dark-haired woman warden and the old white-bearded man oathkeeper. The eyepatch is an intentional character feature, not a missing eye rendering defect.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-one-eyed-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "11b1647c774af96f8d294d36188d7ac983bf391fdcc020768aa971a674bb98e5",
+          "path": "assets/daily/2026/11/30/20261130-100740/library/chibi-fantasy/chibi-one-eyed-warden-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1671724,
+          "sha256": "fdd1ff71cbd7ce9080dbbab087f4547fff7d09400057b3a1a10162b33d509c42",
+          "recordedAt": "2026-11-30T10:11:28+08:00",
+          "generationWindow": {
+            "startedAt": "2026-11-30T10:10:37+08:00",
+            "resultObservedAt": "2026-11-30T10:11:16+08:00"
+          },
+          "sourceFile": "exec-09c36c64-fcec-4242-8585-d5f76d2fde66.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShouldersPortrait": true,
+            "singleCharacter": true,
+            "headOrHeadwearClippingObserved": false,
+            "naturalLowerTorsoCrop": true,
+            "headroomEstimateRatio": 0.15,
+            "headroomMeasurementMethod": "visual estimate, not alpha",
+            "comfortableHeadroomMet": true,
+            "avatarCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "reviewedAt": "2026-12-01T04:33:16+08:00"
+          }
+        },
+        {
+          "id": "chibi-freckled-alchemist-portrait-v1",
+          "label": "雀斑青年炼金师头像",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "prompt": "Use case: stylized-concept. Asset type: reusable head-and-shoulders character portrait for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi-fantasy art, oversized head and compact approximately two-head-tall character design, broad clean cocoa #654c3f outlines, warm cream #fff7e7, rounded chunky forms, matte hand-painted toy-like 3D volume and restrained broad upper-left highlights. Friendly clearly readable facial features, no realistic adult proportions or gritty dark-metal texture. Honey gold #ffc857 for reward/action fittings; sky cyan #60c9e8 only for a restrained magical energy rim; coral red only for life/danger, mint only healing, lavender only epic rarity, so omit those three from this ordinary portrait. Create ONE requested square PNG 1024x1024, fully opaque quiet uniform cream #fff7e7 background, NOT transparent. A centered head-and-shoulders portrait, slight three-quarter turn, entire head, hair, hood or helmet completely visible. Leave AT LEAST 12 PERCENT EMPTY CANVAS ABOVE the highest headgear or hair, and comfortable side padding. Face should remain in the central 70 percent for later round-avatar cropping; shoulders and upper chest may be naturally cropped by the bottom edge, but do not cut off hair, headgear or the face. No portrait frame, UI border, text, letters, numbers, logos, watermark, scenery, particles or bright magic. This is one character, not a character sheet. An adult young man alchemist with warm light skin, clearly visible small freckles across his cheeks and nose, short tousled copper-brown hair, large hazel-brown eyes, softly arched brows and a thoughtful slightly mischievous closed-mouth smile. No beard, moustache or braids. He wears a round cream hood with cocoa lining, neutral cream-rimmed circular goggles pushed up ABOVE the brow with muted cocoa-tinted lenses, a cocoa leather shoulder collar over a cream tunic and exactly ONE tiny amber-glass vial at the center of his chest on a small honey-gold clasp. Slight three-quarter turn toward the viewer's right. Amber vial is material color, not glowing magic; no potion held in a hand, no extra bottles, no bright energy or ornate decorations. Distinct from the previous long double-braided woman alchemist. Keep the entire hood and goggles below the 12-percent top margin.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-freckled-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "d11fb259e3cdb5d4107f77371965cbd5bcfaf390d179d7c4f417e0449ed4b492",
+          "path": "assets/daily/2026/11/30/20261130-100740/library/chibi-fantasy/chibi-freckled-alchemist-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1786246,
+          "sha256": "dea76f896b5edf79d69c9046d77397b1b1287f34608b52de4d3c219a8e9e8a03",
+          "recordedAt": "2026-12-01T04:31:44+08:00",
+          "generationWindow": {
+            "startedAt": "2026-11-30T10:11:30+08:00",
+            "resultObservedAt": "2026-12-01T04:31:42+08:00",
+            "resultObservationKind": "recovery-reobservation"
+          },
+          "sourceFile": "exec-c66b568a-250e-4761-8dca-50e257912c7c.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShouldersPortrait": true,
+            "singleCharacter": true,
+            "headOrHeadwearClippingObserved": false,
+            "naturalLowerTorsoCrop": true,
+            "headroomEstimateRatio": 0.13,
+            "headroomMeasurementMethod": "visual estimate, not alpha",
+            "comfortableHeadroomMet": true,
+            "avatarCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "reviewedAt": "2026-12-01T04:33:16+08:00"
+          },
+          "originalToolResultObservedAt": null,
+          "generatedAt": null,
+          "sourceFileModifiedAt": "2026-11-30T10:12:03+08:00"
+        }
+      ],
+      "themeId": "portraits",
+      "startedAt": "2026-11-30T10:07:41+08:00",
+      "scheduledFor": "2026-11-30T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-11-30T10:07:43+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-11-30T10:08:52+08:00",
+          "outputPath": "assets/daily/2026/11/30/20261130-100740/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-3e35f522-a315-4edc-9295-9eb871bf261f.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-11-30T10:09:09+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-11-30T10:09:11+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-11-30T10:10:17+08:00",
+          "outputPath": "assets/daily/2026/11/30/20261130-100740/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-173da2e8-ba0a-432e-8a92-c7843dabb258.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-11-30T10:10:34+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-one-eyed-warden-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-11-30T10:10:37+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "11b1647c774af96f8d294d36188d7ac983bf391fdcc020768aa971a674bb98e5",
+          "resultObservedAt": "2026-11-30T10:11:16+08:00",
+          "outputPath": "assets/daily/2026/11/30/20261130-100740/library/chibi-fantasy/chibi-one-eyed-warden-portrait-v1.png",
+          "sourceFile": "exec-09c36c64-fcec-4242-8585-d5f76d2fde66.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-11-30T10:11:28+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-freckled-alchemist-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-11-30T10:11:30+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d11fb259e3cdb5d4107f77371965cbd5bcfaf390d179d7c4f417e0449ed4b492",
+          "resultObservedAt": "2026-12-01T04:31:42+08:00",
+          "outputPath": "assets/daily/2026/11/30/20261130-100740/library/chibi-fantasy/chibi-freckled-alchemist-portrait-v1.png",
+          "sourceFile": "exec-c66b568a-250e-4761-8dca-50e257912c7c.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-01T04:31:44+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-one-eyed-warden-portrait-v1",
+          "label": "灰发独眼女守望者头像",
+          "filename": "chibi-one-eyed-warden-portrait-v1.png",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "prompt": "Use case: stylized-concept. Asset type: reusable head-and-shoulders character portrait for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi-fantasy art, oversized head and compact approximately two-head-tall character design, broad clean cocoa #654c3f outlines, warm cream #fff7e7, rounded chunky forms, matte hand-painted toy-like 3D volume and restrained broad upper-left highlights. Friendly clearly readable facial features, no realistic adult proportions or gritty dark-metal texture. Honey gold #ffc857 for reward/action fittings; sky cyan #60c9e8 only for a restrained magical energy rim; coral red only for life/danger, mint only healing, lavender only epic rarity, so omit those three from this ordinary portrait. Create ONE requested square PNG 1024x1024, fully opaque quiet uniform cream #fff7e7 background, NOT transparent. A centered head-and-shoulders portrait, slight three-quarter turn, entire head, hair, hood or helmet completely visible. Leave AT LEAST 12 PERCENT EMPTY CANVAS ABOVE the highest headgear or hair, and comfortable side padding. Face should remain in the central 70 percent for later round-avatar cropping; shoulders and upper chest may be naturally cropped by the bottom edge, but do not cut off hair, headgear or the face. No portrait frame, UI border, text, letters, numbers, logos, watermark, scenery, particles or bright magic. This is one character, not a character sheet. A seasoned adult woman warden with warm deep-brown skin, short silver-gray cropped hair visible at the temples, one clearly readable dark-brown LEFT eye and a plain oval COCOA EYEPATCH covering her RIGHT eye, with a narrow cocoa strap. A calm confident closed-mouth smile, thick silver-gray eyebrows, a small rounded nose and two subtle expression creases at the visible eye. No wound, blood or injury scene. She wears a sculpted CREAM HORNLESS HELMET, compact with a smooth center ridge, cocoa padded side inserts and short rounded cheek guards, face open; cream heavy shoulder armor over a cocoa padded collar and one small plain honey-gold sun-shaped clasp. No beard, braids, long hair, weapon or shield. Slight three-quarter turn toward the viewer's left, restrained thin sky-cyan energy rim along the rear helmet edge only. Keep the complete helmet and silver hair separated from the cream background by cocoa outlines. Distinct from both the old curly dark-haired woman warden and the old white-bearded man oathkeeper. The eyepatch is an intentional character feature, not a missing eye rendering defect.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-one-eyed-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "11b1647c774af96f8d294d36188d7ac983bf391fdcc020768aa971a674bb98e5"
+        },
+        {
+          "id": "chibi-freckled-alchemist-portrait-v1",
+          "label": "雀斑青年炼金师头像",
+          "filename": "chibi-freckled-alchemist-portrait-v1.png",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "prompt": "Use case: stylized-concept. Asset type: reusable head-and-shoulders character portrait for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi-fantasy art, oversized head and compact approximately two-head-tall character design, broad clean cocoa #654c3f outlines, warm cream #fff7e7, rounded chunky forms, matte hand-painted toy-like 3D volume and restrained broad upper-left highlights. Friendly clearly readable facial features, no realistic adult proportions or gritty dark-metal texture. Honey gold #ffc857 for reward/action fittings; sky cyan #60c9e8 only for a restrained magical energy rim; coral red only for life/danger, mint only healing, lavender only epic rarity, so omit those three from this ordinary portrait. Create ONE requested square PNG 1024x1024, fully opaque quiet uniform cream #fff7e7 background, NOT transparent. A centered head-and-shoulders portrait, slight three-quarter turn, entire head, hair, hood or helmet completely visible. Leave AT LEAST 12 PERCENT EMPTY CANVAS ABOVE the highest headgear or hair, and comfortable side padding. Face should remain in the central 70 percent for later round-avatar cropping; shoulders and upper chest may be naturally cropped by the bottom edge, but do not cut off hair, headgear or the face. No portrait frame, UI border, text, letters, numbers, logos, watermark, scenery, particles or bright magic. This is one character, not a character sheet. An adult young man alchemist with warm light skin, clearly visible small freckles across his cheeks and nose, short tousled copper-brown hair, large hazel-brown eyes, softly arched brows and a thoughtful slightly mischievous closed-mouth smile. No beard, moustache or braids. He wears a round cream hood with cocoa lining, neutral cream-rimmed circular goggles pushed up ABOVE the brow with muted cocoa-tinted lenses, a cocoa leather shoulder collar over a cream tunic and exactly ONE tiny amber-glass vial at the center of his chest on a small honey-gold clasp. Slight three-quarter turn toward the viewer's right. Amber vial is material color, not glowing magic; no potion held in a hand, no extra bottles, no bright energy or ornate decorations. Distinct from the previous long double-braided woman alchemist. Keep the entire hood and goggles below the 12-percent top margin.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-freckled-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "d11fb259e3cdb5d4107f77371965cbd5bcfaf390d179d7c4f417e0449ed4b492"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与最近11月27日同提示词哈希样本并排看，角色从左中移到右上，WARRIOR48级变CHAMPION42级；属性改为ATK/DEF/VIT/AGI/INT/LUK。HP/MP/XP从右上移左上，分别变为3420/3800、620/920、18470/25000。",
+            "八格背包从右中移左下，长剑青色选中保留，药水/卷轴/水晶新增数量。弹窗移右下，CANCEL左/BATTLE右；导航从六项变五项、选中金色，末项变QUESTS。主按钮删图标；徽章减为LEGENDARY/EPIC/EQUIPPED/ACTIVE，控件变两开关两复选两单选和语言下拉。",
+            "主要标签可读，无画布截断；细字和真实交互未验收。主观上信息组织变化明显，但随机差异可能影响结果，不能据此断言质量提升或模型升级；本次没有训练模型。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "canvasClippingObserved": false,
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与11月27日同哈希样本并排看：长剑仍垂直，护手新增青色小嵌件；盾面新增叶纹及粗金色菱框，戒托纹样更稀疏；药瓶绳结流苏消失。斧柄与刃纹变化，盔从朝右变朝左、密孔变长槽并新增额顶叶纹；卷轴更平，封蜡改花边金章，晶簇更高更窄。",
+            "4列2行仍为8件且顺序正确，无文字、水印、跨格重叠或画布裁切。保留缺陷：出现可见分格线，不满足无网格要求；四边20%留白不足，背景也非严格统一#171c24。",
+            "保留所有原始字节，未重抽或修图。主观判断：局部细节变化不等于质量趋势；随机差异、未报告模型版本和种子限制了比较结论，不能据此证明模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "grid": [
+              4,
+              2
+            ],
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "canvasClippingObserved": false,
+            "requestedCellMarginMet": false,
+            "visibleGridLinesObserved": true,
+            "noVisibleGridRequirementMet": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  21,
+                  29,
+                  36
+                ],
+                [
+                  20,
+                  27,
+                  35
+                ],
+                [
+                  21,
+                  28,
+                  37
+                ],
+                [
+                  18,
+                  24,
+                  31
+                ]
+              ]
+            },
+            "textOrWatermarkObserved": false,
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261127-043340",
+            "date": "2026-11-27",
+            "path": "assets/daily/2026/11/27/20261127-043340/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-one-eyed-warden-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "单人头肩头像，灰发灰眉、深棕肤色、奶油无角盔、可可眼罩覆盖角色右眼，左眼清楚，太阳金扣完整；眼罩为提示词明确设计。大头紧凑肩甲与奶油可可描边符合Q版。无武器、文字、水印或头像框。",
+            "目视头盔上方约15%留白，满足12%目标，头盔与面部未被画布切断；肩部自然在下沿裁切。方向接近三分之四，但侧向有限。原图不透明，背景有纹理色差。",
+            "请求1024×1024、实际1254×1254，尺寸偏差保留。头顶留白为目视估计，不是alpha测量；尚未实测圆形头像框或小程序尺寸，成人身份来自创作设定。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShouldersPortrait": true,
+            "singleCharacter": true,
+            "headOrHeadwearClippingObserved": false,
+            "naturalLowerTorsoCrop": true,
+            "headroomEstimateRatio": 0.15,
+            "headroomMeasurementMethod": "visual estimate, not alpha",
+            "comfortableHeadroomMet": true,
+            "avatarCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false
+          }
+        },
+        {
+          "assetId": "chibi-freckled-alchemist-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "单人头肩头像，铜棕短发、鼻颊雀斑、闭嘴微笑、奶油可可兜帽、额上中性镜片护目镜，胸前仅一只琥珀玻璃瓶。与旧双辫女炼金师形象不同，符合Q版角色头像用途。",
+            "目视最高兜帽上方约13%留白，达到12%目标，头发护目镜未切断，肩部自然延伸到底边；背景有纹理而非严格纯色。",
+            "请求1024×1024、实际1254×1254，alpha恒255。尚未实测圆形框或缩小辨识。本张从上次已返回的工具原图恢复，不是12月1日新生成；精确首次返回时间未知，已单独说明。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "qualityStatus": "retained-with-notes",
+            "productionReady": false,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShouldersPortrait": true,
+            "singleCharacter": true,
+            "headOrHeadwearClippingObserved": false,
+            "naturalLowerTorsoCrop": true,
+            "headroomEstimateRatio": 0.13,
+            "headroomMeasurementMethod": "visual estimate, not alpha",
+            "comfortableHeadroomMet": true,
+            "avatarCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false
+          }
+        }
+      ],
+      "notes": [
+        "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+        "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+        "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+        "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+        "已查看11月23日老年守望者与双辫炼金师；本次补充卷发女守望者与雀斑青年炼金师，沿用头肩头像、方形尺寸和不透明背景，要求至少12%顶部留白。按实际日期运行，不补造11月28或29日结果。",
+        "生成前补看11月16日发现已有卷发深肤色女守望者；尚未调用的扩展改为灰发独眼女守望者，先更新完整提示词与实际哈希，避免仅重复旧角色。冻结基准无改动。",
+        "第四张在11月30日已成功返回原图，归档前运行中断；12月1日从工具原始文件恢复，未重新生成。其resultObservedAt为恢复重看时间，最初工具返回的精确观察时间未保留，originalToolResultObservedAt及generatedAt记null；sourceFileModifiedAt仅为原始文件修改时间，不冒充模型生成时间。",
+        "保留所有原图及可见偏差；未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-01T04:33:16+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data plus unchanged page source; browser connection unavailable",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-11-27",
+        "reviewedAt": "2026-12-01T04:33:16+08:00"
+      }
     }
   ]
 }
