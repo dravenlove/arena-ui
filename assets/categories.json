@@ -192,6 +192,8 @@
     "chibi-siege-arms-v1": "equipment",
     "chibi-mount-armor-v1": "equipment",
     "chibi-beast-spirit-attacks-v1": "abilities",
-    "chibi-camp-support-v1": "abilities"
+    "chibi-camp-support-v1": "abilities",
+    "chibi-refinery-materials-v1": "progression",
+    "chibi-guild-deliveries-v1": "progression"
   }
 }
