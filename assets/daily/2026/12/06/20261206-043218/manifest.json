@@ -1,0 +1,697 @@
+{
+  "id": "20261206-043218",
+  "date": "2026-12-06",
+  "time": "04:32:18",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/06/20261206-043218/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/06/20261206-043218/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1717357,
+      "sha256": "6dfe1f2538f99be51404999a1543b9956ab7b7eb144ed080e3a4e848095ce0c0",
+      "recordedAt": "2026-12-06T04:33:06+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-06T04:32:18+08:00",
+        "resultObservedAt": "2026-12-06T04:32:58+08:00"
+      },
+      "sourceFile": "exec-f3cd914d-2aa0-4ea6-a012-bbcfa9184ca5.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-06T04:36:29+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/06/20261206-043218/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1775940,
+      "sha256": "9bc44a9777967968beaa1a5a87dc53d39fabab024d0e2eb145c522cca9fcac8c",
+      "recordedAt": "2026-12-06T04:33:44+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-06T04:33:07+08:00",
+        "resultObservedAt": "2026-12-06T04:33:34+08:00"
+      },
+      "sourceFile": "exec-493d644b-68ca-46eb-9e7f-1ef3ade15a12.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              32,
+              39
+            ],
+            [
+              24,
+              32,
+              41
+            ],
+            [
+              25,
+              31,
+              40
+            ],
+            [
+              26,
+              33,
+              42
+            ],
+            [
+              22,
+              28,
+              35
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-06T04:36:29+08:00"
+      }
+    },
+    {
+      "id": "chibi-dune-windsail-arena-v1",
+      "label": "风帆沙丘竞技场",
+      "sourceTemplateId": "desert-arena",
+      "sourceTemplatePromptSha256": "6909796f6fcdf6e05928d7d38653fe0cc9c44255d6c4f9945ef16ac9e14d3e40",
+      "prompt": "Use case: stylized-concept. Asset type: reusable campaign-selection and battle-introduction BACKGROUND for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy environment, chunky rounded toy-like architecture, cream #fff7e7 and cocoa #654c3f materials, soft hand-painted 3D volume, clear restrained outlines, matte surfaces and broad upper-left warm highlights. Honey gold #ffc857 for reward/action landmarks; sky cyan #60c9e8 ONLY for a small contained magical energy feature; coral ONLY for danger, mint ONLY for healing, lavender ONLY for epic rarity. No mint, coral or lavender needed in this peaceful ordinary arena. Avoid dark-metal realism, photorealism, gothic spikes. ONE full-bleed landscape opaque PNG requested 1536x1024. One continuous coherent environment, NOT an atlas, no frames, borders, panels, grid, UI, text, letters, numbers, labels, runes, logos or watermark. No people, animals, weapons or loose particles. Designed for live HTML text over the LEFT HALF: keep x=0 through x=768 quiet, softly shaded warm cocoa and low contrast, with only broad subdued silhouettes; no focal props, bright spots, sharp branches, foreground rails or strong edges there. Put the main architecture and focal detail in the RIGHT THIRD with enough breathing room to show its complete silhouette; architecture must not be clipped by the canvas edge. Warm gentle depth, playful handcrafted scale, no hard dividing line between quiet left and detailed right. Scene: a deserted circular cream-sandstone arena on rounded wind-carved dunes at late afternoon. New focal landmark on the RIGHT THIRD: a squat cocoa timber wind tower on a cream round base, with FOUR broad cream fabric sails around a small contained cyan energy hub. The sails form a compact rounded windmill-like silhouette, not a weapon or turbine machine. A short cream spiral stair curls around the base, leading to a small honey-gold reward gong beside its entrance. Keep the circular arena floor mostly on the right, with low rounded cream parapet stones and fine cocoa seams. Cocoa-shadowed dunes and a muted warm dusk sky gently fade across the quiet left half. No giant sundial, standing stone ring, large crystal beacon, ruined obsidian arches, text, banners with symbols or sky rays. Cyan is restricted to the tower energy hub; gold is restricted to the small reward gong. All four sails, tower top, stair and gong completely within the image.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "environments",
+      "benchmarkId": null,
+      "promptVersion": "chibi-dune-windsail-arena-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "dccc56b64452179c4075bb3960373f4661a85f804d2546a21632be6a33402af4",
+      "path": "assets/daily/2026/12/06/20261206-043218/library/chibi-fantasy/chibi-dune-windsail-arena-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1721421,
+      "sha256": "9c28131ea54eef0c57fe0c61299d10ef9330fa6624efe8c7c175d21706ef5b7b",
+      "recordedAt": "2026-12-06T04:34:21+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-06T04:33:45+08:00",
+        "resultObservedAt": "2026-12-06T04:34:12+08:00"
+      },
+      "sourceFile": "exec-20451462-d34c-45c6-ba76-5816ff3d117a.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleFullBleedEnvironment": true,
+        "mainFocalArchitectureOnRight": true,
+        "mainArchitectureClippingObserved": false,
+        "peripheralSceneClippingObserved": true,
+        "leftHalfQuietRequirementFullyMet": false,
+        "leftTextAreaHasLocalIntrusions": true,
+        "textOrWatermarkObserved": false,
+        "peopleOrAnimalsObserved": false,
+        "liveTextContrastTested": false,
+        "mobileCropTested": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-06T04:36:29+08:00"
+      }
+    },
+    {
+      "id": "chibi-woodland-hollowlookout-arena-v1",
+      "label": "空心树瞭望竞技场",
+      "sourceTemplateId": "forest-arena",
+      "sourceTemplatePromptSha256": "6a36c337c7045d8a4085cf472c502dc4f3407aaaf6d3bd51fdfc4108670e6c3f",
+      "prompt": "Use case: stylized-concept. Asset type: reusable campaign-selection and battle-introduction BACKGROUND for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy environment, chunky rounded toy-like architecture, cream #fff7e7 and cocoa #654c3f materials, soft hand-painted 3D volume, clear restrained outlines, matte surfaces and broad upper-left warm highlights. Honey gold #ffc857 for reward/action landmarks; sky cyan #60c9e8 ONLY for a small contained magical energy feature; coral ONLY for danger, mint ONLY for healing, lavender ONLY for epic rarity. No mint, coral or lavender needed in this peaceful ordinary arena. Avoid dark-metal realism, photorealism, gothic spikes. ONE full-bleed landscape opaque PNG requested 1536x1024. One continuous coherent environment, NOT an atlas, no frames, borders, panels, grid, UI, text, letters, numbers, labels, runes, logos or watermark. No people, animals, weapons or loose particles. Designed for live HTML text over the LEFT HALF: keep x=0 through x=768 quiet, softly shaded warm cocoa and low contrast, with only broad subdued silhouettes; no focal props, bright spots, sharp branches, foreground rails or strong edges there. Put the main architecture and focal detail in the RIGHT THIRD with enough breathing room to show its complete silhouette; architecture must not be clipped by the canvas edge. Warm gentle depth, playful handcrafted scale, no hard dividing line between quiet left and detailed right. Scene: a deserted ancient cream-stone circular arena in a whimsical old woodland, with cocoa-brown trunks, pale cream/caramel rounded foliage and fine warm mist, NOT green healing-colored vegetation. New focal landmark on the RIGHT THIRD: one broad hollow cocoa tree stump converted into a compact lookout tower, a small cream timber lookout balcony nestled inside its upper opening, a short rounded cream ramp curling around its base. One tiny contained cyan energy window in the hollow and one small honey-gold reward bell at the entry. No root bridge, monumental broken arch or stone portal gate. A few rounded cream arena paving stones and low cocoa roots frame the right-side floor without reaching across the left text area. The LEFT HALF contains only soft distant cocoa trunk silhouettes fading into low-contrast warm cream/cocoa mist, no crisp trees or bright windows there. The stump top, balcony, ramp and entry bell must all be contained with visible breathing room from the right and top canvas edges. No people, animals, mushrooms, green moss, escaping magical effects or writing. Cyan restricted to the energy window, gold to the reward bell.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "environments",
+      "benchmarkId": null,
+      "promptVersion": "chibi-woodland-hollowlookout-arena-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "dad16dfef9316a293e3fbabf3cb9ad9eedad4a8746a01f245a0c76e9e9bb2bc1",
+      "path": "assets/daily/2026/12/06/20261206-043218/library/chibi-fantasy/chibi-woodland-hollowlookout-arena-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1674100,
+      "sha256": "8e3e0459ecc9c3ddc10606fe4826d24bc50cf4afca110ce9862d406f33f0b161",
+      "recordedAt": "2026-12-06T04:35:06+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-06T04:34:21+08:00",
+        "resultObservedAt": "2026-12-06T04:34:47+08:00"
+      },
+      "sourceFile": "exec-49c5f42b-c766-4065-96fb-2a79e71b6b8c.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleFullBleedEnvironment": true,
+        "mainFocalArchitectureOnRight": true,
+        "mainArchitectureClippingObserved": false,
+        "peripheralSceneClippingObserved": true,
+        "leftHalfQuietRequirementFullyMet": false,
+        "leftTextAreaHasLocalIntrusions": true,
+        "textOrWatermarkObserved": false,
+        "peopleOrAnimalsObserved": false,
+        "liveTextContrastTested": false,
+        "mobileCropTested": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-06T04:36:29+08:00"
+      }
+    }
+  ],
+  "themeId": "environments",
+  "startedAt": "2026-12-06T04:32:18+08:00",
+  "scheduledFor": "2026-12-06T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-06T04:32:18+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-06T04:32:58+08:00",
+      "outputPath": "assets/daily/2026/12/06/20261206-043218/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-f3cd914d-2aa0-4ea6-a012-bbcfa9184ca5.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-06T04:33:06+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-06T04:33:07+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-06T04:33:34+08:00",
+      "outputPath": "assets/daily/2026/12/06/20261206-043218/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-493d644b-68ca-46eb-9e7f-1ef3ade15a12.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-06T04:33:44+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-dune-windsail-arena-v1",
+      "group": "library",
+      "startedAt": "2026-12-06T04:33:45+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "dccc56b64452179c4075bb3960373f4661a85f804d2546a21632be6a33402af4",
+      "resultObservedAt": "2026-12-06T04:34:12+08:00",
+      "outputPath": "assets/daily/2026/12/06/20261206-043218/library/chibi-fantasy/chibi-dune-windsail-arena-v1.png",
+      "sourceFile": "exec-20451462-d34c-45c6-ba76-5816ff3d117a.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-06T04:34:21+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-woodland-hollowlookout-arena-v1",
+      "group": "library",
+      "startedAt": "2026-12-06T04:34:21+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "dad16dfef9316a293e3fbabf3cb9ad9eedad4a8746a01f245a0c76e9e9bb2bc1",
+      "resultObservedAt": "2026-12-06T04:34:47+08:00",
+      "outputPath": "assets/daily/2026/12/06/20261206-043218/library/chibi-fantasy/chibi-woodland-hollowlookout-arena-v1.png",
+      "sourceFile": "exec-49c5f42b-c766-4065-96fb-2a79e71b6b8c.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-06T04:35:06+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-dune-windsail-arena-v1",
+      "label": "风帆沙丘竞技场",
+      "filename": "chibi-dune-windsail-arena-v1.png",
+      "sourceTemplateId": "desert-arena",
+      "sourceTemplatePromptSha256": "6909796f6fcdf6e05928d7d38653fe0cc9c44255d6c4f9945ef16ac9e14d3e40",
+      "prompt": "Use case: stylized-concept. Asset type: reusable campaign-selection and battle-introduction BACKGROUND for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy environment, chunky rounded toy-like architecture, cream #fff7e7 and cocoa #654c3f materials, soft hand-painted 3D volume, clear restrained outlines, matte surfaces and broad upper-left warm highlights. Honey gold #ffc857 for reward/action landmarks; sky cyan #60c9e8 ONLY for a small contained magical energy feature; coral ONLY for danger, mint ONLY for healing, lavender ONLY for epic rarity. No mint, coral or lavender needed in this peaceful ordinary arena. Avoid dark-metal realism, photorealism, gothic spikes. ONE full-bleed landscape opaque PNG requested 1536x1024. One continuous coherent environment, NOT an atlas, no frames, borders, panels, grid, UI, text, letters, numbers, labels, runes, logos or watermark. No people, animals, weapons or loose particles. Designed for live HTML text over the LEFT HALF: keep x=0 through x=768 quiet, softly shaded warm cocoa and low contrast, with only broad subdued silhouettes; no focal props, bright spots, sharp branches, foreground rails or strong edges there. Put the main architecture and focal detail in the RIGHT THIRD with enough breathing room to show its complete silhouette; architecture must not be clipped by the canvas edge. Warm gentle depth, playful handcrafted scale, no hard dividing line between quiet left and detailed right. Scene: a deserted circular cream-sandstone arena on rounded wind-carved dunes at late afternoon. New focal landmark on the RIGHT THIRD: a squat cocoa timber wind tower on a cream round base, with FOUR broad cream fabric sails around a small contained cyan energy hub. The sails form a compact rounded windmill-like silhouette, not a weapon or turbine machine. A short cream spiral stair curls around the base, leading to a small honey-gold reward gong beside its entrance. Keep the circular arena floor mostly on the right, with low rounded cream parapet stones and fine cocoa seams. Cocoa-shadowed dunes and a muted warm dusk sky gently fade across the quiet left half. No giant sundial, standing stone ring, large crystal beacon, ruined obsidian arches, text, banners with symbols or sky rays. Cyan is restricted to the tower energy hub; gold is restricted to the small reward gong. All four sails, tower top, stair and gong completely within the image.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "environments",
+      "benchmarkId": null,
+      "promptVersion": "chibi-dune-windsail-arena-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "dccc56b64452179c4075bb3960373f4661a85f804d2546a21632be6a33402af4"
+    },
+    {
+      "id": "chibi-woodland-hollowlookout-arena-v1",
+      "label": "空心树瞭望竞技场",
+      "filename": "chibi-woodland-hollowlookout-arena-v1.png",
+      "sourceTemplateId": "forest-arena",
+      "sourceTemplatePromptSha256": "6a36c337c7045d8a4085cf472c502dc4f3407aaaf6d3bd51fdfc4108670e6c3f",
+      "prompt": "Use case: stylized-concept. Asset type: reusable campaign-selection and battle-introduction BACKGROUND for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy environment, chunky rounded toy-like architecture, cream #fff7e7 and cocoa #654c3f materials, soft hand-painted 3D volume, clear restrained outlines, matte surfaces and broad upper-left warm highlights. Honey gold #ffc857 for reward/action landmarks; sky cyan #60c9e8 ONLY for a small contained magical energy feature; coral ONLY for danger, mint ONLY for healing, lavender ONLY for epic rarity. No mint, coral or lavender needed in this peaceful ordinary arena. Avoid dark-metal realism, photorealism, gothic spikes. ONE full-bleed landscape opaque PNG requested 1536x1024. One continuous coherent environment, NOT an atlas, no frames, borders, panels, grid, UI, text, letters, numbers, labels, runes, logos or watermark. No people, animals, weapons or loose particles. Designed for live HTML text over the LEFT HALF: keep x=0 through x=768 quiet, softly shaded warm cocoa and low contrast, with only broad subdued silhouettes; no focal props, bright spots, sharp branches, foreground rails or strong edges there. Put the main architecture and focal detail in the RIGHT THIRD with enough breathing room to show its complete silhouette; architecture must not be clipped by the canvas edge. Warm gentle depth, playful handcrafted scale, no hard dividing line between quiet left and detailed right. Scene: a deserted ancient cream-stone circular arena in a whimsical old woodland, with cocoa-brown trunks, pale cream/caramel rounded foliage and fine warm mist, NOT green healing-colored vegetation. New focal landmark on the RIGHT THIRD: one broad hollow cocoa tree stump converted into a compact lookout tower, a small cream timber lookout balcony nestled inside its upper opening, a short rounded cream ramp curling around its base. One tiny contained cyan energy window in the hollow and one small honey-gold reward bell at the entry. No root bridge, monumental broken arch or stone portal gate. A few rounded cream arena paving stones and low cocoa roots frame the right-side floor without reaching across the left text area. The LEFT HALF contains only soft distant cocoa trunk silhouettes fading into low-contrast warm cream/cocoa mist, no crisp trees or bright windows there. The stump top, balcony, ramp and entry bell must all be contained with visible breathing room from the right and top canvas edges. No people, animals, mushrooms, green moss, escaping magical effects or writing. Cyan restricted to the energy window, gold to the reward bell.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "environments",
+      "benchmarkId": null,
+      "promptVersion": "chibi-woodland-hollowlookout-arena-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "dad16dfef9316a293e3fbabf3cb9ad9eedad4a8746a01f245a0c76e9e9bb2bc1"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月5日最近同提示词哈希样本并排看，主要布局仍左按钮/数值条/背包、右人物/弹窗。VALKYRIE47级改为CHAMPION58级，头像衣领新增毛领，属性改为ATK/DEF/VIT与AGI/INT/LUK。数值条改为3420/4000、960/1200、24750/32000。",
+        "按钮删除交叉剑、砧、垃圾桶图标，新增背包标题INVENTORY(8)并移除全部格子数量；仍4列2行8件，长剑青色选中，卷轴由卷筒变展开地图。弹窗删旗帜，交叉剑加月桂，按钮删图标。导航仍5项，EQUIPMENT取代GUILD，QUESTS改MISSIONS，选中由INVENTORY改EQUIPMENT。",
+        "徽章从LEGENDARY/EPIC/RARE/COMMON/CURSED改为LEGENDARY/EQUIPPED/BUFF/DEBUFF/NEW，新增STATUS BADGES与CONTROLS标题。控制区由三个开关变为AUTO BATTLE、DAMAGE NUMBERS两个开关与SHOW TOOLTIP复选框。主要文字可读，无画布截断，细字和真实交互未验收。",
+        "主观判断：信息和装饰变化明显，但随机差异可能影响结果，不能据此判断能力趋势；模型unreported、种子null。本次没有训练模型，单次差异不构成升级证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月5日同哈希样本并排看，剑刃更窄，盾面内圈金纹减少、中心青晶更窄，黑底新增更明显交错裂纹；紫戒改为圆润宝石及缠绕戒架。红瓶新增星形金牌吊坠，液面、气泡与绳结改变。",
+        "斧柄倾斜方向反转，钢盔由朝左变朝右，侧面铰链、底沿和裂纹变化。卷轴更平、金印和红带形状变化；青晶底石更圆、主晶位置变化。4列2行8件顺序保持，无文字、水印、跨格重叠或画布裁切。",
+        "保留偏差：多个主体超出单格中央60%，20%四边留白不足，背景非严格统一#171c24。原始输出完整保留，不重抽、修图或缩放。主观上细节变化不代表质量提升；随机性限制趋势判断，不是训练或模型升级证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              32,
+              39
+            ],
+            [
+              24,
+              32,
+              41
+            ],
+            [
+              25,
+              31,
+              40
+            ],
+            [
+              26,
+              33,
+              42
+            ],
+            [
+              22,
+              28,
+              35
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261205-043015",
+        "date": "2026-12-05",
+        "path": "assets/daily/2026/12/05/20261205-043015/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-dune-windsail-arena-v1",
+      "type": "library-review",
+      "observations": [
+        "全幅单场景，右侧四面奶油风帆、可可木塔、青色能量轴、奶油旋阶与金色奖励锣可辨；圆形砂岩场地、圆润沙丘与暖色天空构成Q版战役背景。无角色、动物、文字、水印或UI，风塔主体与四帆没有截断。",
+        "相对旧沙丘日晷，主建筑改为风塔和旋阶，主题有区分。保留偏差：塔接近右边和上边，呼吸空间较少；竞技场护栏延伸进入左半区，且场地右缘被画布截断。左上天空亮斑较明显，未完全满足整半幅低对比要求，背景额外出现低矮灌木。",
+        "奶油、可可、青色能量与金色行动奖励语义基本一致，归Q版奇幻/战役场景。左侧中部较安静，但尚未用真实HTML文字验证对比度或小程序裁切适配；未修图或重抽。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleFullBleedEnvironment": true,
+        "mainFocalArchitectureOnRight": true,
+        "mainArchitectureClippingObserved": false,
+        "peripheralSceneClippingObserved": true,
+        "leftHalfQuietRequirementFullyMet": false,
+        "leftTextAreaHasLocalIntrusions": true,
+        "textOrWatermarkObserved": false,
+        "peopleOrAnimalsObserved": false,
+        "liveTextContrastTested": false,
+        "mobileCropTested": false,
+        "smallProgramIntegrationTested": false
+      }
+    },
+    {
+      "assetId": "chibi-woodland-hollowlookout-arena-v1",
+      "type": "library-review",
+      "observations": [
+        "全幅单场景，右侧空心树桩瞭望台、奶油阳台、环绕坡道、青色能量窗、金色入口铃与圆形铺地可辨，奶油焦糖树叶与可可树干符合Q版方向；无角色、动物、文字、水印或UI。树桩顶、阳台和坡道主体可见。",
+        "相对旧根桥竞技场，移除根桥和传送门，主建筑为树桩瞭望台。保留偏差：远景大树、树冠和前景根部在画布边缘截断；右侧背景拥挤，主根贴边。部分较清晰树叶进入左半区上缘，底部地砖接缝也进入文字空间，左半幅偏亮而非阴影可可色。",
+        "青色仅能量窗、金色入口奖励铃，未出现绿色苔藓。左侧中部雾景低对比，但未完成实际文字叠加或移动端裁切验收；保留所有原始字节，不重抽或后处理。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleFullBleedEnvironment": true,
+        "mainFocalArchitectureOnRight": true,
+        "mainArchitectureClippingObserved": false,
+        "peripheralSceneClippingObserved": true,
+        "leftHalfQuietRequirementFullyMet": false,
+        "leftTextAreaHasLocalIntrusions": true,
+        "textOrWatermarkObserved": false,
+        "peopleOrAnimalsObserved": false,
+        "liveTextContrastTested": false,
+        "mobileCropTested": false,
+        "smallProgramIntegrationTested": false
+      }
+    }
+  ],
+  "notes": [
+    "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+    "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+    "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+    "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+    "已查看11月22日沙丘日晷与林地根桥背景；本次补充风帆沙丘竞技场与空心树瞭望竞技场，沿用全幅场景、左侧文字空间、尺寸和不透明背景设置。",
+    "保留所有原图及可见偏差；未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-06T04:36:29+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-05",
+    "reviewedAt": "2026-12-06T04:36:29+08:00"
+  }
+}
