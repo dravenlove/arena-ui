@@ -198,6 +198,8 @@
     "chibi-dune-windsail-arena-v1": "environments",
     "chibi-woodland-hollowlookout-arena-v1": "environments",
     "chibi-moustached-warden-portrait-v1": "portraits",
-    "chibi-silver-bob-alchemist-portrait-v1": "portraits"
+    "chibi-silver-bob-alchemist-portrait-v1": "portraits",
+    "chibi-empty-triangle-reliquary-v1": "feedback",
+    "chibi-crescent-cup-trophy-v1": "feedback"
   }
 }

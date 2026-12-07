@@ -1,0 +1,751 @@
+{
+  "id": "20261208-043018",
+  "date": "2026-12-08",
+  "time": "04:30:18",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/08/20261208-043018/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/08/20261208-043018/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1695119,
+      "sha256": "40709166cab4d4ba532c1a52d08b011a82d3d53568551227b4768b095cd7d162",
+      "recordedAt": "2026-12-08T04:31:11+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-08T04:30:18+08:00",
+        "resultObservedAt": "2026-12-08T04:30:59+08:00"
+      },
+      "sourceFile": "exec-7d150405-d137-49fa-8fcf-4c64f42cf38f.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-08T04:35:06+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/08/20261208-043018/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1833122,
+      "sha256": "593e29998c0193299a46ae44897a098702ffd4eaa2720ac858cf6197748ceabb",
+      "recordedAt": "2026-12-08T04:31:51+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-08T04:31:11+08:00",
+        "resultObservedAt": "2026-12-08T04:31:39+08:00"
+      },
+      "sourceFile": "exec-f6b7671e-ec46-40bd-9246-29f7f31afc02.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              22,
+              28,
+              35
+            ],
+            [
+              20,
+              27,
+              35
+            ],
+            [
+              21,
+              27,
+              35
+            ],
+            [
+              21,
+              28,
+              36
+            ],
+            [
+              19,
+              24,
+              31
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-08T04:35:06+08:00"
+      }
+    },
+    {
+      "id": "chibi-empty-triangle-reliquary-v1",
+      "label": "空三角宝匣插画",
+      "sourceTemplateId": "empty-reliquary",
+      "sourceTemplatePromptSha256": "3b646d99e33bc5bd609e4182e83a0d9cd91164de46141ecd4605e7f1a1d290a5",
+      "prompt": "Use case: stylized-concept. Asset type: reusable isolated status illustration for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy game art: thick clear cocoa #654c3f outlines, cream #fff7e7 materials, softly rounded chunky toy-like forms, matte hand-painted 3D volume, clean restrained upper-left highlights and mobile-size readability. Honey gold #ffc857 means reward/action; sky cyan #60c9e8 means selection/energy, coral life/danger, mint healing, lavender epic rarity, but use ONLY cream, cocoa and a little honey gold here. No gritty dark-metal realism, photorealism or gothic spikes. ONE square PNG requested 1024x1024 with GENUINELY TRANSPARENT alpha background, preserved soft anti-aliased edges. No solid backdrop, checkerboard, floor, ground plane, cast shadow on a plane, scenery, characters, UI border, text, letters, numbers, logos or watermark. Exactly ONE complete isolated object, NOT an atlas. All parts, including lid, feet, handles and decorations, must fit STRICTLY inside the CENTRAL 70 PERCENT in BOTH axes, with AT LEAST 15 PERCENT fully transparent empty padding on ALL FOUR edges. Scale the entire object down to fit; no clipping. EMPTY INVENTORY illustration: a small OPEN and VISIBLY EMPTY TRIANGULAR-PRISM cream reliquary with three rounded corners, seen in sculptural three-quarter view. A low triangular bowl-like body with cocoa empty interior and a clearly visible EMPTY triangular bottom. One flat TRIANGULAR cream lid is hinged upright at the BACK edge, showing its plain cocoa inner face. One tiny plain honey-gold clasp at the front vertex, small cream hinge fittings and three short rounded cocoa feet. The triangular geometry must remain clear; NOT a circle, oval, hexagon, square, book or arched chest. No contents, cushions, treasure, coins, gems, lock-shaped face, pattern resembling writing or escaping effects. Modest empty-state expression through the quiet object only; no eyes or facial expression. Keep the entire upright lid and every foot inside the central 70 percent. Background around the object and BETWEEN the feet must be truly alpha-transparent; interior bowl is cocoa material, not a filled background.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-empty-triangle-reliquary-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "433db342272ed7d1148e1cb3b83c6a24705aa48adbb8d6affbb679058dec633e",
+      "path": "assets/daily/2026/12/08/20261208-043018/library/chibi-fantasy/chibi-empty-triangle-reliquary-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 676846,
+      "sha256": "9c5da68f6dab8565e7687a113fd6313e14dffbc12cccbafaa3de117d2ab78c5f",
+      "recordedAt": "2026-12-08T04:32:36+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-08T04:31:51+08:00",
+        "resultObservedAt": "2026-12-08T04:32:27+08:00"
+      },
+      "sourceFile": "exec-da4d63ef-c18e-42f2-a975-c80054bead54.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7515643720000306,
+        "visibleAlphaBounds": [
+          282,
+          173,
+          930,
+          1134
+        ],
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "genuineTransparencyVerified": true,
+        "opaqueBackgroundVerified": false,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleCompleteObject": true,
+        "canvasClippingObserved": false,
+        "textOrWatermarkObserved": false,
+        "requestedMarginMet": false,
+        "visibleMarginRatiosLeftTopRightBottom": [
+          0.22488038277511962,
+          0.1379585326953748,
+          0.2583732057416268,
+          0.09569377990430622
+        ],
+        "smallProgramIntegrationTested": false,
+        "multiBackgroundEdgeTested": false,
+        "interiorVisiblyEmpty": true,
+        "reviewedAt": "2026-12-08T04:35:06+08:00"
+      }
+    },
+    {
+      "id": "chibi-crescent-cup-trophy-v1",
+      "label": "新月双耳奖杯插画",
+      "sourceTemplateId": "victory-trophy",
+      "sourceTemplatePromptSha256": "bde92c56f90eaeb702c3a0142ad9b341670e95237a81fb43dc54e22d6ca82580",
+      "prompt": "Use case: stylized-concept. Asset type: reusable isolated status illustration for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy game art: thick clear cocoa #654c3f outlines, cream #fff7e7 materials, softly rounded chunky toy-like forms, matte hand-painted 3D volume, clean restrained upper-left highlights and mobile-size readability. Honey gold #ffc857 means reward/action; sky cyan #60c9e8 means selection/energy, coral life/danger, mint healing, lavender epic rarity, but use ONLY cream, cocoa and a little honey gold here. No gritty dark-metal realism, photorealism or gothic spikes. ONE square PNG requested 1024x1024 with GENUINELY TRANSPARENT alpha background, preserved soft anti-aliased edges. No solid backdrop, checkerboard, floor, ground plane, cast shadow on a plane, scenery, characters, UI border, text, letters, numbers, logos or watermark. Exactly ONE complete isolated object, NOT an atlas. All parts, including lid, feet, handles and decorations, must fit STRICTLY inside the CENTRAL 70 PERCENT in BOTH axes, with AT LEAST 15 PERCENT fully transparent empty padding on ALL FOUR edges. Scale the entire object down to fit; no clipping. VICTORY RESULTS illustration: one complete compact honey-gold award cup on a short cream stem and a low COCOA OVAL pedestal with plain cream top. A shallow rounded gold bowl with a visibly open circular mouth, smooth blank front with ONE raised cream CRESCENT MOON emblem. TWO symmetrical short rounded angular gold handles, each formed as a broad bent ribbon-like loop, with a clearly OPEN ALPHA-TRANSPARENT gap between handle and bowl; NOT wings, stars, petals or twin circular rings. A short narrow cocoa ribbon wraps the stem, with TWO SHORT tails tucked close to the stem. The complete cup has a simple readable victory silhouette, no engraved lettering, no plaques with writing, no crown, confetti, floating sparkles or extra trophies. Cream crescent is a solid relief on the bowl, not a separate floating object. All handle gaps and the area below handles must be truly transparent. Keep the entire pedestal, both handles and both short ribbon tails within the central 70 percent, with at least15 percent empty alpha margin on every side.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-crescent-cup-trophy-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "4ddda8ecb885d790b3c68afec38f4c1027869d87619cf1bd7f4937909d0f826b",
+      "path": "assets/daily/2026/12/08/20261208-043018/library/chibi-fantasy/chibi-crescent-cup-trophy-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 648834,
+      "sha256": "4db3e38a2cc3db61b731a834e64dffe5f8b765bb1f7d8d6944f72ab169baffbc",
+      "recordedAt": "2026-12-08T04:33:30+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-08T04:32:37+08:00",
+        "resultObservedAt": "2026-12-08T04:33:12+08:00"
+      },
+      "sourceFile": "exec-09006610-0513-4a30-bdc4-ee63fd247b43.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7407479478746162,
+        "visibleAlphaBounds": [
+          169,
+          275,
+          1079,
+          1063
+        ],
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "genuineTransparencyVerified": true,
+        "opaqueBackgroundVerified": false,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleCompleteObject": true,
+        "canvasClippingObserved": false,
+        "textOrWatermarkObserved": false,
+        "requestedMarginMet": false,
+        "visibleMarginRatiosLeftTopRightBottom": [
+          0.13476874003189793,
+          0.21929824561403508,
+          0.13955342902711323,
+          0.15231259968102073
+        ],
+        "smallProgramIntegrationTested": false,
+        "multiBackgroundEdgeTested": false,
+        "handleGapAlphaSamples": {
+          "coordinates": [
+            [
+              310,
+              520
+            ],
+            [
+              950,
+              520
+            ]
+          ],
+          "alpha": [
+            0,
+            0
+          ]
+        },
+        "reviewedAt": "2026-12-08T04:35:06+08:00"
+      }
+    }
+  ],
+  "themeId": "feedback",
+  "startedAt": "2026-12-08T04:30:18+08:00",
+  "scheduledFor": "2026-12-08T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-08T04:30:18+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-08T04:30:59+08:00",
+      "outputPath": "assets/daily/2026/12/08/20261208-043018/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-7d150405-d137-49fa-8fcf-4c64f42cf38f.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-08T04:31:11+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-08T04:31:11+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-08T04:31:39+08:00",
+      "outputPath": "assets/daily/2026/12/08/20261208-043018/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-f6b7671e-ec46-40bd-9246-29f7f31afc02.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-08T04:31:51+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-empty-triangle-reliquary-v1",
+      "group": "library",
+      "startedAt": "2026-12-08T04:31:51+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "433db342272ed7d1148e1cb3b83c6a24705aa48adbb8d6affbb679058dec633e",
+      "resultObservedAt": "2026-12-08T04:32:27+08:00",
+      "outputPath": "assets/daily/2026/12/08/20261208-043018/library/chibi-fantasy/chibi-empty-triangle-reliquary-v1.png",
+      "sourceFile": "exec-da4d63ef-c18e-42f2-a975-c80054bead54.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-08T04:32:36+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-crescent-cup-trophy-v1",
+      "group": "library",
+      "startedAt": "2026-12-08T04:32:37+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "4ddda8ecb885d790b3c68afec38f4c1027869d87619cf1bd7f4937909d0f826b",
+      "resultObservedAt": "2026-12-08T04:33:12+08:00",
+      "outputPath": "assets/daily/2026/12/08/20261208-043018/library/chibi-fantasy/chibi-crescent-cup-trophy-v1.png",
+      "sourceFile": "exec-09006610-0513-4a30-bdc4-ee63fd247b43.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-08T04:33:30+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-empty-triangle-reliquary-v1",
+      "label": "空三角宝匣插画",
+      "filename": "chibi-empty-triangle-reliquary-v1.png",
+      "sourceTemplateId": "empty-reliquary",
+      "sourceTemplatePromptSha256": "3b646d99e33bc5bd609e4182e83a0d9cd91164de46141ecd4605e7f1a1d290a5",
+      "prompt": "Use case: stylized-concept. Asset type: reusable isolated status illustration for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy game art: thick clear cocoa #654c3f outlines, cream #fff7e7 materials, softly rounded chunky toy-like forms, matte hand-painted 3D volume, clean restrained upper-left highlights and mobile-size readability. Honey gold #ffc857 means reward/action; sky cyan #60c9e8 means selection/energy, coral life/danger, mint healing, lavender epic rarity, but use ONLY cream, cocoa and a little honey gold here. No gritty dark-metal realism, photorealism or gothic spikes. ONE square PNG requested 1024x1024 with GENUINELY TRANSPARENT alpha background, preserved soft anti-aliased edges. No solid backdrop, checkerboard, floor, ground plane, cast shadow on a plane, scenery, characters, UI border, text, letters, numbers, logos or watermark. Exactly ONE complete isolated object, NOT an atlas. All parts, including lid, feet, handles and decorations, must fit STRICTLY inside the CENTRAL 70 PERCENT in BOTH axes, with AT LEAST 15 PERCENT fully transparent empty padding on ALL FOUR edges. Scale the entire object down to fit; no clipping. EMPTY INVENTORY illustration: a small OPEN and VISIBLY EMPTY TRIANGULAR-PRISM cream reliquary with three rounded corners, seen in sculptural three-quarter view. A low triangular bowl-like body with cocoa empty interior and a clearly visible EMPTY triangular bottom. One flat TRIANGULAR cream lid is hinged upright at the BACK edge, showing its plain cocoa inner face. One tiny plain honey-gold clasp at the front vertex, small cream hinge fittings and three short rounded cocoa feet. The triangular geometry must remain clear; NOT a circle, oval, hexagon, square, book or arched chest. No contents, cushions, treasure, coins, gems, lock-shaped face, pattern resembling writing or escaping effects. Modest empty-state expression through the quiet object only; no eyes or facial expression. Keep the entire upright lid and every foot inside the central 70 percent. Background around the object and BETWEEN the feet must be truly alpha-transparent; interior bowl is cocoa material, not a filled background.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-empty-triangle-reliquary-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "433db342272ed7d1148e1cb3b83c6a24705aa48adbb8d6affbb679058dec633e"
+    },
+    {
+      "id": "chibi-crescent-cup-trophy-v1",
+      "label": "新月双耳奖杯插画",
+      "filename": "chibi-crescent-cup-trophy-v1.png",
+      "sourceTemplateId": "victory-trophy",
+      "sourceTemplatePromptSha256": "bde92c56f90eaeb702c3a0142ad9b341670e95237a81fb43dc54e22d6ca82580",
+      "prompt": "Use case: stylized-concept. Asset type: reusable isolated status illustration for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy game art: thick clear cocoa #654c3f outlines, cream #fff7e7 materials, softly rounded chunky toy-like forms, matte hand-painted 3D volume, clean restrained upper-left highlights and mobile-size readability. Honey gold #ffc857 means reward/action; sky cyan #60c9e8 means selection/energy, coral life/danger, mint healing, lavender epic rarity, but use ONLY cream, cocoa and a little honey gold here. No gritty dark-metal realism, photorealism or gothic spikes. ONE square PNG requested 1024x1024 with GENUINELY TRANSPARENT alpha background, preserved soft anti-aliased edges. No solid backdrop, checkerboard, floor, ground plane, cast shadow on a plane, scenery, characters, UI border, text, letters, numbers, logos or watermark. Exactly ONE complete isolated object, NOT an atlas. All parts, including lid, feet, handles and decorations, must fit STRICTLY inside the CENTRAL 70 PERCENT in BOTH axes, with AT LEAST 15 PERCENT fully transparent empty padding on ALL FOUR edges. Scale the entire object down to fit; no clipping. VICTORY RESULTS illustration: one complete compact honey-gold award cup on a short cream stem and a low COCOA OVAL pedestal with plain cream top. A shallow rounded gold bowl with a visibly open circular mouth, smooth blank front with ONE raised cream CRESCENT MOON emblem. TWO symmetrical short rounded angular gold handles, each formed as a broad bent ribbon-like loop, with a clearly OPEN ALPHA-TRANSPARENT gap between handle and bowl; NOT wings, stars, petals or twin circular rings. A short narrow cocoa ribbon wraps the stem, with TWO SHORT tails tucked close to the stem. The complete cup has a simple readable victory silhouette, no engraved lettering, no plaques with writing, no crown, confetti, floating sparkles or extra trophies. Cream crescent is a solid relief on the bowl, not a separate floating object. All handle gaps and the area below handles must be truly transparent. Keep the entire pedestal, both handles and both short ribbon tails within the central 70 percent, with at least15 percent empty alpha margin on every side.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-crescent-cup-trophy-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "4ddda8ecb885d790b3c68afec38f4c1027869d87619cf1bd7f4937909d0f826b"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月7日最近同提示词哈希样本并排看，VALERAN改为CHAMPION，仍42级，尖耳消失、头发新增金叶饰；六项统计由两列三行改为一列六行，图标、数值与右侧狮旗变化。HP仍3420/3420，MP变1280/1820、XP变58340/80000，数值条由整块面板变三个独立框。",
+        "按钮上衣图标改为砧，背包新增INVENTORY(8)标题、每格数量1与长剑青色选中框，仍4列2行8件。弹窗删火盆，月桂移到标题两侧，按钮和副标题保留。导航从左半宽5项改为全宽6项，删EQUIPMENT/TALENTS，增QUESTS/ACHIEVEMENTS/SETTINGS，选中由OVERVIEW转INVENTORY。",
+        "徽章改为LEGENDARY/EQUIPPED/CURSED/BUFF四个并圆角更大。新增STATUS BADGES、CONTROLS、DROPDOWN、PAGINATION标题；控制区两个开关、两个复选、两个单选，另新增All Items下拉和1/2/3页码。主要文字可读、无画布裁切，细字与交互未验收。",
+        "主观判断：组件种类和布局变化显著，但随机差异可能影响输出，不能据此判断能力趋势。模型unreported、种子null；本次没有训练模型，单次差异不构成升级证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月7日同哈希样本并排看，长剑由倾斜变竖直，剑身新增纵向纹饰；盾面卷纹更繁、中心青晶和金边变化。紫戒纹饰和宝石位置变化，红瓶新增红蜡封及叶形压纹、绳结和液面改变。",
+        "双头斧由倾斜变竖直，钢盔由朝右变朝左，面罩、铆钉与冠脊变化。卷轴金印月桂改为树纹，红带和卷边形状变化；青晶主晶、碎晶与石基变化。仍4列2行8件，顺序正确，无文字、水印、跨格重叠或画布裁切。",
+        "保留偏差：多个主体仍超出格内中央60%，20%四边留白不足；背景非严格统一#171c24，中线有轻微接缝色差。保留原始输出不重抽或修图。主观上细节差异不等于质量提升，随机性限制判断，本次不是训练或升级证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "canvasClippingObserved": false,
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              22,
+              28,
+              35
+            ],
+            [
+              20,
+              27,
+              35
+            ],
+            [
+              21,
+              27,
+              35
+            ],
+            [
+              21,
+              28,
+              36
+            ],
+            [
+              19,
+              24,
+              31
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261207-043120",
+        "date": "2026-12-07",
+        "path": "assets/daily/2026/12/07/20261207-043120/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-empty-triangle-reliquary-v1",
+      "type": "library-review",
+      "observations": [
+        "单件圆角三角宝匣，三角形上翻盖、可可空内腔与三角底可辨，三只短脚、奶油铰链和金色前扣完整。内部无物品、金币或宝石，无文字、水印、地面或额外物体。相对旧圆匣和六角匣，轮廓不同，归Q版奇幻/状态反馈。",
+        "真实RGBA透明背景，alpha范围0–255，约75.16%像素完全透明，物体与脚间背景保留透明；盖与脚未截断。保留偏差：实际1254×1254而非请求1024×1024；可见alpha边界[282,173,930,1134]，上下透明留白约13.8%与9.6%，未达四边15%。",
+        "保持原始尺寸、颜色和字节，不缩放、去边或重抽。尚未验证不同背景上的抗锯齿边缘与小程序空背包控件实际显示。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "genuineTransparencyVerified": true,
+        "opaqueBackgroundVerified": false,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleCompleteObject": true,
+        "canvasClippingObserved": false,
+        "textOrWatermarkObserved": false,
+        "requestedMarginMet": false,
+        "visibleMarginRatiosLeftTopRightBottom": [
+          0.22488038277511962,
+          0.1379585326953748,
+          0.2583732057416268,
+          0.09569377990430622
+        ],
+        "smallProgramIntegrationTested": false,
+        "multiBackgroundEdgeTested": false,
+        "interiorVisiblyEmpty": true
+      }
+    },
+    {
+      "assetId": "chibi-crescent-cup-trophy-v1",
+      "type": "library-review",
+      "observations": [
+        "单件新月奖杯，开口金杯、奶油月牙浮雕、两侧折带式双耳、奶油短柱、可可双尾缎带和椭圆底座可辨。月牙及圆角折耳与旧翼星、双圆环奖杯有区分；无文字、铭牌内容、散粒、角色或水印，归Q版奇幻/状态反馈。",
+        "真实RGBA透明背景，alpha范围0–255，约74.07%像素完全透明；两侧把手孔隙抽样alpha均0，完整杯体无裁切。保留偏差：实际1254×1254而非请求1024×1024；可见alpha边界[169,275,1079,1063]，左右留白约13.5%与14.0%，未完全达到15%。",
+        "杯体较深而非特别浅，底座奶油顶边略宽。保留原始字节，不缩放、修图或重抽；尚未测试不同背景上的边缘表现与小程序结算布局接入。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "genuineTransparencyVerified": true,
+        "opaqueBackgroundVerified": false,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "singleCompleteObject": true,
+        "canvasClippingObserved": false,
+        "textOrWatermarkObserved": false,
+        "requestedMarginMet": false,
+        "visibleMarginRatiosLeftTopRightBottom": [
+          0.13476874003189793,
+          0.21929824561403508,
+          0.13955342902711323,
+          0.15231259968102073
+        ],
+        "smallProgramIntegrationTested": false,
+        "multiBackgroundEdgeTested": false,
+        "handleGapAlphaSamples": {
+          "coordinates": [
+            [
+              310,
+              520
+            ],
+            [
+              950,
+              520
+            ]
+          ],
+          "alpha": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "notes": [
+    "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+    "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+    "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+    "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+    "已查看12月1日空圆匣与翼星奖杯；本次补充空三角宝匣与新月双耳奖杯，沿用单物体方形插画、中央70%构图、尺寸和透明背景设置。",
+    "保留所有原图及可见偏差；未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-08T04:35:06+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-07",
+    "reviewedAt": "2026-12-08T04:35:06+08:00"
+  }
+}
