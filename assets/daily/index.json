@@ -33699,6 +33699,938 @@
         "comparisonDate": "2026-12-07",
         "reviewedAt": "2026-12-08T04:35:06+08:00"
       }
+    },
+    {
+      "id": "20261209-043217",
+      "date": "2026-12-09",
+      "time": "04:32:17",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/09/20261209-043217/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/09/20261209-043217/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1667850,
+          "sha256": "deb9395b410195ec649e7d7936901abc507c6317937eb22e8e915ca425ec612a",
+          "recordedAt": "2026-12-09T04:33:11+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-09T04:32:18+08:00",
+            "resultObservedAt": "2026-12-09T04:33:00+08:00"
+          },
+          "sourceFile": "exec-1f53aac5-3182-4904-b003-2d06126ea325.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-09T04:36:55+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/09/20261209-043217/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1797126,
+          "sha256": "4bf845dc2180bd13caa5e3c9bd3a0cf024b12e19dde7c4ac10bd2f31c8f28cfe",
+          "recordedAt": "2026-12-09T04:33:58+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-09T04:33:11+08:00",
+            "resultObservedAt": "2026-12-09T04:33:44+08:00"
+          },
+          "sourceFile": "exec-73bfa7ba-ab4f-4b47-b6ea-6690d1b00591.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  24,
+                  30,
+                  37
+                ],
+                [
+                  25,
+                  32,
+                  39
+                ],
+                [
+                  25,
+                  30,
+                  38
+                ],
+                [
+                  26,
+                  32,
+                  40
+                ],
+                [
+                  22,
+                  27,
+                  34
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-09T04:36:55+08:00"
+          }
+        },
+        {
+          "id": "chibi-playtrial-modes-v1",
+          "label": "游艺试炼入口图集",
+          "sourceTemplateId": "mode-atlas",
+          "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+          "prompt": "Use case: stylized-concept. Asset type: reusable sculptural NAVIGATION ENTRY icon atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: chunky rounded silhouettes, thick clear cocoa #654c3f outlines, cream #fff7e7 materials and cocoa wood/leather, matte hand-painted toy-like 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward, sky cyan #60c9e8 ONLY for selection or energy, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. No coral, mint or lavender needed here. No gritty dark-metal realism, photorealism, gothic spikes or characters. Create ONE landscape opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete icon groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent. No gutters, visible grid, UI frames, text, letters, numbers, writing-like runes, logos, watermark or scenery. Center each ENTIRE icon including local shadow, poles and protrusions inside the CENTRAL 60 PERCENT of its own cell in BOTH axes, leaving AT LEAST TWENTY PERCENT clear empty padding on ALL FOUR sides of EACH cell. Scale all icons down to fit, maintain consistent lighting and visual weight, no cross-cell overlap. Eight new MINI-GAME AND TRIAL entry objects. ROW ONE left to right: 1 one short cocoa pole bearing a small cream-and-cocoa CHECKERED racing flag with four broad square patches and one gold finial, no letters, for race challenge; 2 one compact cream-and-cocoa four-by-four chessboard with ONE short gold pawn standing near the center, a single self-contained group for tactical trial, no other chessmen; 3 one squat honey-gold spinning top with cream point and cocoa center stripe, no spinning trails, for spinning duel; 4 two short cream relay batons joined by a cocoa loop with tiny gold end caps as one group, for cooperative relay. ROW TWO left to right: 5 one tiny rounded cream harp with cocoa frame and exactly three gold strings for rhythm challenge, no musical notes; 6 one compact cream sled with cocoa curved runners and a short gold front grip, no snow, rope or rider, for sliding trial; 7 one short Y-shaped cocoa dowsing rod hovering closely over ONE small honey-gold ore nugget as one compact group for treasure hunt, no glow or map; 8 one small upright circular cream archery target with exactly two broad cocoa concentric rings and a gold center on a short cocoa stand, no arrows or writing, for marksmanship. These are toy-like mode symbols, not eight scenes. Avoid old training dummy, arena gate, tower, compass, flags crossed together, map, shields, portal, monster door, bridge, hourglass, pet egg, fishing rod, glider and airship.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-playtrial-modes-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "87bd53f875b9a67428245102c83a5d4f80473128a6349175bbe21f66cb8a7719",
+          "path": "assets/daily/2026/12/09/20261209-043217/library/chibi-fantasy/chibi-playtrial-modes-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1342446,
+          "sha256": "5bc6a4fe5da6db69997e4bb957d5594d6b028558b0952c3cbcce4230ed0c1586",
+          "recordedAt": "2026-12-09T04:34:39+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-09T04:33:59+08:00",
+            "resultObservedAt": "2026-12-09T04:34:26+08:00"
+          },
+          "sourceFile": "exec-55c8de17-2d9a-4524-95db-c5dbeb058102.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  225
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  252,
+                  242,
+                  227
+                ],
+                [
+                  252,
+                  242,
+                  222
+                ],
+                [
+                  253,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "reviewedAt": "2026-12-09T04:36:55+08:00"
+          }
+        },
+        {
+          "id": "chibi-archive-connection-utilities-v1",
+          "label": "档案连接功能入口图集",
+          "sourceTemplateId": "utility-atlas",
+          "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+          "prompt": "Use case: stylized-concept. Asset type: reusable sculptural NAVIGATION ENTRY icon atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: chunky rounded silhouettes, thick clear cocoa #654c3f outlines, cream #fff7e7 materials and cocoa wood/leather, matte hand-painted toy-like 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward, sky cyan #60c9e8 ONLY for selection or energy, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. No coral, mint or lavender needed here. No gritty dark-metal realism, photorealism, gothic spikes or characters. Create ONE landscape opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete icon groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent. No gutters, visible grid, UI frames, text, letters, numbers, writing-like runes, logos, watermark or scenery. Center each ENTIRE icon including local shadow, poles and protrusions inside the CENTRAL 60 PERCENT of its own cell in BOTH axes, leaving AT LEAST TWENTY PERCENT clear empty padding on ALL FOUR sides of EACH cell. Scale all icons down to fit, maintain consistent lighting and visual weight, no cross-cell overlap. Eight new ARCHIVE, ACCOUNT AND CONNECTION utility-entry objects. ROW ONE left to right: 1 one rounded cream floppy-disk save token with cocoa shutter inset and a small gold bottom panel, entirely blank, for local progress save; 2 one small cream padlock with cocoa shackle and a short gold key resting tightly alongside it as ONE compact group for account security, no keyhole resembling letters; 3 one thick cream eye-shaped relief with cocoa iris and pupil, no face or lashes, for visibility control; 4 two thick cream curved arrows chasing each other in a compact circle, one short cyan selected edge only, for refresh. ROW TWO left to right: 5 one squat sculpted cream cloud resting above a SHORT contained cyan energy-link bar, not raining, for cloud progress sync; 6 one compact cocoa abacus with exactly three cream horizontal rods and small gold beads, no digits, for resource statistics; 7 one short cream two-pin plug facing a matching cocoa socket with a TINY contained cyan energy link between them, no long wires or lightning, for connection recovery; 8 two closed overlapping cream file folders with cocoa seams and one plain gold tab, no paper sheets or writing, for archive browser. These are game UI utility props, not screenshots or modern realistic electronics. No coins, extra icons, selected UI borders or loose particles. Avoid old backpack, gear, letter, ledger, forge, timer, medal, map, calendar, roster tiles, quill, horn, talent book, camera, clothing, palette, magnifier, scale, mortar, chat, bell, stamp, ticket, friendship hands, guildhall, mailbox, costume mask, workbench and sliders.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-archive-connection-utilities-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "7be6949ea28e48ae405e9ec5ea9cd0c40b1452dd4667b20b158224bfd6b99ac4",
+          "path": "assets/daily/2026/12/09/20261209-043217/library/chibi-fantasy/chibi-archive-connection-utilities-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1375411,
+          "sha256": "2129e253808548423838a2d47500d98579b086f8628c5fa7fa88234f38dc3c31",
+          "recordedAt": "2026-12-09T04:35:35+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-09T04:34:40+08:00",
+            "resultObservedAt": "2026-12-09T04:35:14+08:00"
+          },
+          "sourceFile": "exec-35c8d85a-e9ea-444d-bb52-4943e70f4f84.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  242,
+                  225
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  252,
+                  243,
+                  230
+                ],
+                [
+                  252,
+                  242,
+                  225
+                ],
+                [
+                  254,
+                  245,
+                  232
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "reviewedAt": "2026-12-09T04:36:55+08:00"
+          }
+        }
+      ],
+      "themeId": "navigation",
+      "startedAt": "2026-12-09T04:32:17+08:00",
+      "scheduledFor": "2026-12-09T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-09T04:32:18+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-09T04:33:00+08:00",
+          "outputPath": "assets/daily/2026/12/09/20261209-043217/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-1f53aac5-3182-4904-b003-2d06126ea325.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-09T04:33:11+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-09T04:33:11+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-09T04:33:44+08:00",
+          "outputPath": "assets/daily/2026/12/09/20261209-043217/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-73bfa7ba-ab4f-4b47-b6ea-6690d1b00591.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-09T04:33:58+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-playtrial-modes-v1",
+          "group": "library",
+          "startedAt": "2026-12-09T04:33:59+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "87bd53f875b9a67428245102c83a5d4f80473128a6349175bbe21f66cb8a7719",
+          "resultObservedAt": "2026-12-09T04:34:26+08:00",
+          "outputPath": "assets/daily/2026/12/09/20261209-043217/library/chibi-fantasy/chibi-playtrial-modes-v1.png",
+          "sourceFile": "exec-55c8de17-2d9a-4524-95db-c5dbeb058102.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-09T04:34:39+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-archive-connection-utilities-v1",
+          "group": "library",
+          "startedAt": "2026-12-09T04:34:40+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "7be6949ea28e48ae405e9ec5ea9cd0c40b1452dd4667b20b158224bfd6b99ac4",
+          "resultObservedAt": "2026-12-09T04:35:14+08:00",
+          "outputPath": "assets/daily/2026/12/09/20261209-043217/library/chibi-fantasy/chibi-archive-connection-utilities-v1.png",
+          "sourceFile": "exec-35c8d85a-e9ea-444d-bb52-4943e70f4f84.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-09T04:35:35+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-playtrial-modes-v1",
+          "label": "游艺试炼入口图集",
+          "filename": "chibi-playtrial-modes-v1.png",
+          "sourceTemplateId": "mode-atlas",
+          "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+          "prompt": "Use case: stylized-concept. Asset type: reusable sculptural NAVIGATION ENTRY icon atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: chunky rounded silhouettes, thick clear cocoa #654c3f outlines, cream #fff7e7 materials and cocoa wood/leather, matte hand-painted toy-like 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward, sky cyan #60c9e8 ONLY for selection or energy, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. No coral, mint or lavender needed here. No gritty dark-metal realism, photorealism, gothic spikes or characters. Create ONE landscape opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete icon groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent. No gutters, visible grid, UI frames, text, letters, numbers, writing-like runes, logos, watermark or scenery. Center each ENTIRE icon including local shadow, poles and protrusions inside the CENTRAL 60 PERCENT of its own cell in BOTH axes, leaving AT LEAST TWENTY PERCENT clear empty padding on ALL FOUR sides of EACH cell. Scale all icons down to fit, maintain consistent lighting and visual weight, no cross-cell overlap. Eight new MINI-GAME AND TRIAL entry objects. ROW ONE left to right: 1 one short cocoa pole bearing a small cream-and-cocoa CHECKERED racing flag with four broad square patches and one gold finial, no letters, for race challenge; 2 one compact cream-and-cocoa four-by-four chessboard with ONE short gold pawn standing near the center, a single self-contained group for tactical trial, no other chessmen; 3 one squat honey-gold spinning top with cream point and cocoa center stripe, no spinning trails, for spinning duel; 4 two short cream relay batons joined by a cocoa loop with tiny gold end caps as one group, for cooperative relay. ROW TWO left to right: 5 one tiny rounded cream harp with cocoa frame and exactly three gold strings for rhythm challenge, no musical notes; 6 one compact cream sled with cocoa curved runners and a short gold front grip, no snow, rope or rider, for sliding trial; 7 one short Y-shaped cocoa dowsing rod hovering closely over ONE small honey-gold ore nugget as one compact group for treasure hunt, no glow or map; 8 one small upright circular cream archery target with exactly two broad cocoa concentric rings and a gold center on a short cocoa stand, no arrows or writing, for marksmanship. These are toy-like mode symbols, not eight scenes. Avoid old training dummy, arena gate, tower, compass, flags crossed together, map, shields, portal, monster door, bridge, hourglass, pet egg, fishing rod, glider and airship.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-playtrial-modes-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "87bd53f875b9a67428245102c83a5d4f80473128a6349175bbe21f66cb8a7719"
+        },
+        {
+          "id": "chibi-archive-connection-utilities-v1",
+          "label": "档案连接功能入口图集",
+          "filename": "chibi-archive-connection-utilities-v1.png",
+          "sourceTemplateId": "utility-atlas",
+          "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+          "prompt": "Use case: stylized-concept. Asset type: reusable sculptural NAVIGATION ENTRY icon atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: chunky rounded silhouettes, thick clear cocoa #654c3f outlines, cream #fff7e7 materials and cocoa wood/leather, matte hand-painted toy-like 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward, sky cyan #60c9e8 ONLY for selection or energy, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. No coral, mint or lavender needed here. No gritty dark-metal realism, photorealism, gothic spikes or characters. Create ONE landscape opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete icon groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent. No gutters, visible grid, UI frames, text, letters, numbers, writing-like runes, logos, watermark or scenery. Center each ENTIRE icon including local shadow, poles and protrusions inside the CENTRAL 60 PERCENT of its own cell in BOTH axes, leaving AT LEAST TWENTY PERCENT clear empty padding on ALL FOUR sides of EACH cell. Scale all icons down to fit, maintain consistent lighting and visual weight, no cross-cell overlap. Eight new ARCHIVE, ACCOUNT AND CONNECTION utility-entry objects. ROW ONE left to right: 1 one rounded cream floppy-disk save token with cocoa shutter inset and a small gold bottom panel, entirely blank, for local progress save; 2 one small cream padlock with cocoa shackle and a short gold key resting tightly alongside it as ONE compact group for account security, no keyhole resembling letters; 3 one thick cream eye-shaped relief with cocoa iris and pupil, no face or lashes, for visibility control; 4 two thick cream curved arrows chasing each other in a compact circle, one short cyan selected edge only, for refresh. ROW TWO left to right: 5 one squat sculpted cream cloud resting above a SHORT contained cyan energy-link bar, not raining, for cloud progress sync; 6 one compact cocoa abacus with exactly three cream horizontal rods and small gold beads, no digits, for resource statistics; 7 one short cream two-pin plug facing a matching cocoa socket with a TINY contained cyan energy link between them, no long wires or lightning, for connection recovery; 8 two closed overlapping cream file folders with cocoa seams and one plain gold tab, no paper sheets or writing, for archive browser. These are game UI utility props, not screenshots or modern realistic electronics. No coins, extra icons, selected UI borders or loose particles. Avoid old backpack, gear, letter, ledger, forge, timer, medal, map, calendar, roster tiles, quill, horn, talent book, camera, clothing, palette, magnifier, scale, mortar, chat, bell, stamp, ticket, friendship hands, guildhall, mailbox, costume mask, workbench and sliders.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-archive-connection-utilities-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "7be6949ea28e48ae405e9ec5ea9cd0c40b1452dd4667b20b158224bfd6b99ac4"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月8日最近同哈希样本并排看，布局从左背包/右人物变成左下人物、中上背包、右上竖排弹窗；白发女CHAMPION改为黑发胡须男VALEN，仍42级，新增BATTLE RATING18760，属性改为ATTACK/DEFENSE/AGILITY/CRIT RATE/CRIT DMG/RESILIENCE。数值条改3420/4000、780/1000、56200/80000。",
+            "背包仍4列2行8件，移除格内数量并新增容量8/40；剑角度反转，头盔新增红缨。EQUIP图标由砧变上衣，弹窗按钮由BATTLE左/CANCEL右改为CANCEL左/BATTLE右，副标题换行并改CHALLENGE A WORTHY FOE。导航从全宽6项变右半宽5项，删QUESTS/ACHIEVEMENTS/SETTINGS、增EQUIPMENT/TALENTS，选中由INVENTORY转EQUIPMENT。",
+            "徽章由4个变6个并分两行，新增DEBUFF/COOLDOWN。控件名改为Auto Battle/Skill Preview、Show Combat Text/Lock Equipment、Single Battle/Continuous，下拉改Difficulty: Normal，移除页码。主要文字可读，无画布裁切；细字和交互未验收。主观上布局和信息变化不代表质量趋势，随机差异可能影响输出；模型unreported、种子null，本次没有训练模型，单次差异不构成升级证据。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月8日同哈希样本并排看，剑与斧仍竖直，但剑身纹饰减少、柄首变化；盾面更简洁、中心青晶较小、铆钉形状变化。紫戒宝石与镂空纹饰改变，红瓶删红蜡封，绳结与液面气泡变化。",
+            "钢盔由朝左变朝右，冠部与底沿新增卷纹；卷轴金印由树纹变月桂，红带和卷边变化；青晶簇和底石形状变化。4列2行8件顺序保持，无文字、水印、跨格重叠或画布裁切。",
+            "保留偏差：多个物件仍超出格内中央60%，20%四边留白不足，背景不是严格统一#171c24。原图字节完整保留，不重抽或修图；主观上细节变化不等于质量提升，随机性限制趋势判断，本次不是训练或升级证据。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  24,
+                  30,
+                  37
+                ],
+                [
+                  25,
+                  32,
+                  39
+                ],
+                [
+                  25,
+                  30,
+                  38
+                ],
+                [
+                  26,
+                  32,
+                  40
+                ],
+                [
+                  22,
+                  27,
+                  34
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261208-043018",
+            "date": "2026-12-08",
+            "path": "assets/daily/2026/12/08/20261208-043018/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-playtrial-modes-v1",
+          "type": "library-review",
+          "observations": [
+            "4列2行8组，顺序为竞速旗、棋盘与棋子、陀螺、接力双棒、竖琴、雪橇、探矿杖与矿块、箭靶。数量与顺序完整，无文字、水印、跨格重叠或画布裁切；相对旧远征题材有不同玩法轮廓。",
+            "奶油可可与蜂蜜金语义一致，归Q版奇幻/玩法入口。保留偏差：接力双棒较像健身握把，箭靶仅一圈明显宽可可环，外圈接近细描边而非两圈宽环；棋盘和竖琴细线需要缩小辨识验证。",
+            "多个物件及局部投影超出格内中央60%，20%留白不足；背景有轻微纹理渐变，非严格纯色。原图不透明，未裁为单件或接入小程序按钮，不重抽、修图或缩放。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  225
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  252,
+                  242,
+                  227
+                ],
+                [
+                  252,
+                  242,
+                  222
+                ],
+                [
+                  253,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false
+          }
+        },
+        {
+          "assetId": "chibi-archive-connection-utilities-v1",
+          "type": "library-review",
+          "observations": [
+            "4列2行8组，顺序为存档软盘、钥匙与锁、可视眼睛、刷新箭头、云端进度、资源算盘、插头插座、档案文件夹。算盘3根横杆与两针插头可辨，无文字、水印、跨格重叠或画布裁切，拓展旧成长和社交功能。",
+            "奶油可可玩具感一致，金色用于操作，青色用于选中与能量连接，归Q版奇幻/玩法入口。保留偏差：刷新箭头青色占据大面积而非短边；云朵新增卷纹与支架，文件夹有开口层叠而非完全闭合；后续需验证小尺寸和用户对功能的理解。",
+            "多个物件及投影留白不足20%，背景有轻微纹理渐变。所有输出原样保留；图集未拆为透明单件，也未验收小程序真实按钮命中区域和交互。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  242,
+                  225
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  252,
+                  243,
+                  230
+                ],
+                [
+                  252,
+                  242,
+                  225
+                ],
+                [
+                  254,
+                  245,
+                  232
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false
+          }
+        }
+      ],
+      "notes": [
+        "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+        "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+        "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+        "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+        "已查看11月25日远征玩法与成长功能图集，并核对早期导航提示词；本次补充游艺试炼与档案连接功能，各8组，沿用4列2行图集、尺寸和不透明背景设置。",
+        "保留所有原图及可见偏差；未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-09T04:36:55+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-08",
+        "reviewedAt": "2026-12-09T04:36:55+08:00"
+      }
     }
   ]
 }
