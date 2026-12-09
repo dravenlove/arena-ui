@@ -1,0 +1,934 @@
+{
+  "id": "20261210-043608",
+  "date": "2026-12-10",
+  "time": "04:36:08",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/10/20261210-043608/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/10/20261210-043608/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1682893,
+      "sha256": "a04920b476d037248814989770a35e120c3359b820f0cb093a9391c37b18ef54",
+      "recordedAt": "2026-12-10T04:37:09+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-10T04:36:09+08:00",
+        "resultObservedAt": "2026-12-10T04:36:55+08:00"
+      },
+      "sourceFile": "exec-27013876-d6a7-45b1-a04a-795514b82f44.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true,
+        "inventoryCellContentClippingObserved": true,
+        "reviewedAt": "2026-12-10T04:41:15+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/10/20261210-043608/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1790853,
+      "sha256": "d06d696ad14785fc0d7870b2aeee08e122b7d8feb3dace75e2cc1bdb18d2d1af",
+      "recordedAt": "2026-12-10T04:37:52+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-10T04:37:10+08:00",
+        "resultObservedAt": "2026-12-10T04:37:38+08:00"
+      },
+      "sourceFile": "exec-fad7b46e-017a-4aa2-8a3b-f47ebcaa054b.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              31,
+              37
+            ],
+            [
+              25,
+              32,
+              40
+            ],
+            [
+              25,
+              30,
+              38
+            ],
+            [
+              25,
+              31,
+              39
+            ],
+            [
+              22,
+              27,
+              34
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-10T04:41:15+08:00"
+      }
+    },
+    {
+      "id": "chibi-martial-arms-v1",
+      "label": "武术兵器图集",
+      "sourceTemplateId": "weapons-atlas",
+      "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+      "prompt": "Use case: stylized-concept. Asset type: reusable EQUIPMENT INVENTORY atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 blade/armor surfaces, cocoa wood/leather, soft hand-painted 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward fittings, sky cyan #60c9e8 ONLY for magical energy/selection, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. These ordinary items use ONLY cream, cocoa and restrained honey gold. No gritty dark-metal realism, photorealism, gothic spikes, characters or body parts. ONE landscape fully opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT complete isolated equipment groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Center the ENTIRE group including tips, cords, straps and local shadow inside the CENTRAL 60 PERCENT of its cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EACH cell. Shorten long weapons into chibi proportions, scale them down to fit, consistent visual weight, no cross-cell overlap. No text, letters, numbers, runes, labels, UI frames, logos, watermark, scenery, loose particles, firing/action effects or extra items. Eight new MARTIAL WEAPON inventory groups, not real construction diagrams. ROW ONE left to right: 1 one SHORT cream broad-bladed glaive with a gently curved single blade on a short cocoa pole and plain gold collar, no axe side blade; 2 one SHORT monk spade with a wide rounded cream shovel-like head at one end and a SMALL cream crescent at the opposite end of the cocoa shaft, one connected compact weapon; 3 one SHORT cream partisan spearhead with two broad rounded side lobes and a cocoa haft, distinct from a leaf spear and halberd; 4 one SHORT cream TWO-PRONG war fork on a cocoa grip with a gold collar, EXACTLY TWO parallel blunt prongs, not trident. ROW TWO left to right: 5 one short cream swordbreaker parrying blade with three LARGE rounded notches down ONE side, a cocoa grip and gold guard, not a saw or comb; 6 one matched pair of compact cream deer-horn knives, each with TWO broad crossing crescent curves around a short cocoa center grip, no actual animal horn, held close as ONE group; 7 one cocoa THREE-SECTION STAFF with cream end caps and TWO SHORT gold connector links, all THREE stick sections folded close into one compact zigzag group; 8 one SHORT blunt cream rope-dart head attached to a neatly COILED cocoa cord, all loose line tucked closely inside one compact group, no hand or separate projectile. No greatsword, boarding anchor, double-ended saber, chain blade, harpoon launcher, bolo weights, push dagger or cleaver from the previous batch. Rounded friendly toy materials; no razor sharp tips or gore.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "benchmarkId": null,
+      "promptVersion": "chibi-martial-arms-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "7c8acf4447931d46cda440eb0e20e73760489b4074a2faef90d664f3aba900f3",
+      "path": "assets/daily/2026/12/10/20261210-043608/library/chibi-fantasy/chibi-martial-arms-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1373240,
+      "sha256": "5929e1d30dfb6b97ade94aee5ecb5f8c72fd92878ccab7c9742201fc7d8ef0b9",
+      "recordedAt": "2026-12-10T04:38:41+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-10T04:37:54+08:00",
+        "resultObservedAt": "2026-12-10T04:38:28+08:00"
+      },
+      "sourceFile": "exec-4b1c21b0-ca30-48df-848d-57df2becc6fd.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              251,
+              243,
+              229
+            ],
+            [
+              251,
+              242,
+              226
+            ],
+            [
+              253,
+              245,
+              232
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-10T04:41:15+08:00"
+      }
+    },
+    {
+      "id": "chibi-frontier-gear-v1",
+      "label": "边地护具图集",
+      "sourceTemplateId": "armor-atlas",
+      "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+      "prompt": "Use case: stylized-concept. Asset type: reusable EQUIPMENT INVENTORY atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 blade/armor surfaces, cocoa wood/leather, soft hand-painted 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward fittings, sky cyan #60c9e8 ONLY for magical energy/selection, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. These ordinary items use ONLY cream, cocoa and restrained honey gold. No gritty dark-metal realism, photorealism, gothic spikes, characters or body parts. ONE landscape fully opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT complete isolated equipment groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Center the ENTIRE group including tips, cords, straps and local shadow inside the CENTRAL 60 PERCENT of its cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EACH cell. Shorten long weapons into chibi proportions, scale them down to fit, consistent visual weight, no cross-cell overlap. No text, letters, numbers, runes, labels, UI frames, logos, watermark, scenery, loose particles, firing/action effects or extra items. Eight new FRONTIER ARMOR AND CARRY GEAR inventory groups, empty wearable props, no mannequin. ROW ONE left to right: 1 one soft rounded cream quilted arming cap with cocoa stitched seams and short ear flaps, no hood, brim or face; 2 one compact cream LAMELLAR COAT with short sleeves and a cocoa overlapping rectangular-panel pattern, gold side fastenings, distinct from a sleeveless scale vest; 3 one matched pair of rounded cream plated SABATONS with three broad overlapping toe segments and cocoa soles, empty metal shoes with no legs; 4 one matched pair of thick cream protective MITTEN gauntlets with cocoa palms and a plain gold cuff rivet, one mitten thumb each, no separate finger shapes or hands. ROW TWO left to right: 5 one small circular cream WOVEN-WICKER shield with a cocoa braided edge and a plain gold central boss, visibly woven rather than wooden planks; 6 one short cocoa EMPTY QUIVER with cream padded rim and small gold strap buckle, no arrows and no bow; 7 one compact cocoa DIAGONAL BALDRIC shoulder harness folded into a short X with a cream padded crossing and ONE small gold buckle, straps held close, no weapon; 8 one rounded cream BACKPLATE viewed from the rear with a cocoa central spine seam and TWO SHORT cocoa shoulder straps, no breastplate chest relief or body. Avoid old mount faceplate, saddle, stirrups, horseshoes, breastcollar, bridle, flank armor and tailguard. Distinct silhouettes and clear empty openings; all pairs remain in one cell.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "benchmarkId": null,
+      "promptVersion": "chibi-frontier-gear-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "73ae6151138da2920323966dd1094cbed146bec9ec5eac41e90368c5387b9069",
+      "path": "assets/daily/2026/12/10/20261210-043608/library/chibi-fantasy/chibi-frontier-gear-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1584472,
+      "sha256": "55e472fd300c09259b2f205bb6151b8b03e1db859eeb9521d4fd412e75bd50a8",
+      "recordedAt": "2026-12-10T04:39:42+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-10T04:38:43+08:00",
+        "resultObservedAt": "2026-12-10T04:39:19+08:00"
+      },
+      "sourceFile": "exec-ca49069a-bc72-4fca-82dc-6a9232c40159.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              241,
+              224
+            ],
+            [
+              251,
+              242,
+              223
+            ],
+            [
+              251,
+              242,
+              228
+            ],
+            [
+              250,
+              241,
+              224
+            ],
+            [
+              252,
+              244,
+              230
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-10T04:41:15+08:00"
+      }
+    }
+  ],
+  "themeId": "arsenal",
+  "startedAt": "2026-12-10T04:36:08+08:00",
+  "scheduledFor": "2026-12-10T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-10T04:36:09+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-10T04:36:55+08:00",
+      "outputPath": "assets/daily/2026/12/10/20261210-043608/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-27013876-d6a7-45b1-a04a-795514b82f44.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-10T04:37:09+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-10T04:37:10+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-10T04:37:38+08:00",
+      "outputPath": "assets/daily/2026/12/10/20261210-043608/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-fad7b46e-017a-4aa2-8a3b-f47ebcaa054b.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-10T04:37:52+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-martial-arms-v1",
+      "group": "library",
+      "startedAt": "2026-12-10T04:37:54+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "7c8acf4447931d46cda440eb0e20e73760489b4074a2faef90d664f3aba900f3",
+      "resultObservedAt": "2026-12-10T04:38:28+08:00",
+      "outputPath": "assets/daily/2026/12/10/20261210-043608/library/chibi-fantasy/chibi-martial-arms-v1.png",
+      "sourceFile": "exec-4b1c21b0-ca30-48df-848d-57df2becc6fd.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-10T04:38:41+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-frontier-gear-v1",
+      "group": "library",
+      "startedAt": "2026-12-10T04:38:43+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "73ae6151138da2920323966dd1094cbed146bec9ec5eac41e90368c5387b9069",
+      "resultObservedAt": "2026-12-10T04:39:19+08:00",
+      "outputPath": "assets/daily/2026/12/10/20261210-043608/library/chibi-fantasy/chibi-frontier-gear-v1.png",
+      "sourceFile": "exec-ca49069a-bc72-4fca-82dc-6a9232c40159.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-10T04:39:42+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-martial-arms-v1",
+      "label": "武术兵器图集",
+      "filename": "chibi-martial-arms-v1.png",
+      "sourceTemplateId": "weapons-atlas",
+      "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+      "prompt": "Use case: stylized-concept. Asset type: reusable EQUIPMENT INVENTORY atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 blade/armor surfaces, cocoa wood/leather, soft hand-painted 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward fittings, sky cyan #60c9e8 ONLY for magical energy/selection, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. These ordinary items use ONLY cream, cocoa and restrained honey gold. No gritty dark-metal realism, photorealism, gothic spikes, characters or body parts. ONE landscape fully opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT complete isolated equipment groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Center the ENTIRE group including tips, cords, straps and local shadow inside the CENTRAL 60 PERCENT of its cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EACH cell. Shorten long weapons into chibi proportions, scale them down to fit, consistent visual weight, no cross-cell overlap. No text, letters, numbers, runes, labels, UI frames, logos, watermark, scenery, loose particles, firing/action effects or extra items. Eight new MARTIAL WEAPON inventory groups, not real construction diagrams. ROW ONE left to right: 1 one SHORT cream broad-bladed glaive with a gently curved single blade on a short cocoa pole and plain gold collar, no axe side blade; 2 one SHORT monk spade with a wide rounded cream shovel-like head at one end and a SMALL cream crescent at the opposite end of the cocoa shaft, one connected compact weapon; 3 one SHORT cream partisan spearhead with two broad rounded side lobes and a cocoa haft, distinct from a leaf spear and halberd; 4 one SHORT cream TWO-PRONG war fork on a cocoa grip with a gold collar, EXACTLY TWO parallel blunt prongs, not trident. ROW TWO left to right: 5 one short cream swordbreaker parrying blade with three LARGE rounded notches down ONE side, a cocoa grip and gold guard, not a saw or comb; 6 one matched pair of compact cream deer-horn knives, each with TWO broad crossing crescent curves around a short cocoa center grip, no actual animal horn, held close as ONE group; 7 one cocoa THREE-SECTION STAFF with cream end caps and TWO SHORT gold connector links, all THREE stick sections folded close into one compact zigzag group; 8 one SHORT blunt cream rope-dart head attached to a neatly COILED cocoa cord, all loose line tucked closely inside one compact group, no hand or separate projectile. No greatsword, boarding anchor, double-ended saber, chain blade, harpoon launcher, bolo weights, push dagger or cleaver from the previous batch. Rounded friendly toy materials; no razor sharp tips or gore.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "benchmarkId": null,
+      "promptVersion": "chibi-martial-arms-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "7c8acf4447931d46cda440eb0e20e73760489b4074a2faef90d664f3aba900f3"
+    },
+    {
+      "id": "chibi-frontier-gear-v1",
+      "label": "边地护具图集",
+      "filename": "chibi-frontier-gear-v1.png",
+      "sourceTemplateId": "armor-atlas",
+      "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+      "prompt": "Use case: stylized-concept. Asset type: reusable EQUIPMENT INVENTORY atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy art: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 blade/armor surfaces, cocoa wood/leather, soft hand-painted 3D volume, broad restrained upper-left highlights and small-mobile-size readability. Honey gold #ffc857 for action/reward fittings, sky cyan #60c9e8 ONLY for magical energy/selection, coral #ed777b ONLY for health/danger, mint #7ecf9e ONLY for healing, lavender #ab8ee6 ONLY for epic rarity. These ordinary items use ONLY cream, cocoa and restrained honey gold. No gritty dark-metal realism, photorealism, gothic spikes, characters or body parts. ONE landscape fully opaque PNG requested 1536x1024 with EXACTLY FOUR equal columns and TWO equal rows, EIGHT complete isolated equipment groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Center the ENTIRE group including tips, cords, straps and local shadow inside the CENTRAL 60 PERCENT of its cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EACH cell. Shorten long weapons into chibi proportions, scale them down to fit, consistent visual weight, no cross-cell overlap. No text, letters, numbers, runes, labels, UI frames, logos, watermark, scenery, loose particles, firing/action effects or extra items. Eight new FRONTIER ARMOR AND CARRY GEAR inventory groups, empty wearable props, no mannequin. ROW ONE left to right: 1 one soft rounded cream quilted arming cap with cocoa stitched seams and short ear flaps, no hood, brim or face; 2 one compact cream LAMELLAR COAT with short sleeves and a cocoa overlapping rectangular-panel pattern, gold side fastenings, distinct from a sleeveless scale vest; 3 one matched pair of rounded cream plated SABATONS with three broad overlapping toe segments and cocoa soles, empty metal shoes with no legs; 4 one matched pair of thick cream protective MITTEN gauntlets with cocoa palms and a plain gold cuff rivet, one mitten thumb each, no separate finger shapes or hands. ROW TWO left to right: 5 one small circular cream WOVEN-WICKER shield with a cocoa braided edge and a plain gold central boss, visibly woven rather than wooden planks; 6 one short cocoa EMPTY QUIVER with cream padded rim and small gold strap buckle, no arrows and no bow; 7 one compact cocoa DIAGONAL BALDRIC shoulder harness folded into a short X with a cream padded crossing and ONE small gold buckle, straps held close, no weapon; 8 one rounded cream BACKPLATE viewed from the rear with a cocoa central spine seam and TWO SHORT cocoa shoulder straps, no breastplate chest relief or body. Avoid old mount faceplate, saddle, stirrups, horseshoes, breastcollar, bridle, flank armor and tailguard. Distinct silhouettes and clear empty openings; all pairs remain in one cell.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "benchmarkId": null,
+      "promptVersion": "chibi-frontier-gear-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "73ae6151138da2920323966dd1094cbed146bec9ec5eac41e90368c5387b9069"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月9日最近同哈希样本并排看，人物仍黑发男性42级，VALEN改CHAMPION并新增毛领，删战力数值；属性由ATTACK/DEFENSE/AGILITY/CRIT RATE/CRIT DMG/RESILIENCE改ATK/DEF/HP/MP/SPD/CRIT。三条数值条改为3120/4000、480/750、40560/50000，重新包进整块面板。",
+        "按钮删除图标。背包从中上竖框移至右上横框，仍4列2行8件，容量8/40变INVENTORY(8)，新增袋图标；剑角度反转，盔删红缨，斧柄下端在格边处截断。右侧弹窗由竖变横，确认按钮由CANCEL左/BATTLE右变BATTLE左/CANCEL右，新增旗帜、删交叉剑与关闭叉。",
+        "导航由右半宽5项变全宽6项，TALENTS改ARENA/QUESTS，选中EQUIPMENT改ARENA。徽章6个两行变5个一行，改LEGENDARY/EPIC/RARE/COMMON/CURSED；控制区改AUTO BATTLE/SHOW TOOLTIP、QUICK EQUIP/LOCK ITEM、SOLO/PARTY，下拉变NORMAL。主要文字可读，无画布裁切，但背包格内裁切需保留；真实交互未验收。主观上布局差异不代表能力提升，随机性限制判断，模型unreported、种子null，本次不是训练或升级证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "sideBySideComparisonReviewed": true,
+        "inventoryCellContentClippingObserved": true
+      },
+      "comparedWith": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月9日同哈希样本并排看，长剑由竖直变倾斜，盾面金框改银框、侧边新增连接板、卷纹变化；紫戒纹饰更繁，宝石与爪座位置改变。红瓶新增金色鸢尾纹吊坠，绳结、液面与气泡变化。",
+        "斧柄由竖变倾斜，斧面纹饰变化；盔由朝右变朝左，冠脊、眼缝、侧卷纹与底沿改变。卷轴月桂印变树纹，红带和卷边变化；青晶簇与基石形状变化。4列2行8件顺序完整，无文字、水印、跨格重叠或画布裁切。",
+        "保留偏差：多个主体超出格内中央60%，20%四边留白不足，背景不是严格统一#171c24。所有原图保留，不重抽或修图；主观上纹饰差异不等于质量提升，随机性限制判断，本次没有训练模型，不能据此证明升级。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              31,
+              37
+            ],
+            [
+              25,
+              32,
+              40
+            ],
+            [
+              25,
+              30,
+              38
+            ],
+            [
+              25,
+              31,
+              39
+            ],
+            [
+              22,
+              27,
+              34
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261209-043217",
+        "date": "2026-12-09",
+        "path": "assets/daily/2026/12/09/20261209-043217/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-martial-arms-v1",
+      "type": "library-review",
+      "observations": [
+        "4列2行8组，顺序为偃月刀、月牙铲、翼矛、双叉、破刃刀、成对鹿角刀、三节棍、盘绳镖。无文字、水印、跨格重叠或画布裁切；双叉2齿、破刃刀3缺口和三节棍3段结构可辨。奶油可可与蜂蜜金风格一致，归Q版奇幻/武器防具。",
+        "保留偏差：长柄兵器被明显缩短，偃月刀更像弯短刀；鹿角刀没有表现交叉弯刃，而近成对双端弯刃；三节棍连接件实际各有多段链节而非单个连接件。与旧兵器同属系列，但这些具体轮廓仍需实际槽位辨识。",
+        "多个物件及投影超出单格中央60%，20%留白不足，背景有轻微纹理渐变。原始图集完整保留，未裁为透明单件、缩放或重抽，尚未做小程序装备槽位接入验收。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              251,
+              243,
+              229
+            ],
+            [
+              251,
+              242,
+              226
+            ],
+            [
+              253,
+              245,
+              232
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false
+      }
+    },
+    {
+      "assetId": "chibi-frontier-gear-v1",
+      "type": "library-review",
+      "observations": [
+        "4列2行8组，顺序为绗缝甲帽、短袖札甲、成对甲鞋、成对连指护手、藤编圆盾、空箭袋、交叉肩带、背甲。组数顺序正确，未出现身体、人物、箭支、文字或水印，无跨格重叠或画布裁切，拓展原有人形与坐骑装备。",
+        "奶油可可与金扣符合Q版奇幻，归武器防具。保留偏差：札甲排片接近鳞片而非非常明确矩形片；连指护手指部新增分段护片，金色护腕比单个小铆钉更多；肩带交叉的奶油软垫沿整条展开，而非仅中心垫。",
+        "多个物体及投影四边留白不足20%，背景有纹理渐变。所有原始字节保留，未裁切或修图；未验证小尺寸辨识、真实角色穿戴或小程序槽位。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              241,
+              224
+            ],
+            [
+              251,
+              242,
+              223
+            ],
+            [
+              251,
+              242,
+              228
+            ],
+            [
+              250,
+              241,
+              224
+            ],
+            [
+              252,
+              244,
+              230
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false
+      }
+    }
+  ],
+  "notes": [
+    "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+    "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+    "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+    "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+    "已查看12月3日破阵重兵器与骑乘护具，并核对早期装备提示词；本次补充武术兵器与边地护具，各8组，沿用4列2行图集、尺寸和不透明背景设置。",
+    "保留所有原图及可见偏差；未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-10T04:41:15+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-09",
+    "reviewedAt": "2026-12-10T04:41:15+08:00"
+  }
+}
