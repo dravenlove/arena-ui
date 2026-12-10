@@ -204,6 +204,8 @@
     "chibi-playtrial-modes-v1": "navigation",
     "chibi-archive-connection-utilities-v1": "navigation",
     "chibi-martial-arms-v1": "equipment",
-    "chibi-frontier-gear-v1": "equipment"
+    "chibi-frontier-gear-v1": "equipment",
+    "chibi-sea-spirit-attacks-v1": "abilities",
+    "chibi-emergency-support-v1": "abilities"
   }
 }
