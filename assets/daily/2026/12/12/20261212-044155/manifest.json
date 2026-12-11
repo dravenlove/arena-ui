@@ -1,0 +1,934 @@
+{
+  "id": "20261212-044155",
+  "date": "2026-12-12",
+  "time": "04:41:55",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/12/20261212-044155/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/12/20261212-044155/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1743674,
+      "sha256": "4e0d3fac0a17132f6eb145c788ed7f2987a69d0c4dbf7be81cc64b96cb5634f6",
+      "recordedAt": "2026-12-12T04:42:48+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-12T04:41:55+08:00",
+        "resultObservedAt": "2026-12-12T04:42:37+08:00"
+      },
+      "sourceFile": "exec-286072c6-c3ed-439f-91c7-08496e8bf9e7.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "inventoryCellClippingSuspected": true,
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-12T04:47:09+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/12/20261212-044155/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1810902,
+      "sha256": "1670b35638c223a915905c3fdd2572cff55ee43c6130ceb1fbcf61b5b1d5f463",
+      "recordedAt": "2026-12-12T04:43:35+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-12T04:42:49+08:00",
+        "resultObservedAt": "2026-12-12T04:43:21+08:00"
+      },
+      "sourceFile": "exec-e8e71108-042c-4d74-b917-2e92fbfefea7.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              23,
+              31,
+              37
+            ],
+            [
+              25,
+              32,
+              38
+            ],
+            [
+              23,
+              30,
+              37
+            ],
+            [
+              25,
+              32,
+              40
+            ],
+            [
+              21,
+              27,
+              33
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-12T04:47:09+08:00"
+      }
+    },
+    {
+      "id": "chibi-enchanter-materials-v1",
+      "label": "附魔辅材图集",
+      "sourceTemplateId": "currencies",
+      "sourceTemplatePromptSha256": "1e2b50d81be6263676a015f75fc33f161cb328e1d1b3164a512204f9bc74cf70",
+      "prompt": "Use case: stylized-concept. Asset type: reusable inventory and reward atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 surfaces, soft hand-painted 3D volume, restrained upper-left lighting, readable mobile-size shapes. Honey gold #ffc857 means action or reward; sky cyan #60c9e8 ONLY magical energy or selection; coral #ed777b ONLY life damage or danger; mint #7ecf9e ONLY healing; lavender #ab8ee6 ONLY epic rarity. No gritty dark-metal realism, gothic spikes, photorealism or characters. ONE landscape fully opaque PNG requested 1536x1024, EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete object groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Fit the ENTIRE group including all tips, handles and local shadow inside the CENTRAL 60 PERCENT of each cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EVERY cell. Scale objects down to fit. No overlaps or edge crossings. No text, letters, numbers, labels, runes, UI frames, logos, watermark, scenery, loose particles or broad glow. Eight NEW ENCHANTING CRAFT MATERIALS with distinct silhouettes. ROW ONE left to right: 1 a compact group of exactly THREE round cream ceramic beads, each with one small visible cocoa bore hole, no string; 2 exactly TWO short thick cream chalk sticks held together by one cocoa paper band, simple blunt ends, no writing; 3 a compact stack of exactly THREE thin irregular cream mica sheets with cocoa edges, not fabric; 4 one short rectangular CYAN ENERGY GLASS PRISM, blunt flat ends, cocoa collar at its base, not a pointed crystal cluster. ROW TWO left to right: 5 one flat octagonal COCOA INK CAKE with a smooth unmarked face and a small cream rim, no engravings; 6 exactly TWO tight HONEY-GOLD WIRE LOOPS together as one compact material group, no spool; 7 one short thick CREAM SILK BRAID tied at both ends with cocoa bands, no trailing ends and no spool; 8 one broad rounded LAVENDER EPIC SCALE FLAKE with a cream central ridge and cocoa outline, no animal body. Cream and cocoa dominate, gold only the wire reward, cyan only energy prism, lavender only epic scale. No coral or mint. Avoid existing cotton, clay, charcoal, springs, cork, energy-salt cubes, mushrooms, cocoons, fabric folds, resin, rivets, whetstones, leather cord, armor plates, feathers and wax.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "progression",
+      "benchmarkId": null,
+      "promptVersion": "chibi-enchanter-materials-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "bb637ba88376340f05b9eec8a2bd2b6b0ca76717f59fac28813af7fab446561d",
+      "path": "assets/daily/2026/12/12/20261212-044155/library/chibi-fantasy/chibi-enchanter-materials-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1434311,
+      "sha256": "97396c2793ed8d1f4cb79c03359e75d47f2bbc8872f1a471481adfdb7c6179f3",
+      "recordedAt": "2026-12-12T04:44:18+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-12T04:43:35+08:00",
+        "resultObservedAt": "2026-12-12T04:44:05+08:00"
+      },
+      "sourceFile": "exec-8eba0c33-611f-42bf-ad67-1f1fe6d1c087.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              253,
+              244,
+              226
+            ],
+            [
+              253,
+              245,
+              227
+            ],
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              252,
+              243,
+              223
+            ],
+            [
+              254,
+              246,
+              230
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-12T04:47:09+08:00"
+      }
+    },
+    {
+      "id": "chibi-provision-containers-v1",
+      "label": "补给容器图集",
+      "sourceTemplateId": "loot-chests",
+      "sourceTemplatePromptSha256": "91ba2f60601aab90fe9d5e7861c57add7c821ed3ddd1ebe2f97ef02d930cf06b",
+      "prompt": "Use case: stylized-concept. Asset type: reusable inventory and reward atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 surfaces, soft hand-painted 3D volume, restrained upper-left lighting, readable mobile-size shapes. Honey gold #ffc857 means action or reward; sky cyan #60c9e8 ONLY magical energy or selection; coral #ed777b ONLY life damage or danger; mint #7ecf9e ONLY healing; lavender #ab8ee6 ONLY epic rarity. No gritty dark-metal realism, gothic spikes, photorealism or characters. ONE landscape fully opaque PNG requested 1536x1024, EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete object groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Fit the ENTIRE group including all tips, handles and local shadow inside the CENTRAL 60 PERCENT of each cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EVERY cell. Scale objects down to fit. No overlaps or edge crossings. No text, letters, numbers, labels, runes, UI frames, logos, watermark, scenery, loose particles or broad glow. Eight NEW CLOSED PROVISION CONTAINERS, all lids or seals fully shut, NO visible contents. ROW ONE left to right: 1 one small spherical cream CAPSULE CASE with a cocoa equator seam and tiny gold latch, no legs; 2 one squat square cream GABLE-TOP SUPPLY CARTON with a fully folded cocoa top seam, no straw, printing or liquid; 3 one compact TWO-TIER cream TIFFIN BOX with cocoa horizontal seams and a short folded gold carrying handle, both tiers fully closed; 4 one squat cream MILK-CHURN supply pot with broad shoulders, a fitted closed cocoa lid and two tiny gold side grips, no writing. ROW TWO left to right: 5 one small cream PILLOW-SHAPED RATION PACKET with short cocoa crimp seals at both ends, fully closed, no bow, string or exposed food; 6 one compact cream DOMED FOOD-COVER CONTAINER on a cocoa circular base with one short gold top knob, lid shut, no food; 7 one flat CRESCENT-SHAPED cream CASE with a cocoa edge seam and one tiny gold clasp on the convex side, fully closed; 8 one short broad PYRAMIDAL cream REWARD BOX with four triangular faces, cocoa seams and one tiny gold clasp, fully closed, blunt tip. Use cream, cocoa and honey gold ONLY, no cyan, coral, mint or lavender. Each object is a single separated inventory container. Avoid existing rectangular crates, coffers, jewel shells, round strongboxes, sacks, ribbon gifts, reliquaries, barrels, wicker baskets, document tubes, urns, envelopes, puzzle cubes, suitcases, gourds, triangular-prism cases, oval hatboxes, octagonal cases, book boxes, saddle panniers, teardrop bags, leaf parcels and drawer boxes.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "progression",
+      "benchmarkId": null,
+      "promptVersion": "chibi-provision-containers-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "bf0275f7aa4cf97739cb2bd80c14b59a6462993600aaf34f295fb612c111933b",
+      "path": "assets/daily/2026/12/12/20261212-044155/library/chibi-fantasy/chibi-provision-containers-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1408985,
+      "sha256": "cd365c678bb575a92206b707dc012bc5d1b1f1ab31d920763ea537824d5453c5",
+      "recordedAt": "2026-12-12T04:45:09+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-12T04:44:18+08:00",
+        "resultObservedAt": "2026-12-12T04:44:51+08:00"
+      },
+      "sourceFile": "exec-4d2e9992-187d-4f77-b286-3765faee666a.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              253,
+              242,
+              227
+            ],
+            [
+              253,
+              243,
+              226
+            ],
+            [
+              252,
+              243,
+              230
+            ],
+            [
+              251,
+              242,
+              225
+            ],
+            [
+              254,
+              246,
+              234
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false,
+        "reviewedAt": "2026-12-12T04:47:09+08:00"
+      }
+    }
+  ],
+  "themeId": "rewards",
+  "startedAt": "2026-12-12T04:41:55+08:00",
+  "scheduledFor": "2026-12-12T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-12T04:41:55+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-12T04:42:37+08:00",
+      "outputPath": "assets/daily/2026/12/12/20261212-044155/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-286072c6-c3ed-439f-91c7-08496e8bf9e7.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-12T04:42:48+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-12T04:42:49+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-12T04:43:21+08:00",
+      "outputPath": "assets/daily/2026/12/12/20261212-044155/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-e8e71108-042c-4d74-b917-2e92fbfefea7.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-12T04:43:35+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-enchanter-materials-v1",
+      "group": "library",
+      "startedAt": "2026-12-12T04:43:35+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "bb637ba88376340f05b9eec8a2bd2b6b0ca76717f59fac28813af7fab446561d",
+      "resultObservedAt": "2026-12-12T04:44:05+08:00",
+      "outputPath": "assets/daily/2026/12/12/20261212-044155/library/chibi-fantasy/chibi-enchanter-materials-v1.png",
+      "sourceFile": "exec-8eba0c33-611f-42bf-ad67-1f1fe6d1c087.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-12T04:44:18+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-provision-containers-v1",
+      "group": "library",
+      "startedAt": "2026-12-12T04:44:18+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "bf0275f7aa4cf97739cb2bd80c14b59a6462993600aaf34f295fb612c111933b",
+      "resultObservedAt": "2026-12-12T04:44:51+08:00",
+      "outputPath": "assets/daily/2026/12/12/20261212-044155/library/chibi-fantasy/chibi-provision-containers-v1.png",
+      "sourceFile": "exec-4d2e9992-187d-4f77-b286-3765faee666a.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-12T04:45:09+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-enchanter-materials-v1",
+      "label": "附魔辅材图集",
+      "filename": "chibi-enchanter-materials-v1.png",
+      "sourceTemplateId": "currencies",
+      "sourceTemplatePromptSha256": "1e2b50d81be6263676a015f75fc33f161cb328e1d1b3164a512204f9bc74cf70",
+      "prompt": "Use case: stylized-concept. Asset type: reusable inventory and reward atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 surfaces, soft hand-painted 3D volume, restrained upper-left lighting, readable mobile-size shapes. Honey gold #ffc857 means action or reward; sky cyan #60c9e8 ONLY magical energy or selection; coral #ed777b ONLY life damage or danger; mint #7ecf9e ONLY healing; lavender #ab8ee6 ONLY epic rarity. No gritty dark-metal realism, gothic spikes, photorealism or characters. ONE landscape fully opaque PNG requested 1536x1024, EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete object groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Fit the ENTIRE group including all tips, handles and local shadow inside the CENTRAL 60 PERCENT of each cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EVERY cell. Scale objects down to fit. No overlaps or edge crossings. No text, letters, numbers, labels, runes, UI frames, logos, watermark, scenery, loose particles or broad glow. Eight NEW ENCHANTING CRAFT MATERIALS with distinct silhouettes. ROW ONE left to right: 1 a compact group of exactly THREE round cream ceramic beads, each with one small visible cocoa bore hole, no string; 2 exactly TWO short thick cream chalk sticks held together by one cocoa paper band, simple blunt ends, no writing; 3 a compact stack of exactly THREE thin irregular cream mica sheets with cocoa edges, not fabric; 4 one short rectangular CYAN ENERGY GLASS PRISM, blunt flat ends, cocoa collar at its base, not a pointed crystal cluster. ROW TWO left to right: 5 one flat octagonal COCOA INK CAKE with a smooth unmarked face and a small cream rim, no engravings; 6 exactly TWO tight HONEY-GOLD WIRE LOOPS together as one compact material group, no spool; 7 one short thick CREAM SILK BRAID tied at both ends with cocoa bands, no trailing ends and no spool; 8 one broad rounded LAVENDER EPIC SCALE FLAKE with a cream central ridge and cocoa outline, no animal body. Cream and cocoa dominate, gold only the wire reward, cyan only energy prism, lavender only epic scale. No coral or mint. Avoid existing cotton, clay, charcoal, springs, cork, energy-salt cubes, mushrooms, cocoons, fabric folds, resin, rivets, whetstones, leather cord, armor plates, feathers and wax.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "progression",
+      "benchmarkId": null,
+      "promptVersion": "chibi-enchanter-materials-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "bb637ba88376340f05b9eec8a2bd2b6b0ca76717f59fac28813af7fab446561d"
+    },
+    {
+      "id": "chibi-provision-containers-v1",
+      "label": "补给容器图集",
+      "filename": "chibi-provision-containers-v1.png",
+      "sourceTemplateId": "loot-chests",
+      "sourceTemplatePromptSha256": "91ba2f60601aab90fe9d5e7861c57add7c821ed3ddd1ebe2f97ef02d930cf06b",
+      "prompt": "Use case: stylized-concept. Asset type: reusable inventory and reward atlas for Arena UI, a fantasy arena and character-growth WeChat mini-program. Charming chibi fantasy: rounded chunky toy-like silhouettes, thick clear cocoa #654c3f outlines, matte cream #fff7e7 surfaces, soft hand-painted 3D volume, restrained upper-left lighting, readable mobile-size shapes. Honey gold #ffc857 means action or reward; sky cyan #60c9e8 ONLY magical energy or selection; coral #ed777b ONLY life damage or danger; mint #7ecf9e ONLY healing; lavender #ab8ee6 ONLY epic rarity. No gritty dark-metal realism, gothic spikes, photorealism or characters. ONE landscape fully opaque PNG requested 1536x1024, EXACTLY FOUR equal columns and TWO equal rows, EIGHT separate complete object groups, one per invisible cell. Flat UNIFORM opaque cream #fff7e7 background, NOT transparent; no visible grid or gutters. Fit the ENTIRE group including all tips, handles and local shadow inside the CENTRAL 60 PERCENT of each cell in BOTH axes, leaving AT LEAST TWENTY PERCENT EMPTY PADDING on ALL FOUR sides of EVERY cell. Scale objects down to fit. No overlaps or edge crossings. No text, letters, numbers, labels, runes, UI frames, logos, watermark, scenery, loose particles or broad glow. Eight NEW CLOSED PROVISION CONTAINERS, all lids or seals fully shut, NO visible contents. ROW ONE left to right: 1 one small spherical cream CAPSULE CASE with a cocoa equator seam and tiny gold latch, no legs; 2 one squat square cream GABLE-TOP SUPPLY CARTON with a fully folded cocoa top seam, no straw, printing or liquid; 3 one compact TWO-TIER cream TIFFIN BOX with cocoa horizontal seams and a short folded gold carrying handle, both tiers fully closed; 4 one squat cream MILK-CHURN supply pot with broad shoulders, a fitted closed cocoa lid and two tiny gold side grips, no writing. ROW TWO left to right: 5 one small cream PILLOW-SHAPED RATION PACKET with short cocoa crimp seals at both ends, fully closed, no bow, string or exposed food; 6 one compact cream DOMED FOOD-COVER CONTAINER on a cocoa circular base with one short gold top knob, lid shut, no food; 7 one flat CRESCENT-SHAPED cream CASE with a cocoa edge seam and one tiny gold clasp on the convex side, fully closed; 8 one short broad PYRAMIDAL cream REWARD BOX with four triangular faces, cocoa seams and one tiny gold clasp, fully closed, blunt tip. Use cream, cocoa and honey gold ONLY, no cyan, coral, mint or lavender. Each object is a single separated inventory container. Avoid existing rectangular crates, coffers, jewel shells, round strongboxes, sacks, ribbon gifts, reliquaries, barrels, wicker baskets, document tubes, urns, envelopes, puzzle cubes, suitcases, gourds, triangular-prism cases, oval hatboxes, octagonal cases, book boxes, saddle panniers, teardrop bags, leaf parcels and drawer boxes.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "progression",
+      "benchmarkId": null,
+      "promptVersion": "chibi-provision-containers-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "bf0275f7aa4cf97739cb2bd80c14b59a6462993600aaf34f295fb612c111933b"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月11日最近同哈希样本并排看，三按钮由左上横排改左上竖排，数值条移到上部中央并删外围框；右上CHARACTER 42级Gladiator改CHAMPION 37级，新增男性人物肖像，替换狮徽和城堡。HP仍3420/4000；MP改280/360，XP改12640/20000。属性从ATTACK/DEFENSE/CRIT RATE/CRIT DMG/SPEED/VITALITY改ATK/DEF/HP/MP/SPD/CRIT。",
+        "背包仍4列2行8件，新增INVENTORY标题、删除数量标记、长剑青色选中保留；斧柄末端贴底部格框，疑似格内截断，需要单件使用前确认。弹窗加宽，副标题改为一行并增加问号，关闭叉和BATTLE左/CANCEL右保留，月桂交叉剑移到上边框。主要文字可读，细字与真实交互未验收。",
+        "导航由全宽7项带图标变局部5项无图标，选中OVERVIEW改INVENTORY，删除QUESTS/GUILD/SETTINGS并新增REWARDS。最右徽章/控件列移到底部；徽章改LEGENDARY/EQUIPPED/BUFF/DEBUFF/COOLDOWN五项，控件改AUTO BATTLE/LOCK ITEM两复选与SFX/MUSIC两开关，未见昨日单选与下拉。无画布裁切。布局和控件覆盖变化属于可见差异，不等同质量趋势；模型unreported、种子null，随机差异可能影响结果，本次没有训练或证明模型升级。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventoryCellCount": 8,
+        "majorLabelsReadable": true,
+        "fineTextRequiresManualReview": true,
+        "inventoryCellClippingSuspected": true,
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月11日同哈希样本并排看，剑刃由浅纹变更光滑，护手轮廓变化；盾中心竖骨和横向金属条更粗，叶纹由银变金并新增金色菱钉。紫戒由叶卷纹变三角几何镂空，红瓶删除金色叶纹吊坠，瓶口、绳结、液面气泡变化。",
+        "斧头由竖直改斜放，斧面卷纹与中轴金属变化；盔的眉线、侧圆铰链和底沿金纹变化。卷轴由绳结改红带、红带条数与金印外圈变化；青晶簇主晶和基石结构不同。4列2行8件顺序完整，无文字、水印、跨格重叠或画布裁切。",
+        "保留偏差：多件物体超出每格中央60%，四边20%留白不足，背景非严格统一#171c24。保留全部原始字节不重抽。主观上金属纹饰与光泽变化不等于质量提升；随机差异限制趋势判断，不能据本次认定训练或模型升级。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              23,
+              31,
+              37
+            ],
+            [
+              25,
+              32,
+              38
+            ],
+            [
+              23,
+              30,
+              37
+            ],
+            [
+              25,
+              32,
+              40
+            ],
+            [
+              21,
+              27,
+              33
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261211-043359",
+        "date": "2026-12-11",
+        "path": "assets/daily/2026/12/11/20261211-043359/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-enchanter-materials-v1",
+      "type": "library-review",
+      "observations": [
+        "4列2行8组，依次为3颗陶珠、2支粉笔、3片云母、青色能量玻璃柱、八角墨饼、2圈金线、短丝辫、淡紫史诗鳞片。数量和顺序可辨，无文字、水印、跨格重叠或画布裁切；归Q版奇幻/养成资源。",
+        "奶油可可主色、青色仅能量玻璃、淡紫仅史诗鳞片，符合颜色语义。保留偏差：金线较粗更像金环，粉笔可联想束棒，丝辫有绳索联想，鳞片带叶形轮廓；实际物品语义需靠小程序名称说明确认。",
+        "多个物件和投影超出格内中央60%，20%留白不足；奶油背景有轻微纹理与明暗变化，非严格纯色。原始不透明图集完整保留，没有裁为透明单件，没有做小程序接入及缩小辨识验收。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              253,
+              244,
+              226
+            ],
+            [
+              253,
+              245,
+              227
+            ],
+            [
+              252,
+              243,
+              227
+            ],
+            [
+              252,
+              243,
+              223
+            ],
+            [
+              254,
+              246,
+              230
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false
+      }
+    },
+    {
+      "assetId": "chibi-provision-containers-v1",
+      "type": "library-review",
+      "observations": [
+        "4列2行8组，依次为球形胶囊盒、屋脊封口纸盒、两层饭盒、奶罐、枕形密封口粮包、圆顶餐罩盒、月牙盒、钝尖金字塔奖励盒。均关闭且不露内容，无文字、水印、跨格重叠或画布裁切，归Q版奇幻/养成资源。",
+        "奶油可可与蜂蜜金配件保持统一，没有误用生命、治疗、能量、史诗颜色。保留偏差：胶囊盒略偏蛋形；饭盒提手直立而非提示词要求折下；奶罐近通用陶罐。与已有公会包裹轮廓不同，但具体补给用途仍需名称配合。",
+        "多组物件和投影未满足20%四边留白；背景有轻微纹理明暗变化。原图完整保留，不重抽或修图；未拆分透明单图，也未验收小程序实际背包格使用。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "textOrWatermarkObserved": false,
+        "uniformBackgroundMet": false,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              253,
+              242,
+              227
+            ],
+            [
+              253,
+              243,
+              226
+            ],
+            [
+              252,
+              243,
+              230
+            ],
+            [
+              251,
+              242,
+              225
+            ],
+            [
+              254,
+              246,
+              234
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "styleVerified": true,
+        "categoryVerified": true,
+        "individualCropsValidated": false,
+        "smallProgramIntegrationTested": false
+      }
+    }
+  ],
+  "notes": [
+    "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+    "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+    "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+    "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+    "已查看12月5日精炼材料与公会包裹，并核对早期奖励材料与容器提示词；本次补充附魔辅材与补给容器，各8组，沿用4列2行图集、尺寸和不透明背景设置。",
+    "保留所有原图及可见偏差；未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-12T04:47:09+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-11",
+    "reviewedAt": "2026-12-12T04:47:09+08:00"
+  }
+}
