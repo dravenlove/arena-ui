@@ -208,6 +208,8 @@
     "chibi-sea-spirit-attacks-v1": "abilities",
     "chibi-emergency-support-v1": "abilities",
     "chibi-enchanter-materials-v1": "progression",
-    "chibi-provision-containers-v1": "progression"
+    "chibi-provision-containers-v1": "progression",
+    "chibi-dune-dome-arena-v1": "environments",
+    "chibi-woodland-mushroom-arena-v1": "environments"
   }
 }
