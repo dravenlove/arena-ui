@@ -212,6 +212,8 @@
     "chibi-dune-dome-arena-v1": "environments",
     "chibi-woodland-mushroom-arena-v1": "environments",
     "chibi-auburn-warden-portrait-v1": "portraits",
-    "chibi-bald-alchemist-portrait-v1": "portraits"
+    "chibi-bald-alchemist-portrait-v1": "portraits",
+    "chibi-empty-scallop-reliquary-v1": "feedback",
+    "chibi-laurel-cup-trophy-v1": "feedback"
   }
 }
