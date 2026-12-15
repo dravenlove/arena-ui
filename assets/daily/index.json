@@ -40111,6 +40111,1066 @@
         "comparisonDate": "2026-12-14",
         "reviewedAt": "2026-12-15T04:41:09+08:00"
       }
+    },
+    {
+      "id": "20261216-043245",
+      "date": "2026-12-16",
+      "time": "04:32:45",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/16/20261216-043245/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/16/20261216-043245/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1688532,
+          "sha256": "4000531028bd912c4721acb86e6975bd388710d0e16235407e1de3099be0763d",
+          "recordedAt": "2026-12-16T04:33:47+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-16T04:32:57+08:00",
+            "resultObservedAt": "2026-12-16T04:33:39+08:00"
+          },
+          "sourceFile": "exec-83bbb62c-882a-4cea-88ed-93a3a2a585ea.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-16T04:37:59+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/16/20261216-043245/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1496038,
+          "sha256": "8dc4231a5366dfc0c9fe1654efa8691bec651bca6ae8966f1ca86e722d80a3ef",
+          "recordedAt": "2026-12-16T04:34:15+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-16T04:33:48+08:00",
+            "resultObservedAt": "2026-12-16T04:34:14+08:00"
+          },
+          "sourceFile": "exec-51ec66b1-4d57-4ed6-b306-1fc55c6ec8a3.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  25,
+                  32,
+                  38
+                ],
+                [
+                  26,
+                  34,
+                  42
+                ],
+                [
+                  25,
+                  31,
+                  41
+                ],
+                [
+                  26,
+                  33,
+                  41
+                ],
+                [
+                  22,
+                  29,
+                  36
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-16T04:37:59+08:00"
+          }
+        },
+        {
+          "id": "chibi-island-trials-v1",
+          "label": "海岛挑战玩法入口图集",
+          "sourceTemplateId": "mode-atlas",
+          "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+          "prompt": "Use case: stylized-concept. Asset type: a reusable navigation icon atlas for Arena UI, a mobile fantasy arena and hero progression game. One landscape 1536x1024 opaque PNG with exactly 8 separate sculptural icons laid out in FOUR columns and TWO rows. Flat seamless uniform warm cream #fff7e7 background, edge to edge. No grid lines, gutters, text, letters, numerals, labels, borders, tiles, logos or watermark. Each invisible cell is 384 by 512. Keep each entire object WITHIN the center 220 by 290 pixels of its own cell, leaving at least 20 percent padding on all four sides. Centers at x 192, 576, 960, 1344 and y 256, 768. Consistent visual weight and upper-left lighting. Small readable silhouettes with distinct profiles, tight cocoa #654c3f outlines, soft biscuit-cream and cocoa materials with honey gold #ffc857 accents for action or rewards. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. No loose particles, scenery, floor, cast shadows, characters or faces. Eight ISLAND CHALLENGE game modes represented by standalone miniature toys. Row one, left to right: (1) regatta, a curved wooden sailboat with one cream triangular sail and a gold pennant, no water, (2) deep dive, a bulbous antique cream diving helmet with a single round cocoa glass porthole and a thick gold rim, (3) surfing, a short oval upright wooden surfboard leaning slightly right with one cream wave inlay, (4) fort defense, a small sandcastle with two stubby turrets and one arched doorway. Row two, left to right: (5) navigation trial, a cocoa ship wheel with six short rounded handles and gold hub, (6) rescue, a plump cream life ring with four coral danger bands, hollow center, (7) secret quest, one diagonally tilted corked glass bottle enclosing a tiny blank rolled note, (8) tide boss, one big upright open coral danger crab pincer with cream serrations, no crab body. The only coral accents are the rescue ring bands and pincer. No duplicate objects.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-island-trials-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "662d3950d14163f0d552a023cf8adc3397a36b049917a0b4fe8e5172c7a8010b",
+          "path": "assets/daily/2026/12/16/20261216-043245/library/chibi-fantasy/chibi-island-trials-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1286507,
+          "sha256": "d63a582efeb2f943238eee961c349d08448223a852f44f91cd851000bc020fb2",
+          "recordedAt": "2026-12-16T04:34:48+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-16T04:34:23+08:00",
+            "resultObservedAt": "2026-12-16T04:34:47+08:00"
+          },
+          "sourceFile": "exec-91453b35-7957-42d6-93c8-2db466dbca6a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  241,
+                  223
+                ],
+                [
+                  252,
+                  242,
+                  223
+                ],
+                [
+                  251,
+                  241,
+                  224
+                ],
+                [
+                  251,
+                  239,
+                  219
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1110,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "itemLabelsRowMajor": [
+              "帆船",
+              "潜水盔",
+              "冲浪板",
+              "沙堡",
+              "船舵",
+              "救生圈",
+              "漂流瓶",
+              "蟹钳"
+            ],
+            "reviewedAt": "2026-12-16T04:37:59+08:00"
+          }
+        },
+        {
+          "id": "chibi-spectator-replay-v1",
+          "label": "观战回放功能入口图集",
+          "sourceTemplateId": "utility-atlas",
+          "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+          "prompt": "Use case: stylized-concept. Asset type: a reusable navigation icon atlas for Arena UI, a mobile fantasy arena and hero progression game. One landscape 1536x1024 opaque PNG with exactly 8 separate sculptural icons laid out in FOUR columns and TWO rows. Flat seamless uniform warm cream #fff7e7 background, edge to edge. No grid lines, gutters, text, letters, numerals, labels, borders, tiles, logos or watermark. Each invisible cell is 384 by 512. Keep each entire object WITHIN the center 220 by 290 pixels of its own cell, leaving at least 20 percent padding on all four sides. Centers at x 192, 576, 960, 1344 and y 256, 768. Consistent visual weight and upper-left lighting. Small readable silhouettes with distinct profiles, tight cocoa #654c3f outlines, soft biscuit-cream and cocoa materials with honey gold #ffc857 accents for action or rewards. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. No loose particles, scenery, floor, cast shadows, characters or faces. Eight distinct SPECTATOR AND MATCH REPLAY utility entries. Row one, left to right: (1) spectate, compact cream binoculars with two large glossy cocoa lenses and one gold bridge, (2) match recordings, a chunky cocoa clapperboard with its cream striped top tilted open, completely blank face, (3) replay library, a honey-gold cinema film reel with five round cocoa holes and a very short tucked film tail, (4) favorite highlight, one thick cocoa bookmark ribbon bearing one raised gold five-pointed star and a V-cut lower edge. Row two, left to right: (5) commentary, a short upright cream studio microphone with three dark horizontal grille slots on a U-shaped gold cradle and round base, (6) listen, plump over-ear cocoa headphones with two cream cushions and tiny sky-cyan energy indicators, (7) clip editing, compact open craft scissors with two round honey-gold grips and short rounded ivory tips, (8) share, three raised honey-gold spheres connected by two cocoa bars in a sideways open V, single node at left and two nodes on right, a single joined sculptural icon. No extra screens, cables, music notes, frames or floating buttons.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-spectator-replay-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "3206ae09a4e206db88c568f9604b1838cdf5798f4b9a33d566958034367e4a60",
+          "path": "assets/daily/2026/12/16/20261216-043245/library/chibi-fantasy/chibi-spectator-replay-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1229175,
+          "sha256": "99ffef92525c41b1ae0f7f5b9031a5f1555bebbc7b35d251755a3ce9852754ef",
+          "recordedAt": "2026-12-16T04:35:19+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-16T04:34:54+08:00",
+            "resultObservedAt": "2026-12-16T04:35:17+08:00"
+          },
+          "sourceFile": "exec-84c8add2-f4a5-4ccd-9110-a3b003c408e9.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  224
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  252,
+                  241,
+                  221
+                ],
+                [
+                  254,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "itemLabelsRowMajor": [
+              "双筒望远镜",
+              "场记板",
+              "胶片盘",
+              "收藏书签",
+              "麦克风",
+              "耳机",
+              "剪辑剪刀",
+              "分享节点"
+            ],
+            "reviewedAt": "2026-12-16T04:37:59+08:00"
+          }
+        }
+      ],
+      "themeId": "navigation",
+      "startedAt": "2026-12-16T04:32:45+08:00",
+      "scheduledFor": "2026-12-16T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-16T04:32:57+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-16T04:33:39+08:00",
+          "outputPath": "assets/daily/2026/12/16/20261216-043245/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-83bbb62c-882a-4cea-88ed-93a3a2a585ea.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-16T04:33:47+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-16T04:33:48+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-16T04:34:14+08:00",
+          "outputPath": "assets/daily/2026/12/16/20261216-043245/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-51ec66b1-4d57-4ed6-b306-1fc55c6ec8a3.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-16T04:34:15+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-island-trials-v1",
+          "group": "library",
+          "startedAt": "2026-12-16T04:34:23+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "662d3950d14163f0d552a023cf8adc3397a36b049917a0b4fe8e5172c7a8010b",
+          "resultObservedAt": "2026-12-16T04:34:47+08:00",
+          "outputPath": "assets/daily/2026/12/16/20261216-043245/library/chibi-fantasy/chibi-island-trials-v1.png",
+          "sourceFile": "exec-91453b35-7957-42d6-93c8-2db466dbca6a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-16T04:34:48+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-spectator-replay-v1",
+          "group": "library",
+          "startedAt": "2026-12-16T04:34:54+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "3206ae09a4e206db88c568f9604b1838cdf5798f4b9a33d566958034367e4a60",
+          "resultObservedAt": "2026-12-16T04:35:17+08:00",
+          "outputPath": "assets/daily/2026/12/16/20261216-043245/library/chibi-fantasy/chibi-spectator-replay-v1.png",
+          "sourceFile": "exec-84c8add2-f4a5-4ccd-9110-a3b003c408e9.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-16T04:35:19+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-island-trials-v1",
+          "label": "海岛挑战玩法入口图集",
+          "filename": "chibi-island-trials-v1.png",
+          "sourceTemplateId": "mode-atlas",
+          "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+          "prompt": "Use case: stylized-concept. Asset type: a reusable navigation icon atlas for Arena UI, a mobile fantasy arena and hero progression game. One landscape 1536x1024 opaque PNG with exactly 8 separate sculptural icons laid out in FOUR columns and TWO rows. Flat seamless uniform warm cream #fff7e7 background, edge to edge. No grid lines, gutters, text, letters, numerals, labels, borders, tiles, logos or watermark. Each invisible cell is 384 by 512. Keep each entire object WITHIN the center 220 by 290 pixels of its own cell, leaving at least 20 percent padding on all four sides. Centers at x 192, 576, 960, 1344 and y 256, 768. Consistent visual weight and upper-left lighting. Small readable silhouettes with distinct profiles, tight cocoa #654c3f outlines, soft biscuit-cream and cocoa materials with honey gold #ffc857 accents for action or rewards. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. No loose particles, scenery, floor, cast shadows, characters or faces. Eight ISLAND CHALLENGE game modes represented by standalone miniature toys. Row one, left to right: (1) regatta, a curved wooden sailboat with one cream triangular sail and a gold pennant, no water, (2) deep dive, a bulbous antique cream diving helmet with a single round cocoa glass porthole and a thick gold rim, (3) surfing, a short oval upright wooden surfboard leaning slightly right with one cream wave inlay, (4) fort defense, a small sandcastle with two stubby turrets and one arched doorway. Row two, left to right: (5) navigation trial, a cocoa ship wheel with six short rounded handles and gold hub, (6) rescue, a plump cream life ring with four coral danger bands, hollow center, (7) secret quest, one diagonally tilted corked glass bottle enclosing a tiny blank rolled note, (8) tide boss, one big upright open coral danger crab pincer with cream serrations, no crab body. The only coral accents are the rescue ring bands and pincer. No duplicate objects.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-island-trials-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "662d3950d14163f0d552a023cf8adc3397a36b049917a0b4fe8e5172c7a8010b"
+        },
+        {
+          "id": "chibi-spectator-replay-v1",
+          "label": "观战回放功能入口图集",
+          "filename": "chibi-spectator-replay-v1.png",
+          "sourceTemplateId": "utility-atlas",
+          "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+          "prompt": "Use case: stylized-concept. Asset type: a reusable navigation icon atlas for Arena UI, a mobile fantasy arena and hero progression game. One landscape 1536x1024 opaque PNG with exactly 8 separate sculptural icons laid out in FOUR columns and TWO rows. Flat seamless uniform warm cream #fff7e7 background, edge to edge. No grid lines, gutters, text, letters, numerals, labels, borders, tiles, logos or watermark. Each invisible cell is 384 by 512. Keep each entire object WITHIN the center 220 by 290 pixels of its own cell, leaving at least 20 percent padding on all four sides. Centers at x 192, 576, 960, 1344 and y 256, 768. Consistent visual weight and upper-left lighting. Small readable silhouettes with distinct profiles, tight cocoa #654c3f outlines, soft biscuit-cream and cocoa materials with honey gold #ffc857 accents for action or rewards. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. No loose particles, scenery, floor, cast shadows, characters or faces. Eight distinct SPECTATOR AND MATCH REPLAY utility entries. Row one, left to right: (1) spectate, compact cream binoculars with two large glossy cocoa lenses and one gold bridge, (2) match recordings, a chunky cocoa clapperboard with its cream striped top tilted open, completely blank face, (3) replay library, a honey-gold cinema film reel with five round cocoa holes and a very short tucked film tail, (4) favorite highlight, one thick cocoa bookmark ribbon bearing one raised gold five-pointed star and a V-cut lower edge. Row two, left to right: (5) commentary, a short upright cream studio microphone with three dark horizontal grille slots on a U-shaped gold cradle and round base, (6) listen, plump over-ear cocoa headphones with two cream cushions and tiny sky-cyan energy indicators, (7) clip editing, compact open craft scissors with two round honey-gold grips and short rounded ivory tips, (8) share, three raised honey-gold spheres connected by two cocoa bars in a sideways open V, single node at left and two nodes on right, a single joined sculptural icon. No extra screens, cables, music notes, frames or floating buttons.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "navigation",
+          "benchmarkId": null,
+          "promptVersion": "chibi-spectator-replay-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "3206ae09a4e206db88c568f9604b1838cdf5798f4b9a33d566958034367e4a60"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月15日同哈希样本并排看，右上从 CHAMPION 42 级换成 VALERIS 47 级。进度条改为切角，HP 保持 3,420 / 4,000，MP 改为 280 / 400，XP 改为 52,360 / 72,000。三枚主按钮和弹窗标题可读，背包保持 4 列 2 行共 8 格。",
+            "OVERVIEW 选中框由金转青，背包首格从青转金。EQUIPMENT 与 INVENTORY 互换位置。底部通用状态改为 MUSIC、SFX 等功能标签，取消下拉框。属性数值中 RES 用逗号作小数点，CRIT 用句点，格式不统一。",
+            "主观上功能标签更便于理解，但金色背包框和青色页签的选中语义不一致。随机差异可能影响观感，单次样本不能证明模型升级或训练。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月15日同哈希样本并排看，4 列 2 行的 8 件物品顺序不变，未见重叠、外缘裁切、文字或水印。盾面换成浅银卷纹和一圈金色铆钉，紫戒内圈刻纹减少，卷轴更接近水平，青晶簇的深色岩座变宽。",
+            "物体都在各自格内，但多格未满足四边 20% 留白。剑柄右侧仅约 30 像素，目标约 77 像素。抽样底色与 #171c24 有差异。",
+            "主观上本次盾面更亮，中心宝石的明暗对比有所减弱。即使提示词相同，造型和光照仍有随机变化，无法据此判断模型能力趋势。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  25,
+                  32,
+                  38
+                ],
+                [
+                  26,
+                  34,
+                  42
+                ],
+                [
+                  25,
+                  31,
+                  41
+                ],
+                [
+                  26,
+                  33,
+                  41
+                ],
+                [
+                  22,
+                  29,
+                  36
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261215-043454",
+            "date": "2026-12-15",
+            "path": "assets/daily/2026/12/15/20261215-043454/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-island-trials-v1",
+          "type": "library-review",
+          "observations": [
+            "4 列 2 行，依次为帆船、潜水盔、冲浪板、沙堡、船舵、救生圈、漂流瓶、蟹钳。6 个舵柄、4 条珊瑚色救生圈带和瓶内卷纸可辨。共 8 个独立图标，无文字、水印或外缘裁切。",
+            "沙堡左下轮廓触及 x=1151，越过上排第三、四格的等分线约 1 像素。图标之间无接触。建议只把上排该切线改为 x=1110，已核对相邻两列为背景。多格留白不足 20%，奶油底色存在细微变化。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  241,
+                  223
+                ],
+                [
+                  252,
+                  242,
+                  223
+                ],
+                [
+                  251,
+                  241,
+                  224
+                ],
+                [
+                  251,
+                  239,
+                  219
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1110,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "itemLabelsRowMajor": [
+              "帆船",
+              "潜水盔",
+              "冲浪板",
+              "沙堡",
+              "船舵",
+              "救生圈",
+              "漂流瓶",
+              "蟹钳"
+            ]
+          }
+        },
+        {
+          "assetId": "chibi-spectator-replay-v1",
+          "type": "library-review",
+          "observations": [
+            "4 列 2 行，依次为双筒望远镜、场记板、胶片盘、收藏书签、麦克风、耳机、剪辑剪刀、分享节点。胶片盘 5 孔、麦克风 3 槽和分享图标的 3 个节点可辨。耳机有天青色指示灯。",
+            "8 个图标轮廓完整，无文字、水印、跨格重叠或画布裁切。奶油底色并非严格纯色，多格未留足 20%，尤其耳机接近左右边界。收藏书签顶端接近平直，缩小后需确认星形和书签轮廓能否同时辨认。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  224
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  252,
+                  241,
+                  221
+                ],
+                [
+                  254,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "itemLabelsRowMajor": [
+              "双筒望远镜",
+              "场记板",
+              "胶片盘",
+              "收藏书签",
+              "麦克风",
+              "耳机",
+              "剪辑剪刀",
+              "分享节点"
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+        "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+        "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+        "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+        "已查看12月9日游艺试炼与档案连接图集，并核对早期导航题材。本次分别扩充海岛挑战玩法与观战回放功能，每张按4列2行、1536×1024、不透明背景请求。",
+        "保留所有原图及可见偏差；未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-16T04:37:59+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-15",
+        "reviewedAt": "2026-12-16T04:37:59+08:00"
+      }
     }
   ]
 }

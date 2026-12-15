@@ -214,6 +214,8 @@
     "chibi-auburn-warden-portrait-v1": "portraits",
     "chibi-bald-alchemist-portrait-v1": "portraits",
     "chibi-empty-scallop-reliquary-v1": "feedback",
-    "chibi-laurel-cup-trophy-v1": "feedback"
+    "chibi-laurel-cup-trophy-v1": "feedback",
+    "chibi-island-trials-v1": "navigation",
+    "chibi-spectator-replay-v1": "navigation"
   }
 }
