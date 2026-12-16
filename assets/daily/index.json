@@ -41171,6 +41171,1416 @@
         "comparisonDate": "2026-12-15",
         "reviewedAt": "2026-12-16T04:37:59+08:00"
       }
+    },
+    {
+      "id": "20261217-043447",
+      "date": "2026-12-17",
+      "time": "04:34:47",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/17/20261217-043447/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/17/20261217-043447/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1603739,
+          "sha256": "cd9b030f969f1dc9c0d2d360930aea8065dbad490cf0c4d771f44f3b2fd4fe8a",
+          "recordedAt": "2026-12-17T04:35:47+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-17T04:35:05+08:00",
+            "resultObservedAt": "2026-12-17T04:35:46+08:00"
+          },
+          "sourceFile": "exec-cda3e5d2-e016-4f7e-8f7a-4304bb37d908.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-17T04:39:32+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/17/20261217-043447/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1491087,
+          "sha256": "6321f6c6e2f682a3c1c5e9fd1659976d6dc03b9624eb76d4b88f4fc5d2405e9a",
+          "recordedAt": "2026-12-17T04:36:17+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-17T04:35:52+08:00",
+            "resultObservedAt": "2026-12-17T04:36:16+08:00"
+          },
+          "sourceFile": "exec-63efa9d3-3267-45c9-ae5d-dbd47429da4b.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  30,
+                  36
+                ],
+                [
+                  22,
+                  30,
+                  39
+                ],
+                [
+                  22,
+                  29,
+                  38
+                ],
+                [
+                  25,
+                  32,
+                  40
+                ],
+                [
+                  20,
+                  26,
+                  34
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                64,
+                59,
+                347,
+                446
+              ],
+              [
+                436,
+                63,
+                712,
+                443
+              ],
+              [
+                831,
+                125,
+                1093,
+                388
+              ],
+              [
+                1230,
+                87,
+                1456,
+                415
+              ],
+              [
+                74,
+                557,
+                343,
+                953
+              ],
+              [
+                445,
+                568,
+                718,
+                941
+              ],
+              [
+                798,
+                586,
+                1120,
+                908
+              ],
+              [
+                1208,
+                581,
+                1463,
+                917
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "sideBySideComparisonReviewed": true,
+            "reviewedAt": "2026-12-17T04:39:32+08:00"
+          }
+        },
+        {
+          "id": "chibi-cloud-bard-foci-v1",
+          "label": "云端乐师法器图集",
+          "sourceTemplateId": "weapons-atlas",
+          "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+          "prompt": "Use case: stylized-concept. Asset type: inventory equipment icon atlas for Arena UI, an original chibi fantasy mobile RPG. Theme: the Cloud Circus, an ensemble of magical stage performers. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Warm hand-painted enamel and cocoa wood. Crisp thick cocoa #654c3f edge lines, ivory and biscuit surfaces, small honey gold #ffc857 accents for actions and rewards, sky cyan #60c9e8 only for magical energy. Omit coral, mint and lavender here. Give each design one strong readable silhouette and one tactile detail, broad top-left light and a consistent view. ONE 1536x1024 landscape opaque image. EXACTLY FOUR columns and TWO rows, eight standalone objects, one per equal invisible 384x512 cell. Use a single solid warm cream #fff7e7 background across the entire canvas. No lines, gutters, cards, frames, labels, text, numbers, music notation, logos, watermarks, scenery, sparkles or cast shadows. Make icons deliberately small with generous negative space. Each object must fit in a 216-pixel-wide by 290-pixel-high envelope centered within its cell, leaving at least 20 percent completely clear on EACH side. No tips, cords or ornament touching a neighboring cell. No characters, hands, mannequin, faces or anatomy. Eight whimsical sound-magic weapons for the bard weapon slot, each a friendly toy-like enchanted musical instrument with an inset cyan energy jewel. No real weapons or action scenes. TOP ROW from left to right: (1) a cream pear-shaped lute with a very short cocoa neck, round sound hole, three gold strings and cyan jewel at the head, (2) a tiny cocoa barrel drum with one cream drumhead, broad honey-gold zigzag lacing and cyan center stone, no sticks, (3) a rounded ivory seashell ocarina with four dark finger holes and cyan mouthpiece, (4) a compact cocoa concertina, two cream hexagonal ends and three gold bellows folds around a cyan inset. BOTTOM ROW from left to right: (5) one golden handbell with a short cocoa loop handle and visible cyan clapper, (6) a small panpipe of five descending cream tubes tied together with one cocoa band and cyan stud, (7) a round cream tambourine with three pairs of gold jingles and a small inset cyan star on the drum skin, (8) a tightly curled honey-gold horn with a flared ivory opening and cyan gem in the central loop. Keep each instrument entire, singular and self-contained. No harp, lyre, book or staff.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-cloud-bard-foci-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "c6f9b87e2f9d6a25083680f013b4ee0e6ca66f41eec1957c127d5000686b678f",
+          "path": "assets/daily/2026/12/17/20261217-043447/library/chibi-fantasy/chibi-cloud-bard-foci-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1246561,
+          "sha256": "df046cbe8f48e2ceb7a7b1869a6e94d7ff81bce3545347237fa8b31653eefc61",
+          "recordedAt": "2026-12-17T04:37:16+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-17T04:36:43+08:00",
+            "resultObservedAt": "2026-12-17T04:37:16+08:00"
+          },
+          "sourceFile": "exec-8c9881fc-c0ef-4e48-8f7e-a26d92fbfc9f.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  251,
+                  241,
+                  225
+                ],
+                [
+                  252,
+                  241,
+                  224
+                ],
+                [
+                  251,
+                  242,
+                  232
+                ],
+                [
+                  250,
+                  241,
+                  227
+                ],
+                [
+                  252,
+                  245,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                80,
+                80,
+                331,
+                474
+              ],
+              [
+                435,
+                127,
+                724,
+                428
+              ],
+              [
+                795,
+                137,
+                1099,
+                416
+              ],
+              [
+                1147,
+                146,
+                1487,
+                422
+              ],
+              [
+                71,
+                582,
+                317,
+                917
+              ],
+              [
+                435,
+                608,
+                709,
+                900
+              ],
+              [
+                780,
+                619,
+                1099,
+                907
+              ],
+              [
+                1140,
+                592,
+                1483,
+                896
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1120,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1120,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "鲁特琴",
+              "桶鼓",
+              "贝壳陶笛",
+              "六角手风琴",
+              "手铃",
+              "排箫",
+              "铃鼓",
+              "圆号"
+            ],
+            "reviewedAt": "2026-12-17T04:39:32+08:00"
+          }
+        },
+        {
+          "id": "chibi-cloud-troupe-armor-v1",
+          "label": "云端剧团护具图集",
+          "sourceTemplateId": "armor-atlas",
+          "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+          "prompt": "Use case: stylized-concept. Asset type: inventory equipment icon atlas for Arena UI, an original chibi fantasy mobile RPG. Theme: the Cloud Circus, an ensemble of magical stage performers. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Warm hand-painted enamel and cocoa wood. Crisp thick cocoa #654c3f edge lines, ivory and biscuit surfaces, small honey gold #ffc857 accents for actions and rewards, sky cyan #60c9e8 only for magical energy. Omit coral, mint and lavender here. Give each design one strong readable silhouette and one tactile detail, broad top-left light and a consistent view. ONE 1536x1024 landscape opaque image. EXACTLY FOUR columns and TWO rows, eight standalone objects, one per equal invisible 384x512 cell. Use a single solid warm cream #fff7e7 background across the entire canvas. No lines, gutters, cards, frames, labels, text, numbers, music notation, logos, watermarks, scenery, sparkles or cast shadows. Make icons deliberately small with generous negative space. Each object must fit in a 216-pixel-wide by 290-pixel-high envelope centered within its cell, leaving at least 20 percent completely clear on EACH side. No tips, cords or ornament touching a neighboring cell. No characters, hands, mannequin, faces or anatomy. Eight matching protective costume pieces for the Cloud Circus troupe, cream quilting with dark cocoa edging, neat gold fasteners and occasional soft scallops echoing clouds. Distinguish the pieces even at tiny inventory size. TOP ROW from left to right: (1) a plump cocoa beret with one broad curled ivory feather fixed by a gold button, (2) a short fitted cocoa padded stage doublet with cream puff sleeves and two rows of gold buttons, no lower body, (3) a single circular pleated cream ruff collar with an open center, cocoa edge and small gold clasp, (4) one matched pair of rounded cocoa dance boots with thick folded ivory cuffs and gold side buttons, close together as ONE icon with no legs. BOTTOM ROW from left to right: (5) a short flared armored skirt of overlapping scalloped ivory panels with cocoa waistband, no torso, (6) a single cloud-shaped convex shield, three rounded upper lobes, a cocoa rim and a raised gold star in the middle, (7) two small overlapping cocoa knee pads with cream oval caps and gold rivets as ONE group, no shins, (8) one padded cream wing-shaped back protector with two short symmetrical feathered wings meeting at a round gold medallion, no figure. No hats other than the beret, no musical instruments, loose parts or costume racks.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-cloud-troupe-armor-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "b7a81f8c810a60e894c2ec963b0a13e8b9d08ca505d9d1eb9c1505112befb079",
+          "path": "assets/daily/2026/12/17/20261217-043447/library/chibi-fantasy/chibi-cloud-troupe-armor-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1364524,
+          "sha256": "9d7f0ec41ab68e488a40e177ad6994ec9a97dfaf2eed6405f488ea2e05026de4",
+          "recordedAt": "2026-12-17T04:37:48+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-17T04:37:22+08:00",
+            "resultObservedAt": "2026-12-17T04:37:47+08:00"
+          },
+          "sourceFile": "exec-8aa36b41-a93e-4661-9491-f0604dfa8103.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  224
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  251,
+                  242,
+                  221
+                ],
+                [
+                  254,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                49,
+                130,
+                363,
+                421
+              ],
+              [
+                413,
+                140,
+                750,
+                423
+              ],
+              [
+                794,
+                170,
+                1121,
+                412
+              ],
+              [
+                1171,
+                161,
+                1479,
+                434
+              ],
+              [
+                37,
+                610,
+                362,
+                880
+              ],
+              [
+                415,
+                602,
+                740,
+                896
+              ],
+              [
+                799,
+                617,
+                1098,
+                898
+              ],
+              [
+                1156,
+                616,
+                1501,
+                851
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "羽饰贝雷帽",
+              "泡袖软甲",
+              "褶领",
+              "舞靴",
+              "叠片裙甲",
+              "星纹云盾",
+              "护膝",
+              "羽翼背甲"
+            ],
+            "reviewedAt": "2026-12-17T04:39:32+08:00"
+          }
+        }
+      ],
+      "themeId": "arsenal",
+      "startedAt": "2026-12-17T04:34:48+08:00",
+      "scheduledFor": "2026-12-17T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-17T04:35:05+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-17T04:35:46+08:00",
+          "outputPath": "assets/daily/2026/12/17/20261217-043447/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-cda3e5d2-e016-4f7e-8f7a-4304bb37d908.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-17T04:35:47+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-17T04:35:52+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-17T04:36:16+08:00",
+          "outputPath": "assets/daily/2026/12/17/20261217-043447/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-63efa9d3-3267-45c9-ae5d-dbd47429da4b.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-17T04:36:17+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-cloud-bard-foci-v1",
+          "group": "library",
+          "startedAt": "2026-12-17T04:36:43+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c6f9b87e2f9d6a25083680f013b4ee0e6ca66f41eec1957c127d5000686b678f",
+          "resultObservedAt": "2026-12-17T04:37:16+08:00",
+          "outputPath": "assets/daily/2026/12/17/20261217-043447/library/chibi-fantasy/chibi-cloud-bard-foci-v1.png",
+          "sourceFile": "exec-8c9881fc-c0ef-4e48-8f7e-a26d92fbfc9f.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-17T04:37:16+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-cloud-troupe-armor-v1",
+          "group": "library",
+          "startedAt": "2026-12-17T04:37:22+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "b7a81f8c810a60e894c2ec963b0a13e8b9d08ca505d9d1eb9c1505112befb079",
+          "resultObservedAt": "2026-12-17T04:37:47+08:00",
+          "outputPath": "assets/daily/2026/12/17/20261217-043447/library/chibi-fantasy/chibi-cloud-troupe-armor-v1.png",
+          "sourceFile": "exec-8aa36b41-a93e-4661-9491-f0604dfa8103.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-17T04:37:48+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-cloud-bard-foci-v1",
+          "label": "云端乐师法器图集",
+          "filename": "chibi-cloud-bard-foci-v1.png",
+          "sourceTemplateId": "weapons-atlas",
+          "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+          "prompt": "Use case: stylized-concept. Asset type: inventory equipment icon atlas for Arena UI, an original chibi fantasy mobile RPG. Theme: the Cloud Circus, an ensemble of magical stage performers. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Warm hand-painted enamel and cocoa wood. Crisp thick cocoa #654c3f edge lines, ivory and biscuit surfaces, small honey gold #ffc857 accents for actions and rewards, sky cyan #60c9e8 only for magical energy. Omit coral, mint and lavender here. Give each design one strong readable silhouette and one tactile detail, broad top-left light and a consistent view. ONE 1536x1024 landscape opaque image. EXACTLY FOUR columns and TWO rows, eight standalone objects, one per equal invisible 384x512 cell. Use a single solid warm cream #fff7e7 background across the entire canvas. No lines, gutters, cards, frames, labels, text, numbers, music notation, logos, watermarks, scenery, sparkles or cast shadows. Make icons deliberately small with generous negative space. Each object must fit in a 216-pixel-wide by 290-pixel-high envelope centered within its cell, leaving at least 20 percent completely clear on EACH side. No tips, cords or ornament touching a neighboring cell. No characters, hands, mannequin, faces or anatomy. Eight whimsical sound-magic weapons for the bard weapon slot, each a friendly toy-like enchanted musical instrument with an inset cyan energy jewel. No real weapons or action scenes. TOP ROW from left to right: (1) a cream pear-shaped lute with a very short cocoa neck, round sound hole, three gold strings and cyan jewel at the head, (2) a tiny cocoa barrel drum with one cream drumhead, broad honey-gold zigzag lacing and cyan center stone, no sticks, (3) a rounded ivory seashell ocarina with four dark finger holes and cyan mouthpiece, (4) a compact cocoa concertina, two cream hexagonal ends and three gold bellows folds around a cyan inset. BOTTOM ROW from left to right: (5) one golden handbell with a short cocoa loop handle and visible cyan clapper, (6) a small panpipe of five descending cream tubes tied together with one cocoa band and cyan stud, (7) a round cream tambourine with three pairs of gold jingles and a small inset cyan star on the drum skin, (8) a tightly curled honey-gold horn with a flared ivory opening and cyan gem in the central loop. Keep each instrument entire, singular and self-contained. No harp, lyre, book or staff.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-cloud-bard-foci-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "c6f9b87e2f9d6a25083680f013b4ee0e6ca66f41eec1957c127d5000686b678f"
+        },
+        {
+          "id": "chibi-cloud-troupe-armor-v1",
+          "label": "云端剧团护具图集",
+          "filename": "chibi-cloud-troupe-armor-v1.png",
+          "sourceTemplateId": "armor-atlas",
+          "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+          "prompt": "Use case: stylized-concept. Asset type: inventory equipment icon atlas for Arena UI, an original chibi fantasy mobile RPG. Theme: the Cloud Circus, an ensemble of magical stage performers. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Warm hand-painted enamel and cocoa wood. Crisp thick cocoa #654c3f edge lines, ivory and biscuit surfaces, small honey gold #ffc857 accents for actions and rewards, sky cyan #60c9e8 only for magical energy. Omit coral, mint and lavender here. Give each design one strong readable silhouette and one tactile detail, broad top-left light and a consistent view. ONE 1536x1024 landscape opaque image. EXACTLY FOUR columns and TWO rows, eight standalone objects, one per equal invisible 384x512 cell. Use a single solid warm cream #fff7e7 background across the entire canvas. No lines, gutters, cards, frames, labels, text, numbers, music notation, logos, watermarks, scenery, sparkles or cast shadows. Make icons deliberately small with generous negative space. Each object must fit in a 216-pixel-wide by 290-pixel-high envelope centered within its cell, leaving at least 20 percent completely clear on EACH side. No tips, cords or ornament touching a neighboring cell. No characters, hands, mannequin, faces or anatomy. Eight matching protective costume pieces for the Cloud Circus troupe, cream quilting with dark cocoa edging, neat gold fasteners and occasional soft scallops echoing clouds. Distinguish the pieces even at tiny inventory size. TOP ROW from left to right: (1) a plump cocoa beret with one broad curled ivory feather fixed by a gold button, (2) a short fitted cocoa padded stage doublet with cream puff sleeves and two rows of gold buttons, no lower body, (3) a single circular pleated cream ruff collar with an open center, cocoa edge and small gold clasp, (4) one matched pair of rounded cocoa dance boots with thick folded ivory cuffs and gold side buttons, close together as ONE icon with no legs. BOTTOM ROW from left to right: (5) a short flared armored skirt of overlapping scalloped ivory panels with cocoa waistband, no torso, (6) a single cloud-shaped convex shield, three rounded upper lobes, a cocoa rim and a raised gold star in the middle, (7) two small overlapping cocoa knee pads with cream oval caps and gold rivets as ONE group, no shins, (8) one padded cream wing-shaped back protector with two short symmetrical feathered wings meeting at a round gold medallion, no figure. No hats other than the beret, no musical instruments, loose parts or costume racks.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-cloud-troupe-armor-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "b7a81f8c810a60e894c2ec963b0a13e8b9d08ca505d9d1eb9c1505112befb079"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月16日同哈希样本并排看，三枚操作按钮从横排变为左侧带图标的纵排，战斗弹窗移到按钮下方。中间是进度条和4列2行的背包。右侧由 VALERIS 双列属性改为 CHAMPION 单列7项，等级仍是47，未列 RES。",
+            "六个页签中，青色选中项从 OVERVIEW 变为 INVENTORY。下方只保留4枚品质徽章，开关改为 AUTO-BATTLE 和 SHOW TOOLTIP。主要标签可读，未见外缘裁切，背包首格仍为金框，和青色选中页签不一致。",
+            "主观上左侧操作和弹窗关联更直观，但小字在手机上的辨识度仍待验证。布局变化可能来自随机性，单张样本无法证明模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryCellCount": 8,
+            "majorLabelsReadable": true,
+            "fineTextRequiresManualReview": true,
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月16日同哈希样本并排看，4列2行共8格，顺序保持。盾面中央的浅色十字与深色底反差增大，瓶颈多出两条短绳，卷轴更倾斜，封印从月桂纹变为百合花纹。",
+            "未见文字、水印、跨格或画布裁切。多格未达到四边各20%留白，抽样背景色偏离 #171c24。",
+            "主观上青晶的亮边更醒目。细节与光照差异可能来自随机性，未据此推断训练或能力变化。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  30,
+                  36
+                ],
+                [
+                  22,
+                  30,
+                  39
+                ],
+                [
+                  22,
+                  29,
+                  38
+                ],
+                [
+                  25,
+                  32,
+                  40
+                ],
+                [
+                  20,
+                  26,
+                  34
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                64,
+                59,
+                347,
+                446
+              ],
+              [
+                436,
+                63,
+                712,
+                443
+              ],
+              [
+                831,
+                125,
+                1093,
+                388
+              ],
+              [
+                1230,
+                87,
+                1456,
+                415
+              ],
+              [
+                74,
+                557,
+                343,
+                953
+              ],
+              [
+                445,
+                568,
+                718,
+                941
+              ],
+              [
+                798,
+                586,
+                1120,
+                908
+              ],
+              [
+                1208,
+                581,
+                1463,
+                917
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "sideBySideComparisonReviewed": true
+          },
+          "comparedWith": {
+            "runId": "20261216-043245",
+            "date": "2026-12-16",
+            "path": "assets/daily/2026/12/16/20261216-043245/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-cloud-bard-foci-v1",
+          "type": "library-review",
+          "observations": [
+            "4列2行共8组。上排为鲁特琴、桶鼓、贝壳陶笛、六角手风琴，下排为手铃、排箫、铃鼓、圆号。可辨三根琴弦、四个陶笛孔和五根排箫管。铃鼓外缘能看到四处金色响片，无法确认要求的三对。",
+            "手风琴左缘约在 x=1147，圆号左缘约在 x=1140，越过默认的 x=1152 切线约5和12像素。相邻图标未接触。两排最后一条竖切线均可改用 x=1120，已核对相邻像素列。",
+            "天青色能量装饰与奶油、可可主色可辨。四边留白不足20%，奶油底有轻微色差。未切为独立透明素材。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  251,
+                  241,
+                  225
+                ],
+                [
+                  252,
+                  241,
+                  224
+                ],
+                [
+                  251,
+                  242,
+                  232
+                ],
+                [
+                  250,
+                  241,
+                  227
+                ],
+                [
+                  252,
+                  245,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                80,
+                80,
+                331,
+                474
+              ],
+              [
+                435,
+                127,
+                724,
+                428
+              ],
+              [
+                795,
+                137,
+                1099,
+                416
+              ],
+              [
+                1147,
+                146,
+                1487,
+                422
+              ],
+              [
+                71,
+                582,
+                317,
+                917
+              ],
+              [
+                435,
+                608,
+                709,
+                900
+              ],
+              [
+                780,
+                619,
+                1099,
+                907
+              ],
+              [
+                1140,
+                592,
+                1483,
+                896
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1120,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1120,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "鲁特琴",
+              "桶鼓",
+              "贝壳陶笛",
+              "六角手风琴",
+              "手铃",
+              "排箫",
+              "铃鼓",
+              "圆号"
+            ]
+          }
+        },
+        {
+          "assetId": "chibi-cloud-troupe-armor-v1",
+          "type": "library-review",
+          "observations": [
+            "4列2行共8组。上排为羽饰贝雷帽、泡袖软甲、褶领、舞靴，下排为叠片裙甲、星纹云盾、护膝、羽翼背甲。舞靴和护膝各成对占一格，护具均无人物。",
+            "未见文字、水印、相邻物件重叠或画布裁切。按原始网格分割能保留完整主体，羽翼背甲左端离分界线仅约4像素。多格留白不足20%，底色并非严格纯色。",
+            "主观上绗缝和金扣便于识别套装，羽翼背甲从正面看也像装饰徽章。小程序内的缩小辨识度未测试。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  224
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  251,
+                  242,
+                  221
+                ],
+                [
+                  254,
+                  245,
+                  230
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                49,
+                130,
+                363,
+                421
+              ],
+              [
+                413,
+                140,
+                750,
+                423
+              ],
+              [
+                794,
+                170,
+                1121,
+                412
+              ],
+              [
+                1171,
+                161,
+                1479,
+                434
+              ],
+              [
+                37,
+                610,
+                362,
+                880
+              ],
+              [
+                415,
+                602,
+                740,
+                896
+              ],
+              [
+                799,
+                617,
+                1098,
+                898
+              ],
+              [
+                1156,
+                616,
+                1501,
+                851
+              ]
+            ],
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "individualCropsValidated": false,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "羽饰贝雷帽",
+              "泡袖软甲",
+              "褶领",
+              "舞靴",
+              "叠片裙甲",
+              "星纹云盾",
+              "护膝",
+              "羽翼背甲"
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+        "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+        "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+        "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+        "已查看12月10日武术兵器和边地护具，并核对历次装备题材。改用云端乐师法器与剧团护具，每张图集请求4列2行、1536×1024、不透明背景。",
+        "保留所有原图及可见偏差；未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-17T04:39:32+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-16",
+        "reviewedAt": "2026-12-17T04:39:32+08:00"
+      }
     }
   ]
 }
