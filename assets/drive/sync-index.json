@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-17T04:41:17+08:00",
+  "lastSyncedAt": "2026-12-18T04:37:53+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1001,6 +1001,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "c360e18f1cb5bfdb4f60b2eadeee047b560d7282e5e0286775704b3d0515f493",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261218-043148",
+      "date": "2026-12-18",
+      "assetCount": 4,
+      "sourceManifestSha256": "ad558b27a0052b805f93bf7ccfd594e4ab18584247c3e3357c2eadb142a627ba",
+      "fileName": "2026-12-18__20261218-043148__scheduled.zip",
+      "bytes": 5538025,
+      "sha256": "32bd59d29b0b8bd0c8091d5d545b09bd138c093eec8b8fcf3226ca467b0ae696",
+      "md5": "3a44e0e094bd2f28c5f55b786779bf8e",
+      "driveFileId": "1gI-8TrZ16dW6BkUJaSn6TcpCCjbu8hxS",
+      "driveUrl": "https://drive.google.com/file/d/1gI-8TrZ16dW6BkUJaSn6TcpCCjbu8hxS/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-17T20:36:52.107Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "32bd59d29b0b8bd0c8091d5d545b09bd138c093eec8b8fcf3226ca467b0ae696",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -2225,6 +2244,74 @@
       "remoteChecksum": "9d7f0ec41ab68e488a40e177ad6994ec9a97dfaf2eed6405f488ea2e05026de4",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "ui-kit-board-v1",
+      "runId": "20261218-043148",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "sha256": "9118e992d6ee3e31a73170a73659375e340edf76afe551191bfe0e832677f55b",
+      "driveFileId": "1v0OwsKnHwIBFVKCRV6cuEzgDTKC8OQTh",
+      "driveUrl": "https://drive.google.com/file/d/1v0OwsKnHwIBFVKCRV6cuEzgDTKC8OQTh/view?usp=drivesdk",
+      "bytes": 1718026,
+      "parentFolderId": "1lQv0Y1HjWyp6ohODxbC45X_ZWlkaQ585",
+      "uploadedAt": "2026-12-17T20:36:58.366Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "9118e992d6ee3e31a73170a73659375e340edf76afe551191bfe0e832677f55b",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "runId": "20261218-043148",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "sha256": "9f9157874df958e80f89710b8d37a8fa1478f59447f906f7b4c6b93a48a6c272",
+      "driveFileId": "1xHJ3n6Ywy0RuykJUBJM-iuKZohbqljYr",
+      "driveUrl": "https://drive.google.com/file/d/1xHJ3n6Ywy0RuykJUBJM-iuKZohbqljYr/view?usp=drivesdk",
+      "bytes": 1458452,
+      "parentFolderId": "1lQv0Y1HjWyp6ohODxbC45X_ZWlkaQ585",
+      "uploadedAt": "2026-12-17T20:37:02.922Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "9f9157874df958e80f89710b8d37a8fa1478f59447f906f7b4c6b93a48a6c272",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-origami-offense-v1",
+      "runId": "20261218-043148",
+      "styleId": "chibi-fantasy",
+      "categoryId": "abilities",
+      "sha256": "6fa02771e07e7106b23f071348377f7ce8d4f6b2136cc7a2dafba45f21fa4cd1",
+      "driveFileId": "19u2xYeQQ4P3Jh5tm1OUzIB2x0CKozkZU",
+      "driveUrl": "https://drive.google.com/file/d/19u2xYeQQ4P3Jh5tm1OUzIB2x0CKozkZU/view?usp=drivesdk",
+      "bytes": 1197809,
+      "parentFolderId": "1Oi2soJtHk-wCcySK5-_OdxzKRp6s_GBq",
+      "uploadedAt": "2026-12-17T20:37:07.594Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "6fa02771e07e7106b23f071348377f7ce8d4f6b2136cc7a2dafba45f21fa4cd1",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-stitchcraft-support-v1",
+      "runId": "20261218-043148",
+      "styleId": "chibi-fantasy",
+      "categoryId": "abilities",
+      "sha256": "874e0cc891681825287f843ecfe02d01a426150cc1073fb4ba6ecad8c24282c8",
+      "driveFileId": "1vwnzMsoKolZU8FCagRo6QU1z2UEcqlhe",
+      "driveUrl": "https://drive.google.com/file/d/1vwnzMsoKolZU8FCagRo6QU1z2UEcqlhe/view?usp=drivesdk",
+      "bytes": 1737675,
+      "parentFolderId": "1Oi2soJtHk-wCcySK5-_OdxzKRp6s_GBq",
+      "uploadedAt": "2026-12-17T20:37:12.168Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "874e0cc891681825287f843ecfe02d01a426150cc1073fb4ba6ecad8c24282c8",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -2667,6 +2754,31 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "54041919a9614a2553f2ab849b49dfba353770f6f9c140b2c320e58308a4b148",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261218-043148",
+      "folderId": "1j5Tvo5xjAaO_jG8MksGiSeMpujs8z-5y",
+      "folderUrl": "https://drive.google.com/drive/folders/1j5Tvo5xjAaO_jG8MksGiSeMpujs8z-5y",
+      "styleFolders": {
+        "dark-metal": "1lQv0Y1HjWyp6ohODxbC45X_ZWlkaQ585",
+        "chibi-fantasy": "1Oi2soJtHk-wCcySK5-_OdxzKRp6s_GBq"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "ad558b27a0052b805f93bf7ccfd594e4ab18584247c3e3357c2eadb142a627ba",
+          "driveFileId": "116w602iSdJ4mrgMQL-hB8a23Hxisnmc2",
+          "driveUrl": "https://drive.google.com/file/d/116w602iSdJ4mrgMQL-hB8a23Hxisnmc2/view?usp=drivesdk",
+          "bytes": 55285,
+          "parentFolderId": "1j5Tvo5xjAaO_jG8MksGiSeMpujs8z-5y",
+          "uploadedAt": "2026-12-17T20:37:16.000Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "ad558b27a0052b805f93bf7ccfd594e4ab18584247c3e3357c2eadb142a627ba",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }
