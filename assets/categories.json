@@ -220,6 +220,8 @@
     "chibi-cloud-bard-foci-v1": "equipment",
     "chibi-cloud-troupe-armor-v1": "equipment",
     "chibi-origami-offense-v1": "abilities",
-    "chibi-stitchcraft-support-v1": "abilities"
+    "chibi-stitchcraft-support-v1": "abilities",
+    "chibi-tide-exchange-v1": "progression",
+    "chibi-tide-prize-cases-v1": "progression"
   }
 }
