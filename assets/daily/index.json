@@ -45442,6 +45442,1190 @@
         "comparisonDate": "2026-12-18",
         "reviewedAt": "2026-12-19T04:39:04+08:00"
       }
+    },
+    {
+      "id": "20261221-043513",
+      "date": "2026-12-21",
+      "time": "04:35:13",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/21/20261221-043513/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/21/20261221-043513/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1712710,
+          "sha256": "bf405c7e5332b30a2d78bd0e577afac06ad51f9ae766f3ff7f5b46b3ec79b952",
+          "recordedAt": "2026-12-21T04:36:02+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-21T04:35:24+08:00",
+            "resultObservedAt": "2026-12-21T04:36:02+08:00"
+          },
+          "sourceFile": "exec-29c0475b-868b-46a8-8056-2a26b921633a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventorySwordTipClipped": true,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": false,
+            "selectedInventoryColorMatches": true,
+            "reviewedAt": "2026-12-21T04:39:35+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/21/20261221-043513/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1538103,
+          "sha256": "2e6101eabf47fbddb0ce86d46035178b22c600eec80b87c3f54c1b4b64bccfc7",
+          "recordedAt": "2026-12-21T04:36:31+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-21T04:36:06+08:00",
+            "resultObservedAt": "2026-12-21T04:36:30+08:00"
+          },
+          "sourceFile": "exec-6feb9e31-5090-4f6e-a18c-61d14d2f5ff5.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  768,
+                  0
+                ],
+                [
+                  0,
+                  512
+                ],
+                [
+                  1535,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  20,
+                  27,
+                  35
+                ],
+                [
+                  20,
+                  26,
+                  34
+                ],
+                [
+                  20,
+                  26,
+                  33
+                ],
+                [
+                  21,
+                  27,
+                  35
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                48,
+                40,
+                349,
+                472
+              ],
+              [
+                434,
+                56,
+                715,
+                450
+              ],
+              [
+                832,
+                124,
+                1083,
+                366
+              ],
+              [
+                1229,
+                86,
+                1467,
+                406
+              ],
+              [
+                55,
+                562,
+                331,
+                961
+              ],
+              [
+                438,
+                562,
+                719,
+                939
+              ],
+              [
+                797,
+                616,
+                1123,
+                882
+              ],
+              [
+                1199,
+                583,
+                1485,
+                907
+              ]
+            ],
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "reviewedAt": "2026-12-21T04:39:35+08:00"
+          }
+        },
+        {
+          "id": "chibi-snow-leopard-warden-portrait-v1",
+          "label": "雪豹守望者头像",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "prompt": "Use case: stylized concept. Asset: ONE original playable character portrait for the Arena UI fantasy RPG roster, square 1024x1024 head and shoulders avatar, entire canvas opaque. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Art direction: a collectible hand-painted vinyl figure, saturated cocoa-brown #654c3f outer contour, warm creamy ivory and caramel, striking simple shapes, broad highlights from top left, velvety shadow under the chin. The whole background is a quiet plain warm cream #fff7e7 with no horizon. Centered on the vertical axis. Design to read at 48 pixels in a mobile character list. Oversized chibi head with two large, clear eyes, tiny neck, sturdy small shoulders and upper chest. Leave the top 12 percent of the canvas as empty cream. Keep the ears, entire headgear and facial features inside a central circle of diameter 92 percent of image width, with both eyes close to half height. Do NOT draw a circle. Only the lower torso continues out the bottom of frame. No hands, text, letters, numbers, insignia, UI, frames, logos, watermarks, scenery, sparkles or floating objects. A dignified adult anthropomorphic SNOW LEOPARD warden of a mountain pass, slight three-quarter turn toward the viewer’s RIGHT with both eyes visible, gaze toward the player. Frost-white fur, a few large cocoa-grey rosette spots on cheeks, small round feline ears, broad white muzzle, tiny dark triangular nose, warm dark brown eyes under determined brows, a calm confident closed-mouth half-smile. Sculpted hornless pale satin silver toy helmet with a wide ivory rolled brow, short rounded cheek guards and precisely fitted ear openings for the two natural round ears. Keep both ears fully visible and low. A single fine sky-cyan energy rim only on the back edge of the helmet. Heavy layered cream armor, two broad rounded pauldrons above a quilted cocoa collar, one small honey-gold diamond clasp high under the chin. No weapons, horns, crests, eye patch, goggles, human hair or beard. Make the spotted snow leopard cheeks and the simple arch of the helmet immediately recognizable.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-snow-leopard-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "147dd51f3be5be84f4f360973ad2dbaa0c470f09e3eb3f6d1b5a1e4085a51702",
+          "path": "assets/daily/2026/12/21/20261221-043513/library/chibi-fantasy/chibi-snow-leopard-warden-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1898895,
+          "sha256": "100e8f61ddb51f19bc7dbddd2c57b1552dbcc70e5b5318ed47582720dbf5c087",
+          "recordedAt": "2026-12-21T04:37:23+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-21T04:36:54+08:00",
+            "resultObservedAt": "2026-12-21T04:37:22+08:00"
+          },
+          "sourceFile": "exec-1b5ddc90-5bca-4981-92c1-f72491e3dc37.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1253,
+                  0
+                ],
+                [
+                  627,
+                  0
+                ],
+                [
+                  0,
+                  627
+                ],
+                [
+                  1253,
+                  627
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  241,
+                  225
+                ],
+                [
+                  253,
+                  242,
+                  225
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  243,
+                  228
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "headroomPx": 161,
+            "headroomRatio": 0.12839,
+            "sideContactRowsPx": [
+              1082,
+              null
+            ],
+            "upperSilhouetteMaxRadiusPx": 561.38,
+            "recommendedContentScalePct": 100,
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "singleCharacterHeadShouldersPortrait": true,
+            "headHairAndHeadgearClippingObserved": false,
+            "faceClippingObserved": false,
+            "bottomShoulderCropExpected": true,
+            "requestedTopPaddingMet": true,
+            "extraCharactersObserved": false,
+            "topPaddingEstimate": {
+              "method": "Approximate foreground using maximum absolute channel difference from #fff7e7 above 38, confirmed visually.",
+              "pixels": 161,
+              "ratio": 0.12839,
+              "requiredRatio": 0.12
+            },
+            "circleAvatarCropTested": true,
+            "circleTestMethod": "Geometry only. Test foreground pixel centers in upper 68% against circles centered on the square. No image editing or rendered avatar test.",
+            "upperForegroundOutsideFullCirclePixels": 0,
+            "upperForegroundOutside92PercentCirclePixels": 0,
+            "upperForegroundOutside92PercentCircleAtRecommendedScale": 0,
+            "smallSizeReadabilityTested": false,
+            "smallProgramIntegrationTested": false,
+            "reviewedAt": "2026-12-21T04:39:35+08:00"
+          }
+        },
+        {
+          "id": "chibi-red-panda-alchemist-portrait-v1",
+          "label": "小熊猫炼金师头像",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "prompt": "Use case: stylized concept. Asset: ONE original playable character portrait for the Arena UI fantasy RPG roster, square 1024x1024 head and shoulders avatar, entire canvas opaque. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Art direction: a collectible hand-painted vinyl figure, saturated cocoa-brown #654c3f outer contour, warm creamy ivory and caramel, striking simple shapes, broad highlights from top left, velvety shadow under the chin. The whole background is a quiet plain warm cream #fff7e7 with no horizon. Centered on the vertical axis. Design to read at 48 pixels in a mobile character list. Oversized chibi head with two large, clear eyes, tiny neck, sturdy small shoulders and upper chest. Leave the top 12 percent of the canvas as empty cream. Keep the ears, entire headgear and facial features inside a central circle of diameter 92 percent of image width, with both eyes close to half height. Do NOT draw a circle. Only the lower torso continues out the bottom of frame. No hands, text, letters, numbers, insignia, UI, frames, logos, watermarks, scenery, sparkles or floating objects. A thoughtful adult anthropomorphic RED PANDA field alchemist at the same mountain pass, turned three quarters slightly toward the viewer’s LEFT, quietly curious expression, one eyebrow raised, gaze toward the player. Natural cinnamon-orange fur, ivory eyebrow patches and cheek crescents, two broad dark cocoa tear markings, small black button nose, round deep chestnut eyes, tiny closed smile. Two soft triangular white-edged ears nestled inside the curve of a cocoa cloth hood with thick ivory folded trim. Exactly one pair of chunky round satin-silver workshop goggles pushed UP above the eyebrows with two pale smoky lenses and a cocoa strap, never covering the eyes. A soft weathered cocoa leather collar over a cream tunic, exactly one small, sealed round amber glass reagent vial with a cork hanging from a tiny honey-gold clasp high on the chest directly below the chin, fully inside the square. Distinct warm cinnamon and ivory face markings. No additional bottles, no spectacles over the eyes, no armor, no glowing magic, no neon colors, no red potion and no tail.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-red-panda-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "09875c335d57f491a6e4d88dad9c1ed76845cd631cb0c67f45cfa26f0721f741",
+          "path": "assets/daily/2026/12/21/20261221-043513/library/chibi-fantasy/chibi-red-panda-alchemist-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2120604,
+          "sha256": "e26ed1e2e4f8bee9d17f2e52a6f94a75f67888e1764678656f072fd23895b146",
+          "recordedAt": "2026-12-21T04:37:55+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-21T04:37:28+08:00",
+            "resultObservedAt": "2026-12-21T04:37:54+08:00"
+          },
+          "sourceFile": "exec-30169268-bdd5-40fe-a7fe-c53f598a5dc9.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1253,
+                  0
+                ],
+                [
+                  627,
+                  0
+                ],
+                [
+                  0,
+                  627
+                ],
+                [
+                  1253,
+                  627
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  225
+                ],
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  245,
+                  229
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "headroomPx": 169,
+            "headroomRatio": 0.13477,
+            "sideContactRowsPx": [
+              null,
+              null
+            ],
+            "upperSilhouetteMaxRadiusPx": 639.36,
+            "recommendedContentScalePct": 90,
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "singleCharacterHeadShouldersPortrait": true,
+            "headHairAndHeadgearClippingObserved": false,
+            "faceClippingObserved": false,
+            "bottomShoulderCropExpected": true,
+            "requestedTopPaddingMet": true,
+            "extraCharactersObserved": false,
+            "topPaddingEstimate": {
+              "method": "Approximate foreground using maximum absolute channel difference from #fff7e7 above 38, confirmed visually.",
+              "pixels": 169,
+              "ratio": 0.13477,
+              "requiredRatio": 0.12
+            },
+            "circleAvatarCropTested": true,
+            "circleTestMethod": "Geometry only. Test foreground pixel centers in upper 68% against circles centered on the square. No image editing or rendered avatar test.",
+            "upperForegroundOutsideFullCirclePixels": 815,
+            "upperForegroundOutside92PercentCirclePixels": 15258,
+            "upperForegroundOutside92PercentCircleAtRecommendedScale": 0,
+            "smallSizeReadabilityTested": false,
+            "smallProgramIntegrationTested": false,
+            "reviewedAt": "2026-12-21T04:39:35+08:00"
+          }
+        }
+      ],
+      "themeId": "portraits",
+      "startedAt": "2026-12-21T04:35:13+08:00",
+      "scheduledFor": "2026-12-21T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-21T04:35:24+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-21T04:36:02+08:00",
+          "outputPath": "assets/daily/2026/12/21/20261221-043513/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-29c0475b-868b-46a8-8056-2a26b921633a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-21T04:36:02+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-21T04:36:06+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-21T04:36:30+08:00",
+          "outputPath": "assets/daily/2026/12/21/20261221-043513/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-6feb9e31-5090-4f6e-a18c-61d14d2f5ff5.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-21T04:36:31+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-snow-leopard-warden-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-12-21T04:36:54+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "147dd51f3be5be84f4f360973ad2dbaa0c470f09e3eb3f6d1b5a1e4085a51702",
+          "resultObservedAt": "2026-12-21T04:37:22+08:00",
+          "outputPath": "assets/daily/2026/12/21/20261221-043513/library/chibi-fantasy/chibi-snow-leopard-warden-portrait-v1.png",
+          "sourceFile": "exec-1b5ddc90-5bca-4981-92c1-f72491e3dc37.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-21T04:37:23+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-red-panda-alchemist-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-12-21T04:37:28+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "09875c335d57f491a6e4d88dad9c1ed76845cd631cb0c67f45cfa26f0721f741",
+          "resultObservedAt": "2026-12-21T04:37:54+08:00",
+          "outputPath": "assets/daily/2026/12/21/20261221-043513/library/chibi-fantasy/chibi-red-panda-alchemist-portrait-v1.png",
+          "sourceFile": "exec-30169268-bdd5-40fe-a7fe-c53f598a5dc9.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-21T04:37:55+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-snow-leopard-warden-portrait-v1",
+          "label": "雪豹守望者头像",
+          "filename": "chibi-snow-leopard-warden-portrait-v1.png",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "prompt": "Use case: stylized concept. Asset: ONE original playable character portrait for the Arena UI fantasy RPG roster, square 1024x1024 head and shoulders avatar, entire canvas opaque. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Art direction: a collectible hand-painted vinyl figure, saturated cocoa-brown #654c3f outer contour, warm creamy ivory and caramel, striking simple shapes, broad highlights from top left, velvety shadow under the chin. The whole background is a quiet plain warm cream #fff7e7 with no horizon. Centered on the vertical axis. Design to read at 48 pixels in a mobile character list. Oversized chibi head with two large, clear eyes, tiny neck, sturdy small shoulders and upper chest. Leave the top 12 percent of the canvas as empty cream. Keep the ears, entire headgear and facial features inside a central circle of diameter 92 percent of image width, with both eyes close to half height. Do NOT draw a circle. Only the lower torso continues out the bottom of frame. No hands, text, letters, numbers, insignia, UI, frames, logos, watermarks, scenery, sparkles or floating objects. A dignified adult anthropomorphic SNOW LEOPARD warden of a mountain pass, slight three-quarter turn toward the viewer’s RIGHT with both eyes visible, gaze toward the player. Frost-white fur, a few large cocoa-grey rosette spots on cheeks, small round feline ears, broad white muzzle, tiny dark triangular nose, warm dark brown eyes under determined brows, a calm confident closed-mouth half-smile. Sculpted hornless pale satin silver toy helmet with a wide ivory rolled brow, short rounded cheek guards and precisely fitted ear openings for the two natural round ears. Keep both ears fully visible and low. A single fine sky-cyan energy rim only on the back edge of the helmet. Heavy layered cream armor, two broad rounded pauldrons above a quilted cocoa collar, one small honey-gold diamond clasp high under the chin. No weapons, horns, crests, eye patch, goggles, human hair or beard. Make the spotted snow leopard cheeks and the simple arch of the helmet immediately recognizable.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-snow-leopard-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "147dd51f3be5be84f4f360973ad2dbaa0c470f09e3eb3f6d1b5a1e4085a51702"
+        },
+        {
+          "id": "chibi-red-panda-alchemist-portrait-v1",
+          "label": "小熊猫炼金师头像",
+          "filename": "chibi-red-panda-alchemist-portrait-v1.png",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "prompt": "Use case: stylized concept. Asset: ONE original playable character portrait for the Arena UI fantasy RPG roster, square 1024x1024 head and shoulders avatar, entire canvas opaque. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Art direction: a collectible hand-painted vinyl figure, saturated cocoa-brown #654c3f outer contour, warm creamy ivory and caramel, striking simple shapes, broad highlights from top left, velvety shadow under the chin. The whole background is a quiet plain warm cream #fff7e7 with no horizon. Centered on the vertical axis. Design to read at 48 pixels in a mobile character list. Oversized chibi head with two large, clear eyes, tiny neck, sturdy small shoulders and upper chest. Leave the top 12 percent of the canvas as empty cream. Keep the ears, entire headgear and facial features inside a central circle of diameter 92 percent of image width, with both eyes close to half height. Do NOT draw a circle. Only the lower torso continues out the bottom of frame. No hands, text, letters, numbers, insignia, UI, frames, logos, watermarks, scenery, sparkles or floating objects. A thoughtful adult anthropomorphic RED PANDA field alchemist at the same mountain pass, turned three quarters slightly toward the viewer’s LEFT, quietly curious expression, one eyebrow raised, gaze toward the player. Natural cinnamon-orange fur, ivory eyebrow patches and cheek crescents, two broad dark cocoa tear markings, small black button nose, round deep chestnut eyes, tiny closed smile. Two soft triangular white-edged ears nestled inside the curve of a cocoa cloth hood with thick ivory folded trim. Exactly one pair of chunky round satin-silver workshop goggles pushed UP above the eyebrows with two pale smoky lenses and a cocoa strap, never covering the eyes. A soft weathered cocoa leather collar over a cream tunic, exactly one small, sealed round amber glass reagent vial with a cork hanging from a tiny honey-gold clasp high on the chest directly below the chin, fully inside the square. Distinct warm cinnamon and ivory face markings. No additional bottles, no spectacles over the eyes, no armor, no glowing magic, no neon colors, no red potion and no tail.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-red-panda-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "09875c335d57f491a6e4d88dad9c1ed76845cd631cb0c67f45cfa26f0721f741"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月19日同提示词样本并排看，三个动作按钮由横排改成左侧竖排，进度条移到上方中间，人物从左下的37级七项属性改成右上42级五项。背包移到左下，新增三处数量标记。",
+            "标题、BATTLE、EQUIP、DISMANTLE、HP/MP/XP数值与战斗弹窗可读。八格背包仍以天青框选中长剑，但剑尖被格框截断。OVERVIEW选中态仍为金色。五个页签带图标，底部有四枚徽章，SFX和MUSIC开关取代通用标签。",
+            "主观上纵排动作按钮更显眼，背包长剑不适合直接取图。构图变化可能来自随机采样，不能据此推断训练或模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventorySwordTipClipped": true,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": false,
+            "selectedInventoryColorMatches": true
+          },
+          "comparedWith": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与12月19日同提示词样本相比，双刃斧从斜置变成直立，盾心金色十字延伸到盾边，红药瓶多了两根外露绳尾，卷轴金印下方的棕色流苏换成红缎带。",
+            "装备顺序正确，4列2行共8格，无文字、相互重叠或画布截断。等分线未切入物品。背景有细微色差，卷轴左右约各留29像素，达不到每侧20%留白。",
+            "主观上直立双刃斧轮廓更对称，卷轴横向更紧。单次差异可能由随机采样造成，不能据此判断模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  768,
+                  0
+                ],
+                [
+                  0,
+                  512
+                ],
+                [
+                  1535,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  20,
+                  27,
+                  35
+                ],
+                [
+                  20,
+                  26,
+                  34
+                ],
+                [
+                  20,
+                  26,
+                  33
+                ],
+                [
+                  21,
+                  27,
+                  35
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                48,
+                40,
+                349,
+                472
+              ],
+              [
+                434,
+                56,
+                715,
+                450
+              ],
+              [
+                832,
+                124,
+                1083,
+                366
+              ],
+              [
+                1229,
+                86,
+                1467,
+                406
+              ],
+              [
+                55,
+                562,
+                331,
+                961
+              ],
+              [
+                438,
+                562,
+                719,
+                939
+              ],
+              [
+                797,
+                616,
+                1123,
+                882
+              ],
+              [
+                1199,
+                583,
+                1485,
+                907
+              ]
+            ],
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ]
+          },
+          "comparedWith": {
+            "runId": "20261219-043503",
+            "date": "2026-12-19",
+            "path": "assets/daily/2026/12/19/20261219-043503/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-snow-leopard-warden-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "单个雪豹守望者向画面右侧微转，双耳、双眼和无角盔均完整。白毛斑纹与菱形金扣可辨。天青轮廓光从后盔延伸到耳缘和左肩，超过提示词指定的范围。",
+            "原图1254×1254，顶部约161像素留白，约12.84%。左肩甲在画面左边缘略有截断，胸甲延伸至下缘。头部和五官完整。奶油背景有轻微色差。",
+            "按居中圆形遮罩计算，上方68%区域的检测轮廓都在直径为画布92%的圆内。未进行小程序实机测试。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1253,
+                  0
+                ],
+                [
+                  627,
+                  0
+                ],
+                [
+                  0,
+                  627
+                ],
+                [
+                  1253,
+                  627
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  241,
+                  225
+                ],
+                [
+                  253,
+                  242,
+                  225
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  243,
+                  228
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "headroomPx": 161,
+            "headroomRatio": 0.12839,
+            "sideContactRowsPx": [
+              1082,
+              null
+            ],
+            "upperSilhouetteMaxRadiusPx": 561.38,
+            "recommendedContentScalePct": 100,
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "singleCharacterHeadShouldersPortrait": true,
+            "headHairAndHeadgearClippingObserved": false,
+            "faceClippingObserved": false,
+            "bottomShoulderCropExpected": true,
+            "requestedTopPaddingMet": true,
+            "extraCharactersObserved": false,
+            "topPaddingEstimate": {
+              "method": "Approximate foreground using maximum absolute channel difference from #fff7e7 above 38, confirmed visually.",
+              "pixels": 161,
+              "ratio": 0.12839,
+              "requiredRatio": 0.12
+            },
+            "circleAvatarCropTested": true,
+            "circleTestMethod": "Geometry only. Test foreground pixel centers in upper 68% against circles centered on the square. No image editing or rendered avatar test.",
+            "upperForegroundOutsideFullCirclePixels": 0,
+            "upperForegroundOutside92PercentCirclePixels": 0,
+            "upperForegroundOutside92PercentCircleAtRecommendedScale": 0,
+            "smallSizeReadabilityTested": false,
+            "smallProgramIntegrationTested": false
+          }
+        },
+        {
+          "assetId": "chibi-red-panda-alchemist-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "小熊猫炼金师向画面左侧微转，橙棕毛色和颊纹明显。双耳、额上两片镜片、双眼和胸前一只琥珀瓶都可辨。瓶底靠近画面下缘，兜帽外露的耳朵较大。",
+            "原图1254×1254，顶部约169像素留白，约13.48%。方图未截耳朵，圆形等宽头像会切到画面右耳外缘。背景为有细微色差的不透明奶油色。",
+            "居中缩至容器宽度90%可让上方68%内的检测轮廓落入直径92%的安全圆。建议用同色背景补边，或直接使用方形头像。只测量了几何范围，未在小程序中实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1253,
+                  0
+                ],
+                [
+                  627,
+                  0
+                ],
+                [
+                  0,
+                  627
+                ],
+                [
+                  1253,
+                  627
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  225
+                ],
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  245,
+                  229
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "headroomPx": 169,
+            "headroomRatio": 0.13477,
+            "sideContactRowsPx": [
+              null,
+              null
+            ],
+            "upperSilhouetteMaxRadiusPx": 639.36,
+            "recommendedContentScalePct": 90,
+            "uniformBackgroundMet": false,
+            "textOrWatermarkObserved": false,
+            "singleCharacterHeadShouldersPortrait": true,
+            "headHairAndHeadgearClippingObserved": false,
+            "faceClippingObserved": false,
+            "bottomShoulderCropExpected": true,
+            "requestedTopPaddingMet": true,
+            "extraCharactersObserved": false,
+            "topPaddingEstimate": {
+              "method": "Approximate foreground using maximum absolute channel difference from #fff7e7 above 38, confirmed visually.",
+              "pixels": 169,
+              "ratio": 0.13477,
+              "requiredRatio": 0.12
+            },
+            "circleAvatarCropTested": true,
+            "circleTestMethod": "Geometry only. Test foreground pixel centers in upper 68% against circles centered on the square. No image editing or rendered avatar test.",
+            "upperForegroundOutsideFullCirclePixels": 815,
+            "upperForegroundOutside92PercentCirclePixels": 15258,
+            "upperForegroundOutside92PercentCircleAtRecommendedScale": 0,
+            "smallSizeReadabilityTested": false,
+            "smallProgramIntegrationTested": false
+          }
+        }
+      ],
+      "notes": [
+        "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+        "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+        "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+        "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+        "已查看12月14日赤棕辫守望者和光额炼金师头像，并核对历次角色。选用雪豹与小熊猫区分职业，保留重甲守望者和炼金师的装备特征，均为单张1024×1024不透明头像请求。",
+        "保留所有原图及可见偏差；未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-21T04:39:35+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-19",
+        "reviewedAt": "2026-12-21T04:39:35+08:00"
+      }
     }
   ]
 }
