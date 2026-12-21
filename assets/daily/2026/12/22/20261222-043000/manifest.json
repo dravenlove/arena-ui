@@ -1,0 +1,1330 @@
+{
+  "id": "20261222-043000",
+  "date": "2026-12-22",
+  "time": "04:30:00",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/22/20261222-043000/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/22/20261222-043000/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1722636,
+      "sha256": "ad661e373e313af090b379d275185071e53fc270c48eeef5c7a2b804752293c1",
+      "recordedAt": "2026-12-22T04:30:53+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-22T04:30:04+08:00",
+        "resultObservedAt": "2026-12-22T04:30:52+08:00"
+      },
+      "sourceFile": "exec-5cb2cc46-cdc4-44b3-8467-c5f3eb80034c.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "sideBySideComparisonReviewed": true,
+        "canvasClippingObserved": false,
+        "opaqueBackgroundVerified": true,
+        "inventoryCellCount": 8,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventorySwordTipClipped": false,
+        "actionButtonCount": 3,
+        "progressBarCount": 3,
+        "tabCount": 5,
+        "badgeCount": 5,
+        "requiredTextReadable": true,
+        "selectedTabColorMatches": true,
+        "selectedInventoryColorMatches": true,
+        "reviewedAt": "2026-12-22T04:34:38+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/22/20261222-043000/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1484509,
+      "sha256": "c9ca857145f61ddac49b55d6172575143c92b55ebd2e70878ada430eab284970",
+      "recordedAt": "2026-12-22T04:31:31+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-22T04:30:58+08:00",
+        "resultObservedAt": "2026-12-22T04:31:30+08:00"
+      },
+      "sourceFile": "exec-ca082235-2d91-49c7-a68b-9884abe06d92.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "sideBySideComparisonReviewed": true,
+        "canvasClippingObserved": false,
+        "opaqueBackgroundVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              768,
+              0
+            ],
+            [
+              0,
+              512
+            ],
+            [
+              1535,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              31,
+              37
+            ],
+            [
+              23,
+              30,
+              37
+            ],
+            [
+              21,
+              27,
+              33
+            ],
+            [
+              21,
+              27,
+              33
+            ],
+            [
+              23,
+              29,
+              36
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            67,
+            48,
+            351,
+            459
+          ],
+          [
+            441,
+            67,
+            710,
+            446
+          ],
+          [
+            830,
+            126,
+            1085,
+            379
+          ],
+          [
+            1209,
+            81,
+            1469,
+            422
+          ],
+          [
+            70,
+            559,
+            340,
+            954
+          ],
+          [
+            444,
+            563,
+            714,
+            933
+          ],
+          [
+            797,
+            613,
+            1121,
+            870
+          ],
+          [
+            1210,
+            574,
+            1466,
+            920
+          ]
+        ],
+        "textOrWatermarkObserved": false,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+        "individualCropsValidated": false,
+        "itemLabelsRowMajor": [
+          "长剑",
+          "盾牌",
+          "紫宝石戒指",
+          "红药水",
+          "双刃斧",
+          "无角头盔",
+          "金印卷轴",
+          "天青晶簇"
+        ],
+        "reviewedAt": "2026-12-22T04:34:38+08:00"
+      }
+    },
+    {
+      "id": "chibi-empty-music-box-reliquary-v1",
+      "label": "发条八音盒空宝匣",
+      "sourceTemplateId": "empty-reliquary",
+      "sourceTemplatePromptSha256": "3b646d99e33bc5bd609e4182e83a0d9cd91164de46141ecd4605e7f1a1d290a5",
+      "prompt": "Use case: game UI feedback illustration. Arena UI, the Cloud Musicians tournament. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. ONE single isolated object, square 1024x1024 RGBA PNG, genuine transparent alpha background. No other objects. Center the COMPLETE silhouette in the middle 70 percent of the canvas with at least 15 percent totally transparent blank space on EVERY edge. Aim for an object about 64 percent of the canvas width and height. No cropping. Opaque solid surfaces with clean anti-aliased edges. Use painted ivory enamel, cocoa brown outlines #654c3f and smooth broad highlights from upper left. Soft 3D depth inside the object only, clear silhouette at mobile size. Absolutely NO drawn background, ground plane, cast shadow under the object, checkerboard, plate behind the icon, glow, confetti, particles, scenery, characters, faces, writing, numbers, letters, logos, watermarks, UI panels or frames. No cyan, coral, mint or lavender accents are needed here. Empty-state illustration for an empty reward vault. One small OPEN and visibly EMPTY wind-up music-box reliquary, seen from slightly above in a sculptural three-quarter view with its RIGHT side visible. A low rounded rectangular ivory box, a broad matching upright lid hinged at the rear with a softly arched top like the lid of a miniature concert piano. Warm cocoa inner lid panel with simple shallow curved molding and two tiny satin silver hinges. Show a single deep completely empty compartment with a smooth opaque chocolate velvet floor and continuous warm cocoa side walls. Keep the empty interior clearly visible and free of mechanisms. A tiny honey-gold latch at the front center. The defining detail is ONE attached chunky honey-gold butterfly winding key projecting from the RIGHT exterior side wall, its two distinct open loops viewed face-on with truly transparent holes. Keep the key inside the margin. One continuous low cocoa foot under the base. Calm and modest. No piano keys or strings, no ballerina, music notes, jewelry, coins, cushions, gifts, loose key, jewels or treasure.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-empty-music-box-reliquary-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "7a74c9f65ee17ad3a93c3bb4536bd8f8af5a114ed945f3abd851c290c1bd6249",
+      "path": "assets/daily/2026/12/22/20261222-043000/library/chibi-fantasy/chibi-empty-music-box-reliquary-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1110026,
+      "sha256": "e6cae213121e82e90baa15679fdcfd725e8690db77fa031a27b2ac60840b9df9",
+      "recordedAt": "2026-12-22T04:32:28+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-22T04:31:49+08:00",
+        "resultObservedAt": "2026-12-22T04:32:27+08:00"
+      },
+      "sourceFile": "exec-b4b17ea3-23bc-4b02-a390-aa8ec148742b.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.5893300926667837,
+        "visibleAlphaBounds": [
+          136,
+          148,
+          1079,
+          1110
+        ],
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "nonZeroAlphaBounds": [
+          0,
+          17,
+          1222,
+          1254
+        ],
+        "nonZeroAlphaMargins": [
+          0.0,
+          0.01356,
+          0.02552,
+          0.0
+        ],
+        "alpha8Margins": [
+          0.10845,
+          0.11802,
+          0.13955,
+          0.11483
+        ],
+        "requested15PercentTransparentPaddingMet": false,
+        "requestedCentral70PercentMet": false,
+        "nonZeroAlphaReachesCanvasEdge": true,
+        "lowAlpha1To8PixelCount": 12422,
+        "lowAlphaPixelsOutsideAlpha8Bounds": 1565,
+        "alphaHistogramSummary": {
+          "alpha0": 926731,
+          "alpha1": 8287,
+          "alpha253": 573722,
+          "alpha254": 21712,
+          "alpha255": 804
+        },
+        "alphaPointSamples": [
+          {
+            "x": 50,
+            "y": 50,
+            "alpha": 0
+          },
+          {
+            "x": 1004,
+            "y": 783,
+            "alpha": 0
+          },
+          {
+            "x": 1001,
+            "y": 894,
+            "alpha": 0
+          },
+          {
+            "x": 590,
+            "y": 414,
+            "alpha": 253
+          },
+          {
+            "x": 519,
+            "y": 787,
+            "alpha": 253
+          },
+          {
+            "x": 432,
+            "y": 902,
+            "alpha": 253
+          },
+          {
+            "x": 948,
+            "y": 835,
+            "alpha": 253
+          }
+        ],
+        "materialSamplesFullyOpaque": false,
+        "negativeSpaceAlphaVerified": true,
+        "negativeSpaceAlphaPatches": [
+          {
+            "box": [
+              999,
+              778,
+              1010,
+              789
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          },
+          {
+            "box": [
+              996,
+              889,
+              1007,
+              900
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          }
+        ],
+        "textOrWatermarkObserved": false,
+        "singleIsolatedObject": true,
+        "visualObjectClippingObserved": false,
+        "smallSizeReadabilityTested": true,
+        "compositedBackgroundTested": true,
+        "previewSizesPx": [
+          420,
+          48
+        ],
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "smallProgramIntegrationTested": false,
+        "recommendedCenteredScalePct": 88,
+        "estimatedMinimumVisibleMarginAtRecommendedScale": 0.15544,
+        "visiblyEmpty": true,
+        "interiorMaterialVerified": true,
+        "windingKeyHoleCount": 2,
+        "windingKeyAlphaVerified": true,
+        "reviewedAt": "2026-12-22T04:34:38+08:00"
+      }
+    },
+    {
+      "id": "chibi-lyre-victory-trophy-v1",
+      "label": "里拉琴胜利奖杯",
+      "sourceTemplateId": "victory-trophy",
+      "sourceTemplatePromptSha256": "bde92c56f90eaeb702c3a0142ad9b341670e95237a81fb43dc54e22d6ca82580",
+      "prompt": "Use case: game UI feedback illustration. Arena UI, the Cloud Musicians tournament. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. ONE single isolated object, square 1024x1024 RGBA PNG, genuine transparent alpha background. No other objects. Center the COMPLETE silhouette in the middle 70 percent of the canvas with at least 15 percent totally transparent blank space on EVERY edge. Aim for an object about 64 percent of the canvas width and height. No cropping. Opaque solid surfaces with clean anti-aliased edges. Use painted ivory enamel, cocoa brown outlines #654c3f and smooth broad highlights from upper left. Soft 3D depth inside the object only, clear silhouette at mobile size. Absolutely NO drawn background, ground plane, cast shadow under the object, checkerboard, plate behind the icon, glow, confetti, particles, scenery, characters, faces, writing, numbers, letters, logos, watermarks, UI panels or frames. No cyan, coral, mint or lavender accents are needed here. Victory screen reward illustration for the music tournament. ONE elegant honey-gold trophy cup with a prominent raised ivory LYRE relief integrated on the front. The relief is a simple U-shaped ancient lyre with a broad curved foot, a short upper crossbar and three thick raised parallel strings on the solid cup surface, not a separate instrument. View nearly straight on, slightly from above. A wide simple circular open mouth with a chunky rolled rim, shaded opaque amber-gold inside the bowl, tapering gently to a short thick ivory stem. Exactly TWO large symmetrical gold handles, one on each side of the bowl. Each handle has a soft angular bent profile like a rounded square bracket and a broad genuine alpha-transparent gap between handle and cup. No strings or paint in these two handle holes. A narrow cocoa ribbon wrapped snugly around the stem with two short cut ends. Single low oval cocoa plinth with ivory top trim and blank front. Restrained celebratory stance, no laurels, stars, wings, crescents, crowns, gemstones, letters, plaques or floating music notes. Keep the handles and pedestal well within the padding.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-lyre-victory-trophy-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "b0b0626af0ef6ed83ca38b20cb6c51152b9378068df2f41788cdd6dcdd11da50",
+      "path": "assets/daily/2026/12/22/20261222-043000/library/chibi-fantasy/chibi-lyre-victory-trophy-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 861751,
+      "sha256": "0e02004b6ded247294c5d61f10af920805638156f935d534eca0b333936e1e05",
+      "recordedAt": "2026-12-22T04:33:13+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-22T04:32:34+08:00",
+        "resultObservedAt": "2026-12-22T04:33:13+08:00"
+      },
+      "sourceFile": "exec-dc64e15b-f450-4961-83e6-977022c9a9ff.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.6777012125790771,
+        "visibleAlphaBounds": [
+          131,
+          200,
+          1123,
+          1090
+        ],
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "nonZeroAlphaBounds": [
+          0,
+          39,
+          1232,
+          1254
+        ],
+        "nonZeroAlphaMargins": [
+          0.0,
+          0.0311,
+          0.01754,
+          0.0
+        ],
+        "alpha8Margins": [
+          0.10447,
+          0.15949,
+          0.10447,
+          0.13078
+        ],
+        "requested15PercentTransparentPaddingMet": false,
+        "requestedCentral70PercentMet": false,
+        "nonZeroAlphaReachesCanvasEdge": true,
+        "lowAlpha1To8PixelCount": 12829,
+        "lowAlphaPixelsOutsideAlpha8Bounds": 2629,
+        "alphaHistogramSummary": {
+          "alpha0": 1065696,
+          "alpha1": 7971,
+          "alpha253": 441659,
+          "alpha254": 11844,
+          "alpha255": 1230
+        },
+        "alphaPointSamples": [
+          {
+            "x": 50,
+            "y": 50,
+            "alpha": 0
+          },
+          {
+            "x": 292,
+            "y": 520,
+            "alpha": 0
+          },
+          {
+            "x": 960,
+            "y": 520,
+            "alpha": 0
+          },
+          {
+            "x": 610,
+            "y": 275,
+            "alpha": 253
+          },
+          {
+            "x": 620,
+            "y": 521,
+            "alpha": 253
+          },
+          {
+            "x": 183,
+            "y": 458,
+            "alpha": 253
+          },
+          {
+            "x": 1060,
+            "y": 455,
+            "alpha": 253
+          },
+          {
+            "x": 590,
+            "y": 1034,
+            "alpha": 253
+          }
+        ],
+        "materialSamplesFullyOpaque": false,
+        "negativeSpaceAlphaVerified": true,
+        "negativeSpaceAlphaPatches": [
+          {
+            "box": [
+              287,
+              515,
+              298,
+              526
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          },
+          {
+            "box": [
+              955,
+              515,
+              966,
+              526
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          }
+        ],
+        "textOrWatermarkObserved": false,
+        "singleIsolatedObject": true,
+        "visualObjectClippingObserved": false,
+        "smallSizeReadabilityTested": true,
+        "compositedBackgroundTested": true,
+        "previewSizesPx": [
+          420,
+          48
+        ],
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "smallProgramIntegrationTested": false,
+        "recommendedCenteredScalePct": 88,
+        "estimatedMinimumVisibleMarginAtRecommendedScale": 0.15193,
+        "observedHandles": 2,
+        "handleNegativeSpaceAlphaVerified": true,
+        "observedLyreStrings": 3,
+        "cupInteriorMaterialVerified": true,
+        "reviewedAt": "2026-12-22T04:34:38+08:00"
+      }
+    }
+  ],
+  "themeId": "feedback",
+  "startedAt": "2026-12-22T04:30:00+08:00",
+  "scheduledFor": "2026-12-22T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-22T04:30:04+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-22T04:30:52+08:00",
+      "outputPath": "assets/daily/2026/12/22/20261222-043000/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-5cb2cc46-cdc4-44b3-8467-c5f3eb80034c.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-22T04:30:53+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-22T04:30:58+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-22T04:31:30+08:00",
+      "outputPath": "assets/daily/2026/12/22/20261222-043000/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-ca082235-2d91-49c7-a68b-9884abe06d92.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-22T04:31:31+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-empty-music-box-reliquary-v1",
+      "group": "library",
+      "startedAt": "2026-12-22T04:31:49+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "7a74c9f65ee17ad3a93c3bb4536bd8f8af5a114ed945f3abd851c290c1bd6249",
+      "resultObservedAt": "2026-12-22T04:32:27+08:00",
+      "outputPath": "assets/daily/2026/12/22/20261222-043000/library/chibi-fantasy/chibi-empty-music-box-reliquary-v1.png",
+      "sourceFile": "exec-b4b17ea3-23bc-4b02-a390-aa8ec148742b.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-22T04:32:28+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-lyre-victory-trophy-v1",
+      "group": "library",
+      "startedAt": "2026-12-22T04:32:34+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "b0b0626af0ef6ed83ca38b20cb6c51152b9378068df2f41788cdd6dcdd11da50",
+      "resultObservedAt": "2026-12-22T04:33:13+08:00",
+      "outputPath": "assets/daily/2026/12/22/20261222-043000/library/chibi-fantasy/chibi-lyre-victory-trophy-v1.png",
+      "sourceFile": "exec-dc64e15b-f450-4961-83e6-977022c9a9ff.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-22T04:33:13+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-empty-music-box-reliquary-v1",
+      "label": "发条八音盒空宝匣",
+      "filename": "chibi-empty-music-box-reliquary-v1.png",
+      "sourceTemplateId": "empty-reliquary",
+      "sourceTemplatePromptSha256": "3b646d99e33bc5bd609e4182e83a0d9cd91164de46141ecd4605e7f1a1d290a5",
+      "prompt": "Use case: game UI feedback illustration. Arena UI, the Cloud Musicians tournament. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. ONE single isolated object, square 1024x1024 RGBA PNG, genuine transparent alpha background. No other objects. Center the COMPLETE silhouette in the middle 70 percent of the canvas with at least 15 percent totally transparent blank space on EVERY edge. Aim for an object about 64 percent of the canvas width and height. No cropping. Opaque solid surfaces with clean anti-aliased edges. Use painted ivory enamel, cocoa brown outlines #654c3f and smooth broad highlights from upper left. Soft 3D depth inside the object only, clear silhouette at mobile size. Absolutely NO drawn background, ground plane, cast shadow under the object, checkerboard, plate behind the icon, glow, confetti, particles, scenery, characters, faces, writing, numbers, letters, logos, watermarks, UI panels or frames. No cyan, coral, mint or lavender accents are needed here. Empty-state illustration for an empty reward vault. One small OPEN and visibly EMPTY wind-up music-box reliquary, seen from slightly above in a sculptural three-quarter view with its RIGHT side visible. A low rounded rectangular ivory box, a broad matching upright lid hinged at the rear with a softly arched top like the lid of a miniature concert piano. Warm cocoa inner lid panel with simple shallow curved molding and two tiny satin silver hinges. Show a single deep completely empty compartment with a smooth opaque chocolate velvet floor and continuous warm cocoa side walls. Keep the empty interior clearly visible and free of mechanisms. A tiny honey-gold latch at the front center. The defining detail is ONE attached chunky honey-gold butterfly winding key projecting from the RIGHT exterior side wall, its two distinct open loops viewed face-on with truly transparent holes. Keep the key inside the margin. One continuous low cocoa foot under the base. Calm and modest. No piano keys or strings, no ballerina, music notes, jewelry, coins, cushions, gifts, loose key, jewels or treasure.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-empty-music-box-reliquary-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "7a74c9f65ee17ad3a93c3bb4536bd8f8af5a114ed945f3abd851c290c1bd6249"
+    },
+    {
+      "id": "chibi-lyre-victory-trophy-v1",
+      "label": "里拉琴胜利奖杯",
+      "filename": "chibi-lyre-victory-trophy-v1.png",
+      "sourceTemplateId": "victory-trophy",
+      "sourceTemplatePromptSha256": "bde92c56f90eaeb702c3a0142ad9b341670e95237a81fb43dc54e22d6ca82580",
+      "prompt": "Use case: game UI feedback illustration. Arena UI, the Cloud Musicians tournament. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. ONE single isolated object, square 1024x1024 RGBA PNG, genuine transparent alpha background. No other objects. Center the COMPLETE silhouette in the middle 70 percent of the canvas with at least 15 percent totally transparent blank space on EVERY edge. Aim for an object about 64 percent of the canvas width and height. No cropping. Opaque solid surfaces with clean anti-aliased edges. Use painted ivory enamel, cocoa brown outlines #654c3f and smooth broad highlights from upper left. Soft 3D depth inside the object only, clear silhouette at mobile size. Absolutely NO drawn background, ground plane, cast shadow under the object, checkerboard, plate behind the icon, glow, confetti, particles, scenery, characters, faces, writing, numbers, letters, logos, watermarks, UI panels or frames. No cyan, coral, mint or lavender accents are needed here. Victory screen reward illustration for the music tournament. ONE elegant honey-gold trophy cup with a prominent raised ivory LYRE relief integrated on the front. The relief is a simple U-shaped ancient lyre with a broad curved foot, a short upper crossbar and three thick raised parallel strings on the solid cup surface, not a separate instrument. View nearly straight on, slightly from above. A wide simple circular open mouth with a chunky rolled rim, shaded opaque amber-gold inside the bowl, tapering gently to a short thick ivory stem. Exactly TWO large symmetrical gold handles, one on each side of the bowl. Each handle has a soft angular bent profile like a rounded square bracket and a broad genuine alpha-transparent gap between handle and cup. No strings or paint in these two handle holes. A narrow cocoa ribbon wrapped snugly around the stem with two short cut ends. Single low oval cocoa plinth with ivory top trim and blank front. Restrained celebratory stance, no laurels, stars, wings, crescents, crowns, gemstones, letters, plaques or floating music notes. Keep the handles and pedestal well within the padding.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "benchmarkId": null,
+      "promptVersion": "chibi-lyre-victory-trophy-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "promptSha256": "b0b0626af0ef6ed83ca38b20cb6c51152b9378068df2f41788cdd6dcdd11da50"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月21日同提示词样本并排看，三枚动作按钮由竖排变成横排，进度条移到按钮下方。右上角色从42级五项属性变成45级双列六项。左下背包仍为4列2行，长剑剑尖完整，数量标记消失。",
+        "标题、三个动作按钮、HP/MP/XP数值和战斗弹窗可读。OVERVIEW由金色改为天青色，与长剑选框颜色一致。五枚徽章下方留白较少，页签只占左半部，右侧有较大空白。",
+        "主观上选中态更统一，但底栏小字较密。单次布局变化可能来自随机采样，不能据此推断模型训练或升级。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "sideBySideComparisonReviewed": true,
+        "canvasClippingObserved": false,
+        "opaqueBackgroundVerified": true,
+        "inventoryCellCount": 8,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "inventorySwordTipClipped": false,
+        "actionButtonCount": 3,
+        "progressBarCount": 3,
+        "tabCount": 5,
+        "badgeCount": 5,
+        "requiredTextReadable": true,
+        "selectedTabColorMatches": true,
+        "selectedInventoryColorMatches": true
+      },
+      "comparedWith": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与12月21日同提示词样本相比，双刃斧由直立转为略向右倾斜，药瓶颈部的细绳末端变成短流苏，卷轴金印上的桂叶环变成百合纹样，主晶体向右偏斜。",
+        "装备顺序正确，4列2行共八件，无文字、跨格或截边。背景有轻微色差，卷轴左右分别约留29和31像素，未达到每侧20%留白。",
+        "主观上药瓶流苏更易辨认，卷轴横向仍较紧。细节差异可能来自随机采样，不构成升级或训练证据。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "sideBySideComparisonReviewed": true,
+        "canvasClippingObserved": false,
+        "opaqueBackgroundVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              768,
+              0
+            ],
+            [
+              0,
+              512
+            ],
+            [
+              1535,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              24,
+              31,
+              37
+            ],
+            [
+              23,
+              30,
+              37
+            ],
+            [
+              21,
+              27,
+              33
+            ],
+            [
+              21,
+              27,
+              33
+            ],
+            [
+              23,
+              29,
+              36
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            67,
+            48,
+            351,
+            459
+          ],
+          [
+            441,
+            67,
+            710,
+            446
+          ],
+          [
+            830,
+            126,
+            1085,
+            379
+          ],
+          [
+            1209,
+            81,
+            1469,
+            422
+          ],
+          [
+            70,
+            559,
+            340,
+            954
+          ],
+          [
+            444,
+            563,
+            714,
+            933
+          ],
+          [
+            797,
+            613,
+            1121,
+            870
+          ],
+          [
+            1210,
+            574,
+            1466,
+            920
+          ]
+        ],
+        "textOrWatermarkObserved": false,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "requestedCellMarginMet": false,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+        "individualCropsValidated": false,
+        "itemLabelsRowMajor": [
+          "长剑",
+          "盾牌",
+          "紫宝石戒指",
+          "红药水",
+          "双刃斧",
+          "无角头盔",
+          "金印卷轴",
+          "天青晶簇"
+        ]
+      },
+      "comparedWith": {
+        "runId": "20261221-043513",
+        "date": "2026-12-21",
+        "path": "assets/daily/2026/12/21/20261221-043513/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-empty-music-box-reliquary-v1",
+      "type": "library-review",
+      "observations": [
+        "发条八音盒开启，弧形匣盖、双铰链、空的可可色内衬和金色前扣清晰。右侧发条的两个孔各取11×11像素，全部为透明。内衬与前扣采样的alpha为253，接近不透明。",
+        "请求1024×1024，实际1254×1254。按alpha大于8计算，最窄留白在左侧，约10.85%。主体未截断，但少量低alpha像素触及左边和底边。",
+        "在深色和奶油色底上检查了420和48像素预览。小尺寸可看出开盖与金色发条，细铰链较难辨认。需要约15%视觉留白时可将整图在容器内居中等比缩至88%。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "nonZeroAlphaBounds": [
+          0,
+          17,
+          1222,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          136,
+          148,
+          1079,
+          1110
+        ],
+        "nonZeroAlphaMargins": [
+          0.0,
+          0.01356,
+          0.02552,
+          0.0
+        ],
+        "alpha8Margins": [
+          0.10845,
+          0.11802,
+          0.13955,
+          0.11483
+        ],
+        "requested15PercentTransparentPaddingMet": false,
+        "requestedCentral70PercentMet": false,
+        "nonZeroAlphaReachesCanvasEdge": true,
+        "lowAlpha1To8PixelCount": 12422,
+        "lowAlphaPixelsOutsideAlpha8Bounds": 1565,
+        "alphaHistogramSummary": {
+          "alpha0": 926731,
+          "alpha1": 8287,
+          "alpha253": 573722,
+          "alpha254": 21712,
+          "alpha255": 804
+        },
+        "alphaPointSamples": [
+          {
+            "x": 50,
+            "y": 50,
+            "alpha": 0
+          },
+          {
+            "x": 1004,
+            "y": 783,
+            "alpha": 0
+          },
+          {
+            "x": 1001,
+            "y": 894,
+            "alpha": 0
+          },
+          {
+            "x": 590,
+            "y": 414,
+            "alpha": 253
+          },
+          {
+            "x": 519,
+            "y": 787,
+            "alpha": 253
+          },
+          {
+            "x": 432,
+            "y": 902,
+            "alpha": 253
+          },
+          {
+            "x": 948,
+            "y": 835,
+            "alpha": 253
+          }
+        ],
+        "materialSamplesFullyOpaque": false,
+        "negativeSpaceAlphaVerified": true,
+        "negativeSpaceAlphaPatches": [
+          {
+            "box": [
+              999,
+              778,
+              1010,
+              789
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          },
+          {
+            "box": [
+              996,
+              889,
+              1007,
+              900
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          }
+        ],
+        "textOrWatermarkObserved": false,
+        "singleIsolatedObject": true,
+        "visualObjectClippingObserved": false,
+        "smallSizeReadabilityTested": true,
+        "compositedBackgroundTested": true,
+        "previewSizesPx": [
+          420,
+          48
+        ],
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "smallProgramIntegrationTested": false,
+        "recommendedCenteredScalePct": 88,
+        "estimatedMinimumVisibleMarginAtRecommendedScale": 0.15544,
+        "visiblyEmpty": true,
+        "interiorMaterialVerified": true,
+        "windingKeyHoleCount": 2,
+        "windingKeyAlphaVerified": true
+      }
+    },
+    {
+      "assetId": "chibi-lyre-victory-trophy-v1",
+      "type": "library-review",
+      "observations": [
+        "金色圆口奖杯有两个折角柄，杯身有三弦里拉琴浮雕，杯脚系可可色短缎带。两处把手内孔各取11×11像素，全部为透明。杯腔和杯身采样的alpha为253，保留材质。",
+        "请求1024×1024，实际1254×1254。按alpha大于8计算，左右留白各约10.45%。主体未截断，少量低alpha像素触及左边和底边。",
+        "深色和奶油色背景下轮廓清楚。48像素时可识别奖杯，但琴弦细节较小。需要约15%视觉留白时可在容器内居中等比缩至88%。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "requestedSizeMet": false,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "nonZeroAlphaBounds": [
+          0,
+          39,
+          1232,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          131,
+          200,
+          1123,
+          1090
+        ],
+        "nonZeroAlphaMargins": [
+          0.0,
+          0.0311,
+          0.01754,
+          0.0
+        ],
+        "alpha8Margins": [
+          0.10447,
+          0.15949,
+          0.10447,
+          0.13078
+        ],
+        "requested15PercentTransparentPaddingMet": false,
+        "requestedCentral70PercentMet": false,
+        "nonZeroAlphaReachesCanvasEdge": true,
+        "lowAlpha1To8PixelCount": 12829,
+        "lowAlphaPixelsOutsideAlpha8Bounds": 2629,
+        "alphaHistogramSummary": {
+          "alpha0": 1065696,
+          "alpha1": 7971,
+          "alpha253": 441659,
+          "alpha254": 11844,
+          "alpha255": 1230
+        },
+        "alphaPointSamples": [
+          {
+            "x": 50,
+            "y": 50,
+            "alpha": 0
+          },
+          {
+            "x": 292,
+            "y": 520,
+            "alpha": 0
+          },
+          {
+            "x": 960,
+            "y": 520,
+            "alpha": 0
+          },
+          {
+            "x": 610,
+            "y": 275,
+            "alpha": 253
+          },
+          {
+            "x": 620,
+            "y": 521,
+            "alpha": 253
+          },
+          {
+            "x": 183,
+            "y": 458,
+            "alpha": 253
+          },
+          {
+            "x": 1060,
+            "y": 455,
+            "alpha": 253
+          },
+          {
+            "x": 590,
+            "y": 1034,
+            "alpha": 253
+          }
+        ],
+        "materialSamplesFullyOpaque": false,
+        "negativeSpaceAlphaVerified": true,
+        "negativeSpaceAlphaPatches": [
+          {
+            "box": [
+              287,
+              515,
+              298,
+              526
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          },
+          {
+            "box": [
+              955,
+              515,
+              966,
+              526
+            ],
+            "alphaRange": [
+              0,
+              0
+            ]
+          }
+        ],
+        "textOrWatermarkObserved": false,
+        "singleIsolatedObject": true,
+        "visualObjectClippingObserved": false,
+        "smallSizeReadabilityTested": true,
+        "compositedBackgroundTested": true,
+        "previewSizesPx": [
+          420,
+          48
+        ],
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "smallProgramIntegrationTested": false,
+        "recommendedCenteredScalePct": 88,
+        "estimatedMinimumVisibleMarginAtRecommendedScale": 0.15193,
+        "observedHandles": 2,
+        "handleNegativeSpaceAlphaVerified": true,
+        "observedLyreStrings": 3,
+        "cupInteriorMaterialVerified": true
+      }
+    }
+  ],
+  "notes": [
+    "生成前同时核对当日索引和日期目录，当日累计调用为0；以实际北京时间日期归档。",
+    "冻结基准逐字复用且不附带参考图；两张Q版扩展的完整提示词与新哈希在调用前记录。",
+    "本次混合风格逐张登记dark-metal或chibi-fantasy，不使用整批单一风格标签。",
+    "本次按最新heartbeat的04:30北京时间执行；仓库配置和说明仍记录09:00，遵照本次只提交素材与必要映射的范围，不修改旧配置或自动化频率。",
+    "已查看12月15日扇贝空宝匣和桂叶杯奖杯，并核对历次状态反馈插画。沿用云端乐师主题，以发条八音盒和里拉琴奖杯表现空状态和胜利结算，各请求一张1024×1024透明插画。",
+    "保留所有原图及可见偏差；未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-22T04:34:38+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-21",
+    "reviewedAt": "2026-12-22T04:34:38+08:00"
+  }
+}
