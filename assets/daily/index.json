@@ -49416,6 +49416,1485 @@
         "comparisonDate": "2026-12-22",
         "reviewedAt": "2026-12-23T04:39:48+08:00"
       }
+    },
+    {
+      "id": "20261224-043552",
+      "date": "2026-12-24",
+      "time": "04:35:52",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/24/20261224-043552/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/24/20261224-043552/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1646619,
+          "sha256": "fbd0838240d626b1ff30c59c8b7a3ebfb419a3268064631afcd9d8e550a566de",
+          "recordedAt": "2026-12-24T04:36:48+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-24T04:36:02+08:00",
+            "resultObservedAt": "2026-12-24T04:36:42+08:00"
+          },
+          "sourceFile": "exec-7b414afd-450c-433d-8720-ac59fd2a225a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventorySwordTipClipped": false,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": true,
+            "selectedInventoryCellVisible": false,
+            "reviewedAt": "2026-12-24T04:40:13+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/24/20261224-043552/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1360071,
+          "sha256": "52643df884b2160090a657d18a12c0c5583ae2f86983621943a00360c7b68c1b",
+          "recordedAt": "2026-12-24T04:37:18+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-24T04:36:52+08:00",
+            "resultObservedAt": "2026-12-24T04:37:18+08:00"
+          },
+          "sourceFile": "exec-7390ef46-5001-4faf-b980-a370ee589d34.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  20,
+                  28,
+                  36
+                ],
+                [
+                  21,
+                  27,
+                  36
+                ],
+                [
+                  22,
+                  29,
+                  38
+                ],
+                [
+                  18,
+                  24,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                126,
+                54,
+                267,
+                459
+              ],
+              [
+                440,
+                58,
+                710,
+                431
+              ],
+              [
+                834,
+                128,
+                1078,
+                359
+              ],
+              [
+                1237,
+                96,
+                1452,
+                399
+              ],
+              [
+                64,
+                573,
+                326,
+                946
+              ],
+              [
+                457,
+                580,
+                703,
+                921
+              ],
+              [
+                799,
+                629,
+                1111,
+                871
+              ],
+              [
+                1224,
+                591,
+                1464,
+                887
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-24T04:40:13+08:00"
+          }
+        },
+        {
+          "id": "chibi-tidecaller-foci-v1",
+          "label": "潮汐法器武器图集",
+          "sourceTemplateId": "weapons-atlas",
+          "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+          "prompt": "Use case: stylized-concept. One original inventory sprite sheet for Arena UI, a mobile fantasy role-playing game. Landscape 1536x1024 PNG. EXACTLY eight small equipment icons on a perfectly flat, opaque, unbroken warm cream #fff7e7 background. Four equal columns by two equal rows, zero gutters, no visible grid. Cell size 384x512. Each object is alone in a cell. Set centers at x 192, 576, 960, 1344 and y 256, 768. Leave a generous blank margin of at least 20 percent on all four sides of EACH cell. Keep the entire silhouette including handles and straps within the central 212x286 pixels of each cell. No clipping, no objects crossing cells. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick cocoa #654c3f contours, ivory porcelain, caramel brown leather, honey-gold #ffc857 fittings, tiny sky-cyan #60c9e8 energy details. Soft light from upper left. Rounded handmade forms with one bold focal detail each, clearly distinct when viewed at 48px. No characters or faces, no scene, no base plates, no frames, no shadows on the background, no detached sparks or bubbles, no icons beyond the eight specified, no letters, numbers, text, logos or watermarks. Theme: a tidecaller's magical weapons, eight different equippable objects. TOP ROW left to right: 1. A short upright cocoa wand topped by an asymmetric branching ivory reef coral crown with three rounded limbs and one small cyan energy pearl nestled between branches, gold collar. 2. A compact sawfish sword angled up to the right, broad straight ivory rostrum with four rounded saw teeth along each side, gold crossguard, short cocoa handle. 3. A magical pearl cage lantern, one luminous sky-cyan pearl inside an open oval honey-gold cage with a crown, a tiny top loop and a cocoa foot. 4. One round tide throwing disc shown face-on, a bold curling ivory ocean wave forming a spiral around a cyan hollow with a gold outer rim, no handle. BOTTOM ROW left to right: 5. A sea-horse scepter, upright curved honey-gold seahorse sculpture in profile with curled tail, cream dorsal fins and short dark brown grip, no eyes. 6. A sea lily spell chalice with flared ivory petals, one cyan water drop cupped inside, short gold stem and broad foot. 7. A marine rotor weapon, three wide rounded gold propeller blades around a cocoa hub with a small cyan power stud, triangular three-lobed outline with no rim, no stand. 8. A magical kelp calligraphy brush tilted slightly to the right, compact cocoa handle with a gold ferrule ending in a broad tapered bundle of waving ivory fronds tipped in energy blue, no ink. Tiny toy proportions throughout. No trident, anchor, harpoon, or conch.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-tidecaller-foci-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "b1f89ec94ac13cee5f723556ddfa580b5c3ff0c4ef9f8f7174ce8a1ecd0b0c57",
+          "path": "assets/daily/2026/12/24/20261224-043552/library/chibi-fantasy/chibi-tidecaller-foci-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1111461,
+          "sha256": "fadadb8af7d40c4c3ed0fe6c035af3596608753ef5cc3f994868f49bd8215dc1",
+          "recordedAt": "2026-12-24T04:38:04+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-24T04:37:31+08:00",
+            "resultObservedAt": "2026-12-24T04:38:03+08:00"
+          },
+          "sourceFile": "exec-48185133-169f-4db3-8157-48476ec98201.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  243,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  252,
+                  243,
+                  232
+                ],
+                [
+                  252,
+                  243,
+                  227
+                ],
+                [
+                  254,
+                  246,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                85,
+                92,
+                335,
+                448
+              ],
+              [
+                449,
+                82,
+                707,
+                449
+              ],
+              [
+                837,
+                77,
+                1077,
+                453
+              ],
+              [
+                1185,
+                121,
+                1479,
+                422
+              ],
+              [
+                105,
+                557,
+                299,
+                944
+              ],
+              [
+                420,
+                590,
+                729,
+                917
+              ],
+              [
+                800,
+                583,
+                1117,
+                880
+              ],
+              [
+                1203,
+                567,
+                1476,
+                924
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "珊瑚短杖",
+              "锯鳐剑",
+              "珍珠笼灯",
+              "潮旋飞盘",
+              "海马权杖",
+              "海百合法杯",
+              "三叶旋刃",
+              "海藻法笔"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-24T04:40:13+08:00"
+          }
+        },
+        {
+          "id": "chibi-reef-diver-armor-v1",
+          "label": "深潜护具防具图集",
+          "sourceTemplateId": "armor-atlas",
+          "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+          "prompt": "Use case: stylized-concept. One original inventory sprite sheet for Arena UI, a mobile fantasy role-playing game. Landscape 1536x1024 PNG. EXACTLY eight small equipment icons on a perfectly flat, opaque, unbroken warm cream #fff7e7 background. Four equal columns by two equal rows, zero gutters, no visible grid. Cell size 384x512. Each object is alone in a cell. Set centers at x 192, 576, 960, 1344 and y 256, 768. Leave a generous blank margin of at least 20 percent on all four sides of EACH cell. Keep the entire silhouette including handles and straps within the central 212x286 pixels of each cell. No clipping, no objects crossing cells. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick cocoa #654c3f contours, ivory porcelain, caramel brown leather, honey-gold #ffc857 fittings, tiny sky-cyan #60c9e8 energy details. Soft light from upper left. Rounded handmade forms with one bold focal detail each, clearly distinct when viewed at 48px. No characters or faces, no scene, no base plates, no frames, no shadows on the background, no detached sparks or bubbles, no icons beyond the eight specified, no letters, numbers, text, logos or watermarks. Theme: a reef explorer's eight protective loadout slots in a magical underwater arena. Present each item empty and unworn, no body parts, front or three-quarter view. TOP ROW left to right: 1. One rounded diving mask with two clear ivory glass lenses, a projecting nose pocket and a curved breathing snorkel attached along its right side, honey-gold tip, folded cocoa strap. 2. A compact backpack with two upright ivory air tanks fastened side by side to one cocoa back frame, a wide gold clamp and tiny valve caps. 3. A sleeveless padded buoyancy vest, chunky caramel quilted chest panels, open armholes, raised cream collar and two honey-gold front clasps. 4. A neat pair of ivory swim fins viewed from above, gold-edged wide flared blades pointing down, two cocoa foot pockets at the top, keep both fins close together in a single cell. BOTTOM ROW left to right: 5. One paired set of webbed cream diving gloves, spread fingers linked by scalloped tan membranes, cocoa wrist seals, held close in one cell. 6. An oval cocoa diving weight belt with a row of thick rounded ivory rectangular ballast blocks and a square gold buckle, no pockets. 7. An empty soft cocoa dive hood with a large open oval face cutout, thick ivory lining and circular padded golden ear guards, no glass, no head, no metal helmet. 8. A convex oval sea turtle shell shield, cream raised honeycomb scutes with thick cocoa seams, a scalloped golden rim and a single small sky-cyan protective energy inset in the middle, no animal. The two pairs each count as ONE icon. Keep all silhouettes separate and compact.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-reef-diver-armor-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "f75b04561b7ca6e60a937c95a80cc98ca369c0798bce23bf5d943f9b711ff2d8",
+          "path": "assets/daily/2026/12/24/20261224-043552/library/chibi-fantasy/chibi-reef-diver-armor-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1710631,
+          "sha256": "155fd9a3e3424ddf736600369bba88f95176bef130217ccfe35a3110bb806559",
+          "recordedAt": "2026-12-24T04:38:43+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-24T04:38:07+08:00",
+            "resultObservedAt": "2026-12-24T04:38:42+08:00"
+          },
+          "sourceFile": "exec-974e1eb6-6b0b-4498-ab96-8dbdfba54b6b.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  242,
+                  226
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  253,
+                  244,
+                  232
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  246,
+                  233
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                31,
+                114,
+                374,
+                441
+              ],
+              [
+                421,
+                106,
+                737,
+                452
+              ],
+              [
+                791,
+                101,
+                1104,
+                451
+              ],
+              [
+                1146,
+                110,
+                1509,
+                450
+              ],
+              [
+                24,
+                622,
+                378,
+                903
+              ],
+              [
+                410,
+                655,
+                740,
+                873
+              ],
+              [
+                782,
+                584,
+                1106,
+                933
+              ],
+              [
+                1160,
+                564,
+                1497,
+                959
+              ]
+            ],
+            "nominalSeamForegroundPixels": 92,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                394,
+                762,
+                1125,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                394,
+                762,
+                1125,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "呼吸管面罩",
+              "双气瓶背架",
+              "浮力背心",
+              "双脚蹼",
+              "蹼状手套",
+              "配重腰带",
+              "护耳头套",
+              "龟甲盾"
+            ],
+            "nominalGridCropSafe": false,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-24T04:40:13+08:00"
+          }
+        }
+      ],
+      "themeId": "arsenal",
+      "startedAt": "2026-12-24T04:35:52+08:00",
+      "scheduledFor": "2026-12-24T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-24T04:36:02+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-24T04:36:42+08:00",
+          "outputPath": "assets/daily/2026/12/24/20261224-043552/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-7b414afd-450c-433d-8720-ac59fd2a225a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-24T04:36:48+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-24T04:36:52+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-24T04:37:18+08:00",
+          "outputPath": "assets/daily/2026/12/24/20261224-043552/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-7390ef46-5001-4faf-b980-a370ee589d34.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-24T04:37:18+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-tidecaller-foci-v1",
+          "group": "library",
+          "startedAt": "2026-12-24T04:37:31+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "b1f89ec94ac13cee5f723556ddfa580b5c3ff0c4ef9f8f7174ce8a1ecd0b0c57",
+          "resultObservedAt": "2026-12-24T04:38:03+08:00",
+          "outputPath": "assets/daily/2026/12/24/20261224-043552/library/chibi-fantasy/chibi-tidecaller-foci-v1.png",
+          "sourceFile": "exec-48185133-169f-4db3-8157-48476ec98201.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-24T04:38:04+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-reef-diver-armor-v1",
+          "group": "library",
+          "startedAt": "2026-12-24T04:38:07+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "f75b04561b7ca6e60a937c95a80cc98ca369c0798bce23bf5d943f9b711ff2d8",
+          "resultObservedAt": "2026-12-24T04:38:42+08:00",
+          "outputPath": "assets/daily/2026/12/24/20261224-043552/library/chibi-fantasy/chibi-reef-diver-armor-v1.png",
+          "sourceFile": "exec-974e1eb6-6b0b-4498-ab96-8dbdfba54b6b.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-24T04:38:43+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-tidecaller-foci-v1",
+          "label": "潮汐法器武器图集",
+          "filename": "chibi-tidecaller-foci-v1.png",
+          "sourceTemplateId": "weapons-atlas",
+          "sourceTemplatePromptSha256": "44300a29bdaaa9a23efbcb9d14619680f19e9a3ed1e9886ba11580ca2cb0a953",
+          "prompt": "Use case: stylized-concept. One original inventory sprite sheet for Arena UI, a mobile fantasy role-playing game. Landscape 1536x1024 PNG. EXACTLY eight small equipment icons on a perfectly flat, opaque, unbroken warm cream #fff7e7 background. Four equal columns by two equal rows, zero gutters, no visible grid. Cell size 384x512. Each object is alone in a cell. Set centers at x 192, 576, 960, 1344 and y 256, 768. Leave a generous blank margin of at least 20 percent on all four sides of EACH cell. Keep the entire silhouette including handles and straps within the central 212x286 pixels of each cell. No clipping, no objects crossing cells. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick cocoa #654c3f contours, ivory porcelain, caramel brown leather, honey-gold #ffc857 fittings, tiny sky-cyan #60c9e8 energy details. Soft light from upper left. Rounded handmade forms with one bold focal detail each, clearly distinct when viewed at 48px. No characters or faces, no scene, no base plates, no frames, no shadows on the background, no detached sparks or bubbles, no icons beyond the eight specified, no letters, numbers, text, logos or watermarks. Theme: a tidecaller's magical weapons, eight different equippable objects. TOP ROW left to right: 1. A short upright cocoa wand topped by an asymmetric branching ivory reef coral crown with three rounded limbs and one small cyan energy pearl nestled between branches, gold collar. 2. A compact sawfish sword angled up to the right, broad straight ivory rostrum with four rounded saw teeth along each side, gold crossguard, short cocoa handle. 3. A magical pearl cage lantern, one luminous sky-cyan pearl inside an open oval honey-gold cage with a crown, a tiny top loop and a cocoa foot. 4. One round tide throwing disc shown face-on, a bold curling ivory ocean wave forming a spiral around a cyan hollow with a gold outer rim, no handle. BOTTOM ROW left to right: 5. A sea-horse scepter, upright curved honey-gold seahorse sculpture in profile with curled tail, cream dorsal fins and short dark brown grip, no eyes. 6. A sea lily spell chalice with flared ivory petals, one cyan water drop cupped inside, short gold stem and broad foot. 7. A marine rotor weapon, three wide rounded gold propeller blades around a cocoa hub with a small cyan power stud, triangular three-lobed outline with no rim, no stand. 8. A magical kelp calligraphy brush tilted slightly to the right, compact cocoa handle with a gold ferrule ending in a broad tapered bundle of waving ivory fronds tipped in energy blue, no ink. Tiny toy proportions throughout. No trident, anchor, harpoon, or conch.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-tidecaller-foci-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "b1f89ec94ac13cee5f723556ddfa580b5c3ff0c4ef9f8f7174ce8a1ecd0b0c57"
+        },
+        {
+          "id": "chibi-reef-diver-armor-v1",
+          "label": "深潜护具防具图集",
+          "filename": "chibi-reef-diver-armor-v1.png",
+          "sourceTemplateId": "armor-atlas",
+          "sourceTemplatePromptSha256": "7ac83a21e1d55c1b24d642a22ea92abdfdb6b96260bef7dca9561fa0c2c9c56a",
+          "prompt": "Use case: stylized-concept. One original inventory sprite sheet for Arena UI, a mobile fantasy role-playing game. Landscape 1536x1024 PNG. EXACTLY eight small equipment icons on a perfectly flat, opaque, unbroken warm cream #fff7e7 background. Four equal columns by two equal rows, zero gutters, no visible grid. Cell size 384x512. Each object is alone in a cell. Set centers at x 192, 576, 960, 1344 and y 256, 768. Leave a generous blank margin of at least 20 percent on all four sides of EACH cell. Keep the entire silhouette including handles and straps within the central 212x286 pixels of each cell. No clipping, no objects crossing cells. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick cocoa #654c3f contours, ivory porcelain, caramel brown leather, honey-gold #ffc857 fittings, tiny sky-cyan #60c9e8 energy details. Soft light from upper left. Rounded handmade forms with one bold focal detail each, clearly distinct when viewed at 48px. No characters or faces, no scene, no base plates, no frames, no shadows on the background, no detached sparks or bubbles, no icons beyond the eight specified, no letters, numbers, text, logos or watermarks. Theme: a reef explorer's eight protective loadout slots in a magical underwater arena. Present each item empty and unworn, no body parts, front or three-quarter view. TOP ROW left to right: 1. One rounded diving mask with two clear ivory glass lenses, a projecting nose pocket and a curved breathing snorkel attached along its right side, honey-gold tip, folded cocoa strap. 2. A compact backpack with two upright ivory air tanks fastened side by side to one cocoa back frame, a wide gold clamp and tiny valve caps. 3. A sleeveless padded buoyancy vest, chunky caramel quilted chest panels, open armholes, raised cream collar and two honey-gold front clasps. 4. A neat pair of ivory swim fins viewed from above, gold-edged wide flared blades pointing down, two cocoa foot pockets at the top, keep both fins close together in a single cell. BOTTOM ROW left to right: 5. One paired set of webbed cream diving gloves, spread fingers linked by scalloped tan membranes, cocoa wrist seals, held close in one cell. 6. An oval cocoa diving weight belt with a row of thick rounded ivory rectangular ballast blocks and a square gold buckle, no pockets. 7. An empty soft cocoa dive hood with a large open oval face cutout, thick ivory lining and circular padded golden ear guards, no glass, no head, no metal helmet. 8. A convex oval sea turtle shell shield, cream raised honeycomb scutes with thick cocoa seams, a scalloped golden rim and a single small sky-cyan protective energy inset in the middle, no animal. The two pairs each count as ONE icon. Keep all silhouettes separate and compact.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "equipment",
+          "benchmarkId": null,
+          "promptVersion": "chibi-reef-diver-armor-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "f75b04561b7ca6e60a937c95a80cc98ca369c0798bce23bf5d943f9b711ff2d8"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 23 日相同提示词的组件板并排查看，左侧的银发角色肖像换为右上角的狮徽旗帜。等级仍为 42，六项属性从单列变为两列。三个操作按钮前增加了图标，HP、MP、XP 移至按钮下方。",
+            "4×2 背包和 READY TO BATTLE? 弹窗均完整，主文字可读。标签从六个变为五个，青色选中项从 OVERVIEW 变为 EQUIPMENT。徽章从六个变为四个，开关从三个变为两个。",
+            "主观上，双栏排布让背包与弹窗更醒目，右下控件字样缩小后偏细。单次构图变化可能来自随机采样，无法说明模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventorySwordTipClipped": false,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": true,
+            "selectedInventoryCellVisible": false
+          },
+          "comparedWith": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 23 日同哈希样本并排查看，八件装备顺序未变。长剑由倾斜改为剑尖垂直向下，盾面的金色卷纹和药瓶挂饰消失，卷轴红带不再镶金边。",
+            "384×512 像素等分后八格完整，无跨格、文字或图框。长剑上下仅约 54 和 53 像素，卷轴左侧约 31 像素，未满足每侧 20% 留白。深色背景取样有轻微波动。",
+            "主观上，直立长剑与正下方斧柄对齐，缩小时剑身显得较窄。角度和纹饰的变化可能来自随机采样，无法据此推断模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  20,
+                  28,
+                  36
+                ],
+                [
+                  21,
+                  27,
+                  36
+                ],
+                [
+                  22,
+                  29,
+                  38
+                ],
+                [
+                  18,
+                  24,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                126,
+                54,
+                267,
+                459
+              ],
+              [
+                440,
+                58,
+                710,
+                431
+              ],
+              [
+                834,
+                128,
+                1078,
+                359
+              ],
+              [
+                1237,
+                96,
+                1452,
+                399
+              ],
+              [
+                64,
+                573,
+                326,
+                946
+              ],
+              [
+                457,
+                580,
+                703,
+                921
+              ],
+              [
+                799,
+                629,
+                1111,
+                871
+              ],
+              [
+                1224,
+                591,
+                1464,
+                887
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          },
+          "comparedWith": {
+            "runId": "20261223-043225",
+            "date": "2026-12-23",
+            "path": "assets/daily/2026/12/23/20261223-043225/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-tidecaller-foci-v1",
+          "type": "library-review",
+          "observations": [
+            "八件潮汐法器均按指定顺序出现。象牙色珊瑚、蜂蜜金配件和天青能量珠轮廓清楚，无文字、水印或框线。",
+            "384×512 像素等分后逐格查看 48×64 像素预览，切线未穿过主体。三叶旋刃左侧约 32 像素，多件法器超出目标框，未达到每侧 20% 留白。奶油底不透明，取样有轻微色差。",
+            "潮旋飞盘缩小时也像徽章，海藻法笔可能被看成火炬，装备栏可配短名称。未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  252,
+                  243,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  252,
+                  243,
+                  232
+                ],
+                [
+                  252,
+                  243,
+                  227
+                ],
+                [
+                  254,
+                  246,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                85,
+                92,
+                335,
+                448
+              ],
+              [
+                449,
+                82,
+                707,
+                449
+              ],
+              [
+                837,
+                77,
+                1077,
+                453
+              ],
+              [
+                1185,
+                121,
+                1479,
+                422
+              ],
+              [
+                105,
+                557,
+                299,
+                944
+              ],
+              [
+                420,
+                590,
+                729,
+                917
+              ],
+              [
+                800,
+                583,
+                1117,
+                880
+              ],
+              [
+                1203,
+                567,
+                1476,
+                924
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "珊瑚短杖",
+              "锯鳐剑",
+              "珍珠笼灯",
+              "潮旋飞盘",
+              "海马权杖",
+              "海百合法杯",
+              "三叶旋刃",
+              "海藻法笔"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          }
+        },
+        {
+          "assetId": "chibi-reef-diver-armor-v1",
+          "type": "library-review",
+          "observations": [
+            "深潜护具共八组，面罩、气瓶背架、背心、脚蹼、手套、配重腰带、头套和龟甲盾顺序正确。成对物品均聚在一起，无文字、水印或框线。",
+            "脚蹼左缘约在 x = 1146，越过等分线 x = 1152 约 6 像素，直接四等分会截断并在背心格留下碎边。两行改用 x = 394、762、1125，横切 y = 512，边界未见前景。按建议坐标逐格缩小至原尺寸的 1/8 检查，轮廓均完整。",
+            "物件尺寸超出目标框，部分边距明显不足 20%，奶油色背景不透明且略有色差。缩略图中龟甲盾也像饰品，建议配装备名称。未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  242,
+                  226
+                ],
+                [
+                  253,
+                  244,
+                  227
+                ],
+                [
+                  253,
+                  244,
+                  232
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  246,
+                  233
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                31,
+                114,
+                374,
+                441
+              ],
+              [
+                421,
+                106,
+                737,
+                452
+              ],
+              [
+                791,
+                101,
+                1104,
+                451
+              ],
+              [
+                1146,
+                110,
+                1509,
+                450
+              ],
+              [
+                24,
+                622,
+                378,
+                903
+              ],
+              [
+                410,
+                655,
+                740,
+                873
+              ],
+              [
+                782,
+                584,
+                1106,
+                933
+              ],
+              [
+                1160,
+                564,
+                1497,
+                959
+              ]
+            ],
+            "nominalSeamForegroundPixels": 92,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                394,
+                762,
+                1125,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                394,
+                762,
+                1125,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": true,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "呼吸管面罩",
+              "双气瓶背架",
+              "浮力背心",
+              "双脚蹼",
+              "蹼状手套",
+              "配重腰带",
+              "护耳头套",
+              "龟甲盾"
+            ],
+            "nominalGridCropSafe": false,
+            "suggestedGridCropSafe": true
+          }
+        }
+      ],
+      "notes": [
+        "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+        "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+        "核对过往装备主题并查看 12 月 3、10、17 日的图集，避开重复的船锚、三叉戟和贝壳陶笛。本次选择潮汐法器和深潜护具，各 4 列 2 行，目标 1536×1024 像素，不透明底。",
+        "两种风格逐图登记，固定对照归入 dark-metal，装备扩展归入 chibi-fantasy。",
+        "保留全部原图及可见偏差，未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-24T04:40:13+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-23",
+        "reviewedAt": "2026-12-24T04:40:13+08:00"
+      }
     }
   ]
 }
