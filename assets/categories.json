@@ -230,6 +230,8 @@
     "chibi-winter-arena-modes-v1": "navigation",
     "chibi-squad-management-v1": "navigation",
     "chibi-tidecaller-foci-v1": "equipment",
-    "chibi-reef-diver-armor-v1": "equipment"
+    "chibi-reef-diver-armor-v1": "equipment",
+    "chibi-candy-workshop-offense-v1": "abilities",
+    "chibi-winter-bakery-support-v1": "abilities"
   }
 }

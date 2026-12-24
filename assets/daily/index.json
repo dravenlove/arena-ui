@@ -50895,6 +50895,1487 @@
         "comparisonDate": "2026-12-23",
         "reviewedAt": "2026-12-24T04:40:13+08:00"
       }
+    },
+    {
+      "id": "20261225-043212",
+      "date": "2026-12-25",
+      "time": "04:32:12",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/25/20261225-043212/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/25/20261225-043212/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1597064,
+          "sha256": "d3d685f5650fe3e77418c77541daa0b8a23da4bcf513c1000ffdd274585f0805",
+          "recordedAt": "2026-12-25T04:33:04+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-25T04:32:22+08:00",
+            "resultObservedAt": "2026-12-25T04:33:03+08:00"
+          },
+          "sourceFile": "exec-a225723f-104e-41ef-9c3c-7e1dc8bd9ed2.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryAxeHandleClipped": true,
+            "inventorySwordTipTouchesBorder": true,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": true,
+            "selectedInventoryCellVisible": true,
+            "reviewedAt": "2026-12-25T04:36:13+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/25/20261225-043212/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1427867,
+          "sha256": "80f566f4c120c96ebee64b833a97ea47b24b41c0b7989b89c42916f9cd30b469",
+          "recordedAt": "2026-12-25T04:33:34+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-25T04:33:09+08:00",
+            "resultObservedAt": "2026-12-25T04:33:34+08:00"
+          },
+          "sourceFile": "exec-2cfb4e52-a6d6-4e48-a2cf-54a116aeddc9.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  21,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  23,
+                  29,
+                  37
+                ],
+                [
+                  20,
+                  25,
+                  32
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                59,
+                55,
+                343,
+                449
+              ],
+              [
+                442,
+                59,
+                713,
+                439
+              ],
+              [
+                831,
+                129,
+                1085,
+                364
+              ],
+              [
+                1222,
+                86,
+                1458,
+                417
+              ],
+              [
+                81,
+                562,
+                345,
+                937
+              ],
+              [
+                433,
+                573,
+                693,
+                935
+              ],
+              [
+                797,
+                609,
+                1116,
+                874
+              ],
+              [
+                1186,
+                578,
+                1484,
+                920
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-25T04:36:13+08:00"
+          }
+        },
+        {
+          "id": "chibi-candy-workshop-offense-v1",
+          "label": "糖果工坊攻势技能图集",
+          "sourceTemplateId": "attack-skills",
+          "sourceTemplatePromptSha256": "71ddfcc85bc876d1cac2f8418c83cf72ef2d48d3ec60386e130c0cea35c7a0c8",
+          "prompt": "Use case: stylized-concept. Make ONE polished skill icon atlas for Arena UI, a mobile arena RPG. A 1536x1024 landscape PNG, solid opaque warm cream #fff7e7 edge to edge, no background texture or gradient. EXACTLY eight small isolated ability symbols arranged in four equal columns by two equal rows. No visible grid, no gutters. Each invisible cell is 384 pixels wide and 512 high. Icon centers are at x 192, 576, 960, 1344 on each of the two rows, y 256 and 768. Use small icons with lots of cream negative space. Fit each entire icon INCLUDING its attached skill effect in the central 212x272 pixels of its cell. Leave at least 20 percent empty on each side within every cell. Never cross a cell boundary. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Rounded matte shapes, appetizing caramel and vanilla colors, bold cocoa #654c3f contour, simple cel-painted volume with a single soft upper left highlight. Clear at 48px. Show an ability in action in every cell using one short, bold effect hugging the prop. Eight different silhouettes in a coherent set. No characters or faces, no cast shadows, no text, no letters or numbers, no logos, no watermark, no borders, no button tiles, no scene, no loose particles outside the icon. Theme: candy workshop attack skills. Use coral red #ed777b only for damage or danger effects and honey gold #ffc857 for action. TOP ROW from left to right: 1. Lollipop slam. A large round cream and caramel spiral lollipop on a short tilted cocoa stick, one compact coral impact star pressed against its lower left rim. 2. Candy cane trip. One glossy bent candy cane with thick honey and ivory stripes and a short gold sweeping hook of motion tucked inside the curved end. 3. Chocolate sundering. One chunky two-by-three chocolate tablet snapping in the middle around a vivid coral zigzag crack, both halves nearly touching. 4. Hard candy dash. One oval amber candy in a cream twisted wrapper at both ends flying diagonally upward right, two short honey speed marks touching the trailing twist. BOTTOM ROW from left to right: 5. Wafer crush. Two tan rectangular layered wafers snapping shut in a V, with one little coral contact wedge between their tips, visible waffle pattern. 6. Popcorn eruption. One big three-lobed popped corn kernel bursting from a single gold hull, a tight coral burst directly beneath it. 7. Jelly ricochet. One domed honey gumdrop squashed at the bottom, with a small curved gold rebound stroke curling up its side. 8. Marshmallow press. Two soft ivory cylindrical marshmallows colliding vertically with dark cocoa contour and a bright coral compressed flash sandwiched between them. No faces, packaging boxes or piles of candy. Each collision reads as a single grouped icon.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "abilities",
+          "benchmarkId": null,
+          "promptVersion": "chibi-candy-workshop-offense-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "759af5141bd64e6e3368f70444221797a77f2bd58ef5de3cedc9f6e8714d39f4",
+          "path": "assets/daily/2026/12/25/20261225-043212/library/chibi-fantasy/chibi-candy-workshop-offense-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1109438,
+          "sha256": "35c3f02e09abe82529cca15e27124913c411e39a332dd2e3bb1f4a43cf274863",
+          "recordedAt": "2026-12-25T04:34:15+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-25T04:33:48+08:00",
+            "resultObservedAt": "2026-12-25T04:34:14+08:00"
+          },
+          "sourceFile": "exec-0c91a9a8-e873-4e68-a522-3aca8904aaa3.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  252,
+                  243,
+                  224
+                ],
+                [
+                  254,
+                  247,
+                  233
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                63,
+                143,
+                344,
+                459
+              ],
+              [
+                444,
+                136,
+                691,
+                453
+              ],
+              [
+                816,
+                160,
+                1090,
+                441
+              ],
+              [
+                1160,
+                144,
+                1475,
+                446
+              ],
+              [
+                45,
+                656,
+                365,
+                906
+              ],
+              [
+                443,
+                590,
+                703,
+                928
+              ],
+              [
+                797,
+                689,
+                1090,
+                903
+              ],
+              [
+                1192,
+                593,
+                1438,
+                939
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "棒糖重击",
+              "糖杖绊击",
+              "巧克力破甲",
+              "硬糖突进",
+              "威化夹击",
+              "爆米花迸发",
+              "软糖弹射",
+              "棉花糖挤压"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-25T04:36:13+08:00"
+          }
+        },
+        {
+          "id": "chibi-winter-bakery-support-v1",
+          "label": "冬日烘焙支援技能图集",
+          "sourceTemplateId": "support-skills",
+          "sourceTemplatePromptSha256": "f948a7e6cb526e358a00d20c1496feff6bfb61b3ebc5777f84996b67327ac066",
+          "prompt": "Use case: stylized-concept. Make ONE polished skill icon atlas for Arena UI, a mobile arena RPG. A 1536x1024 landscape PNG, solid opaque warm cream #fff7e7 edge to edge, no background texture or gradient. EXACTLY eight small isolated ability symbols arranged in four equal columns by two equal rows. No visible grid, no gutters. Each invisible cell is 384 pixels wide and 512 high. Icon centers are at x 192, 576, 960, 1344 on each of the two rows, y 256 and 768. Use small icons with lots of cream negative space. Fit each entire icon INCLUDING its attached skill effect in the central 212x272 pixels of its cell. Leave at least 20 percent empty on each side within every cell. Never cross a cell boundary. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Rounded matte shapes, appetizing caramel and vanilla colors, bold cocoa #654c3f contour, simple cel-painted volume with a single soft upper left highlight. Clear at 48px. Show an ability in action in every cell using one short, bold effect hugging the prop. Eight different silhouettes in a coherent set. No characters or faces, no cast shadows, no text, no letters or numbers, no logos, no watermark, no borders, no button tiles, no scene, no loose particles outside the icon. Theme: winter bakery support skills. Use mint #7ecf9e strictly for healing, sky cyan #60c9e8 for energy and honey gold #ffc857 for protective actions. No red. TOP ROW from left to right: 1. Gingerbread refuge. One compact brown gingerbread house with a snowy white icing roof and an arched door, one short golden guard arc over its roof. 2. Croissant regrowth. One warm crescent croissant with golden layers cupping two small mint healing leaves between its tips. 3. Cupcake revival. One upright fluted cocoa cupcake with a single swirl of vanilla frosting topped by a solid mint heart, bright and legible. 4. Shared recovery. Two overlapping toast slices, one small mint healing plus made of icing on the front slice and a mint connection at the inner edges. BOTTOM ROW from left to right: 5. Pretzel bond. One classic honey-brown pretzel knot with three open holes and a cyan energy band around the crossing. 6. Frost ward. One six-armed snowflake-shaped ginger cookie with bold white icing ridges and a luminous cyan energy diamond at the center, no round backing. 7. Heat guard. One puffy quilted cream oven mitt with a honey cuff raised vertically, palm facing viewer and two short gold deflection ticks against the thumb. 8. Rolling haste. A short wooden rolling pin tilted slightly uphill to the right with two chunky cocoa handles and a pair of short sky-cyan acceleration streaks touching its underside. No mugs, no bowls, no plates, no holiday scenery. Keep each paired or overlapping group within its single grid cell.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "abilities",
+          "benchmarkId": null,
+          "promptVersion": "chibi-winter-bakery-support-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "11d029c0200b11681293757a4e3676da7f96cb772e839df3c4847fe2afd92b07",
+          "path": "assets/daily/2026/12/25/20261225-043212/library/chibi-fantasy/chibi-winter-bakery-support-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1180548,
+          "sha256": "093bac7149895a4ffbfa8ede28b56563970fa597b6ea2b4067d8131a8ad2cf42",
+          "recordedAt": "2026-12-25T04:34:54+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-25T04:34:19+08:00",
+            "resultObservedAt": "2026-12-25T04:34:53+08:00"
+          },
+          "sourceFile": "exec-5f2ec679-00db-48e7-aa15-1e4e38035a8f.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  252,
+                  244,
+                  231
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  247,
+                  235
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                65,
+                131,
+                332,
+                435
+              ],
+              [
+                439,
+                131,
+                711,
+                435
+              ],
+              [
+                843,
+                139,
+                1071,
+                433
+              ],
+              [
+                1188,
+                164,
+                1481,
+                418
+              ],
+              [
+                47,
+                636,
+                348,
+                883
+              ],
+              [
+                442,
+                598,
+                712,
+                895
+              ],
+              [
+                803,
+                603,
+                1073,
+                893
+              ],
+              [
+                1172,
+                647,
+                1500,
+                861
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "姜饼屋庇护",
+              "牛角包回春",
+              "杯糕复苏",
+              "吐司共享",
+              "脆饼连携",
+              "雪花守护",
+              "隔热格挡",
+              "擀面杖加速"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-25T04:36:13+08:00"
+          }
+        }
+      ],
+      "themeId": "abilities",
+      "startedAt": "2026-12-25T04:32:12+08:00",
+      "scheduledFor": "2026-12-25T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-25T04:32:22+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-25T04:33:03+08:00",
+          "outputPath": "assets/daily/2026/12/25/20261225-043212/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-a225723f-104e-41ef-9c3c-7e1dc8bd9ed2.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-25T04:33:04+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-25T04:33:09+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-25T04:33:34+08:00",
+          "outputPath": "assets/daily/2026/12/25/20261225-043212/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-2cfb4e52-a6d6-4e48-a2cf-54a116aeddc9.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-25T04:33:34+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-candy-workshop-offense-v1",
+          "group": "library",
+          "startedAt": "2026-12-25T04:33:48+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "759af5141bd64e6e3368f70444221797a77f2bd58ef5de3cedc9f6e8714d39f4",
+          "resultObservedAt": "2026-12-25T04:34:14+08:00",
+          "outputPath": "assets/daily/2026/12/25/20261225-043212/library/chibi-fantasy/chibi-candy-workshop-offense-v1.png",
+          "sourceFile": "exec-0c91a9a8-e873-4e68-a522-3aca8904aaa3.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-25T04:34:15+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-winter-bakery-support-v1",
+          "group": "library",
+          "startedAt": "2026-12-25T04:34:19+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "11d029c0200b11681293757a4e3676da7f96cb772e839df3c4847fe2afd92b07",
+          "resultObservedAt": "2026-12-25T04:34:53+08:00",
+          "outputPath": "assets/daily/2026/12/25/20261225-043212/library/chibi-fantasy/chibi-winter-bakery-support-v1.png",
+          "sourceFile": "exec-5f2ec679-00db-48e7-aa15-1e4e38035a8f.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-25T04:34:54+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-candy-workshop-offense-v1",
+          "label": "糖果工坊攻势技能图集",
+          "filename": "chibi-candy-workshop-offense-v1.png",
+          "sourceTemplateId": "attack-skills",
+          "sourceTemplatePromptSha256": "71ddfcc85bc876d1cac2f8418c83cf72ef2d48d3ec60386e130c0cea35c7a0c8",
+          "prompt": "Use case: stylized-concept. Make ONE polished skill icon atlas for Arena UI, a mobile arena RPG. A 1536x1024 landscape PNG, solid opaque warm cream #fff7e7 edge to edge, no background texture or gradient. EXACTLY eight small isolated ability symbols arranged in four equal columns by two equal rows. No visible grid, no gutters. Each invisible cell is 384 pixels wide and 512 high. Icon centers are at x 192, 576, 960, 1344 on each of the two rows, y 256 and 768. Use small icons with lots of cream negative space. Fit each entire icon INCLUDING its attached skill effect in the central 212x272 pixels of its cell. Leave at least 20 percent empty on each side within every cell. Never cross a cell boundary. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Rounded matte shapes, appetizing caramel and vanilla colors, bold cocoa #654c3f contour, simple cel-painted volume with a single soft upper left highlight. Clear at 48px. Show an ability in action in every cell using one short, bold effect hugging the prop. Eight different silhouettes in a coherent set. No characters or faces, no cast shadows, no text, no letters or numbers, no logos, no watermark, no borders, no button tiles, no scene, no loose particles outside the icon. Theme: candy workshop attack skills. Use coral red #ed777b only for damage or danger effects and honey gold #ffc857 for action. TOP ROW from left to right: 1. Lollipop slam. A large round cream and caramel spiral lollipop on a short tilted cocoa stick, one compact coral impact star pressed against its lower left rim. 2. Candy cane trip. One glossy bent candy cane with thick honey and ivory stripes and a short gold sweeping hook of motion tucked inside the curved end. 3. Chocolate sundering. One chunky two-by-three chocolate tablet snapping in the middle around a vivid coral zigzag crack, both halves nearly touching. 4. Hard candy dash. One oval amber candy in a cream twisted wrapper at both ends flying diagonally upward right, two short honey speed marks touching the trailing twist. BOTTOM ROW from left to right: 5. Wafer crush. Two tan rectangular layered wafers snapping shut in a V, with one little coral contact wedge between their tips, visible waffle pattern. 6. Popcorn eruption. One big three-lobed popped corn kernel bursting from a single gold hull, a tight coral burst directly beneath it. 7. Jelly ricochet. One domed honey gumdrop squashed at the bottom, with a small curved gold rebound stroke curling up its side. 8. Marshmallow press. Two soft ivory cylindrical marshmallows colliding vertically with dark cocoa contour and a bright coral compressed flash sandwiched between them. No faces, packaging boxes or piles of candy. Each collision reads as a single grouped icon.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "abilities",
+          "benchmarkId": null,
+          "promptVersion": "chibi-candy-workshop-offense-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "759af5141bd64e6e3368f70444221797a77f2bd58ef5de3cedc9f6e8714d39f4"
+        },
+        {
+          "id": "chibi-winter-bakery-support-v1",
+          "label": "冬日烘焙支援技能图集",
+          "filename": "chibi-winter-bakery-support-v1.png",
+          "sourceTemplateId": "support-skills",
+          "sourceTemplatePromptSha256": "f948a7e6cb526e358a00d20c1496feff6bfb61b3ebc5777f84996b67327ac066",
+          "prompt": "Use case: stylized-concept. Make ONE polished skill icon atlas for Arena UI, a mobile arena RPG. A 1536x1024 landscape PNG, solid opaque warm cream #fff7e7 edge to edge, no background texture or gradient. EXACTLY eight small isolated ability symbols arranged in four equal columns by two equal rows. No visible grid, no gutters. Each invisible cell is 384 pixels wide and 512 high. Icon centers are at x 192, 576, 960, 1344 on each of the two rows, y 256 and 768. Use small icons with lots of cream negative space. Fit each entire icon INCLUDING its attached skill effect in the central 212x272 pixels of its cell. Leave at least 20 percent empty on each side within every cell. Never cross a cell boundary. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Rounded matte shapes, appetizing caramel and vanilla colors, bold cocoa #654c3f contour, simple cel-painted volume with a single soft upper left highlight. Clear at 48px. Show an ability in action in every cell using one short, bold effect hugging the prop. Eight different silhouettes in a coherent set. No characters or faces, no cast shadows, no text, no letters or numbers, no logos, no watermark, no borders, no button tiles, no scene, no loose particles outside the icon. Theme: winter bakery support skills. Use mint #7ecf9e strictly for healing, sky cyan #60c9e8 for energy and honey gold #ffc857 for protective actions. No red. TOP ROW from left to right: 1. Gingerbread refuge. One compact brown gingerbread house with a snowy white icing roof and an arched door, one short golden guard arc over its roof. 2. Croissant regrowth. One warm crescent croissant with golden layers cupping two small mint healing leaves between its tips. 3. Cupcake revival. One upright fluted cocoa cupcake with a single swirl of vanilla frosting topped by a solid mint heart, bright and legible. 4. Shared recovery. Two overlapping toast slices, one small mint healing plus made of icing on the front slice and a mint connection at the inner edges. BOTTOM ROW from left to right: 5. Pretzel bond. One classic honey-brown pretzel knot with three open holes and a cyan energy band around the crossing. 6. Frost ward. One six-armed snowflake-shaped ginger cookie with bold white icing ridges and a luminous cyan energy diamond at the center, no round backing. 7. Heat guard. One puffy quilted cream oven mitt with a honey cuff raised vertically, palm facing viewer and two short gold deflection ticks against the thumb. 8. Rolling haste. A short wooden rolling pin tilted slightly uphill to the right with two chunky cocoa handles and a pair of short sky-cyan acceleration streaks touching its underside. No mugs, no bowls, no plates, no holiday scenery. Keep each paired or overlapping group within its single grid cell.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "abilities",
+          "benchmarkId": null,
+          "promptVersion": "chibi-winter-bakery-support-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "11d029c0200b11681293757a4e3676da7f96cb772e839df3c4847fe2afd92b07"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 24 日同提示词组件板并排查看，角色卡由右上角的狮徽旗帜换成左侧黑发人物肖像，等级仍为 42。六项双列属性变为七项单列属性，HP、MP、XP 移到右上方。",
+            "三枚操作按钮及 READY TO BATTLE? 弹窗文字可读。背包从 8/24 变成 8/32，4×2 八格中紫戒出现天青选中框。左下格斧柄被下沿截断，剑尖紧贴格底。五个标签仍保留，选中项由 EQUIPMENT 换到 OVERVIEW。下方四枚徽章，两个开关，未见昨日的下拉框。",
+            "主观上，新选中框更容易定位装备，但控件示例的英文小字缩小后较难扫读。布局差异可能来自随机采样，不能据此判断模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryAxeHandleClipped": true,
+            "inventorySwordTipTouchesBorder": true,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": true,
+            "selectedInventoryCellVisible": true
+          },
+          "comparedWith": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 24 日同哈希样本并排查看，八件装备顺序不变。长剑和斧柄由竖直改为斜放，头盔朝向反转，药瓶多出两条绳尾，卷轴金印由百合花纹换成月桂环。",
+            "按 384×512 像素等分，八格主体均完整，未见文字或框线。卷轴左侧约 29 像素，晶簇左侧约 34 像素，未满足每侧 20% 留白。深色背景有轻微色差。",
+            "主观上，斜放长剑在小图中占据更大宽度，和直立盾牌的轮廓更易区分。造型变化可能来自采样差异，单次输出无法证明能力提升。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  21,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  23,
+                  29,
+                  37
+                ],
+                [
+                  20,
+                  25,
+                  32
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                59,
+                55,
+                343,
+                449
+              ],
+              [
+                442,
+                59,
+                713,
+                439
+              ],
+              [
+                831,
+                129,
+                1085,
+                364
+              ],
+              [
+                1222,
+                86,
+                1458,
+                417
+              ],
+              [
+                81,
+                562,
+                345,
+                937
+              ],
+              [
+                433,
+                573,
+                693,
+                935
+              ],
+              [
+                797,
+                609,
+                1116,
+                874
+              ],
+              [
+                1186,
+                578,
+                1484,
+                920
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          },
+          "comparedWith": {
+            "runId": "20261224-043552",
+            "date": "2026-12-24",
+            "path": "assets/daily/2026/12/24/20261224-043552/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-candy-workshop-offense-v1",
+          "type": "library-review",
+          "observations": [
+            "八组攻击技能顺序吻合，棒糖敲击、巧克力开裂和威化夹击以珊瑚色突出命中点，软糖弹射带金色转向痕迹。奶油底不透明，有轻微色差，无文字、水印或边框。",
+            "按 384×512 像素等分后逐格查看 48×64 像素预览，主体和攻击特效均完整。硬糖突进的金色尾迹距格子左边仅约 8 像素，威化夹击距右边约 19 像素。多件图标超过目标框，未满足 20% 留白。",
+            "缩小时软糖的回弹弧线也像勾选标记，可配技能名称。硬糖尾迹与糖纸之间有小间隙，提取时需保留完整格子。未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  229
+                ],
+                [
+                  252,
+                  243,
+                  224
+                ],
+                [
+                  254,
+                  247,
+                  233
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                63,
+                143,
+                344,
+                459
+              ],
+              [
+                444,
+                136,
+                691,
+                453
+              ],
+              [
+                816,
+                160,
+                1090,
+                441
+              ],
+              [
+                1160,
+                144,
+                1475,
+                446
+              ],
+              [
+                45,
+                656,
+                365,
+                906
+              ],
+              [
+                443,
+                590,
+                703,
+                928
+              ],
+              [
+                797,
+                689,
+                1090,
+                903
+              ],
+              [
+                1192,
+                593,
+                1438,
+                939
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "棒糖重击",
+              "糖杖绊击",
+              "巧克力破甲",
+              "硬糖突进",
+              "威化夹击",
+              "爆米花迸发",
+              "软糖弹射",
+              "棉花糖挤压"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          }
+        },
+        {
+          "assetId": "chibi-winter-bakery-support-v1",
+          "type": "library-review",
+          "observations": [
+            "八组支援技能顺序正确，绿色叶片、心形和加号表示治疗，姜饼屋上方的金色弧线提示庇护，天青色用于能量。牛角包的叶片偏黄绿。背景为略有色差的不透明奶油色，无文字、水印或边框。",
+            "逐格查看 48×64 像素预览，等分线未切入图标。擀面杖左侧约 20 像素，多件图标超过目标框，未满足每侧 20% 留白。屋顶护盾弧线和擀面杖下的加速线与主体有间隙。",
+            "缩略图中牛角包轮廓较圆，也像南瓜。脆饼结环线较细，建议配短名称并保留完整特效。未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  253,
+                  245,
+                  228
+                ],
+                [
+                  252,
+                  244,
+                  231
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  247,
+                  235
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                65,
+                131,
+                332,
+                435
+              ],
+              [
+                439,
+                131,
+                711,
+                435
+              ],
+              [
+                843,
+                139,
+                1071,
+                433
+              ],
+              [
+                1188,
+                164,
+                1481,
+                418
+              ],
+              [
+                47,
+                636,
+                348,
+                883
+              ],
+              [
+                442,
+                598,
+                712,
+                895
+              ],
+              [
+                803,
+                603,
+                1073,
+                893
+              ],
+              [
+                1172,
+                647,
+                1500,
+                861
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "姜饼屋庇护",
+              "牛角包回春",
+              "杯糕复苏",
+              "吐司共享",
+              "脆饼连携",
+              "雪花守护",
+              "隔热格挡",
+              "擀面杖加速"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          }
+        }
+      ],
+      "notes": [
+        "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+        "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+        "核对过往八批技能主题，并查看 12 月 4、11、18 日的图集，避开已有的兽灵、海灵和折纸等造型。本次选择糖果工坊攻势和冬日烘焙支援，各 4 列 2 行，目标 1536×1024 像素，不透明底。",
+        "两种风格逐图登记，固定对照归入 dark-metal，技能扩展归入 chibi-fantasy。",
+        "保留全部原图及可见偏差，未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-25T04:36:13+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-24",
+        "reviewedAt": "2026-12-25T04:36:13+08:00"
+      }
     }
   ]
 }
