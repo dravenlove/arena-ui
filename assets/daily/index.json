@@ -52376,6 +52376,1563 @@
         "comparisonDate": "2026-12-24",
         "reviewedAt": "2026-12-25T04:36:13+08:00"
       }
+    },
+    {
+      "id": "20261226-043428",
+      "date": "2026-12-26",
+      "time": "04:34:28",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/26/20261226-043428/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/26/20261226-043428/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1600602,
+          "sha256": "061fd71ef13d4e8687bf74bd132d0b290816f90f4a14028a2ffbdc71a46ff166",
+          "recordedAt": "2026-12-26T04:35:22+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-26T04:34:39+08:00",
+            "resultObservedAt": "2026-12-26T04:35:21+08:00"
+          },
+          "sourceFile": "exec-5a8ad6ae-40b6-42f4-b023-df84bd04d59c.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryAxeHandleClipped": false,
+            "inventorySwordTipClipped": false,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 6,
+            "badgeCount": 5,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": false,
+            "selectedInventoryCellVisible": true,
+            "reviewedAt": "2026-12-26T04:38:46+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/26/20261226-043428/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1434574,
+          "sha256": "2103493f68fff00c04df1a8ad4bcfc7e6000ee717b32a8d21aa7578b55f9fd72",
+          "recordedAt": "2026-12-26T04:35:55+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-26T04:35:27+08:00",
+            "resultObservedAt": "2026-12-26T04:35:54+08:00"
+          },
+          "sourceFile": "exec-487492bc-fabe-41e0-8e0e-6b5567b3553a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  23,
+                  29,
+                  35
+                ],
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  24,
+                  30,
+                  38
+                ],
+                [
+                  20,
+                  24,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                60,
+                60,
+                340,
+                464
+              ],
+              [
+                431,
+                51,
+                717,
+                456
+              ],
+              [
+                836,
+                129,
+                1086,
+                382
+              ],
+              [
+                1225,
+                91,
+                1460,
+                421
+              ],
+              [
+                63,
+                558,
+                333,
+                950
+              ],
+              [
+                449,
+                571,
+                709,
+                938
+              ],
+              [
+                797,
+                603,
+                1125,
+                878
+              ],
+              [
+                1213,
+                575,
+                1477,
+                924
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "reviewedAt": "2026-12-26T04:38:46+08:00"
+          }
+        },
+        {
+          "id": "chibi-orbit-exchange-v1",
+          "label": "星轨赛季兑换材料图集",
+          "sourceTemplateId": "currencies",
+          "sourceTemplatePromptSha256": "1e2b50d81be6263676a015f75fc33f161cb328e1d1b3164a512204f9bc74cf70",
+          "prompt": "Use case: stylized-concept. Create ONE original inventory icon atlas for a mobile fantasy arena RPG's stargazing season. Landscape 1536x1024 PNG. Exactly EIGHT SMALL ISOLATED ICONS arranged in FOUR equal columns by TWO equal rows. No visible grid, no gutters. Use one solid flat opaque warm cream #fff7e7 background with no texture or gradients. Invisible cells are 384x512 pixels. Centers at x 192, 576, 960, 1344 on both rows, y 256 and 768. Fit every prop inside a small central 214x270 px box in its OWN cell. Aim for wide empty space, at least 20 percent margin on EVERY side within each cell, including protruding parts. No item overlaps. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick dark cocoa #654c3f outlines, ceramic ivory, caramel wood and honey gold #ffc857 reward trim. Sky cyan #60c9e8 only for energy, lavender #ab8ee6 only for epic quality, no red or green. Broad bevels, gentle upper-left highlights, consistent optical weight, few details, strong distinct silhouettes readable at 48px. Clean cutout edges on cream. No people, faces, scenery, ground shadows, ambient glows, particles, floating bits, text, letters, numbers, watermarks, logos, labels, UI frames or tiles. Eight game currency and upgrade materials from a tiny celestial observatory. Each item is a collectible object, no cases, no clasps. TOP ROW from left to right: 1. Sunburst exchange token, solid honey gold with a blank raised circular center and eight broad short rounded rays all joined to the disk, shown front-on. 2. Moon rock, a single lumpy ivory stone with three big round crater dimples and warm tan shading. 3. Power lens, one thick glossy sky-cyan convex optical lens tilted slightly back within a thin cocoa and gold elliptical rim, no handle, no eye. 4. Iris component, three broad curved caramel blades fitted together into a thick rounded triangle around one small open triangular aperture, tiny gold pivots, no projecting fins. BOTTOM ROW from left to right: 5. Constellation stencil, a single upright amber rounded rectangular plate with five large punched circular holes linked by one slender inset zigzag groove, no writing. 6. Collapsed spyglass part, one short diagonal two-section ivory and cocoa telescope with gold rims and a dark brown objective lens, no tripod. 7. Sextant exchange badge, a honey-gold open fan-shaped frame with two straight arms forming a triangular sector, a thick curved bottom arc and a central pivoting arm, no tick marks or scale. 8. Epic binary core, two touching plump lavender faceted spheres one larger and one smaller held together diagonally by a short ivory bridge, no orbit ring. Avoid starfish, crescent moons, five-pointed stars and conventional coin piles.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "progression",
+          "benchmarkId": null,
+          "promptVersion": "chibi-orbit-exchange-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "f1989b46e28d70bc6bff66d6c15fb116b38b7fa519227583bd2330d307bb9aa1",
+          "path": "assets/daily/2026/12/26/20261226-043428/library/chibi-fantasy/chibi-orbit-exchange-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1102465,
+          "sha256": "61662f19f655b84aec8e1217b3233f03e5e2eaf6dd438fb8762cab41d187629a",
+          "recordedAt": "2026-12-26T04:36:42+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-26T04:36:09+08:00",
+            "resultObservedAt": "2026-12-26T04:36:41+08:00"
+          },
+          "sourceFile": "exec-41590c3e-ddd9-4152-b588-9497c2cd2df0.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  252,
+                  244,
+                  231
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  247,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                53,
+                135,
+                357,
+                429
+              ],
+              [
+                423,
+                150,
+                718,
+                423
+              ],
+              [
+                812,
+                142,
+                1094,
+                431
+              ],
+              [
+                1176,
+                143,
+                1478,
+                425
+              ],
+              [
+                86,
+                599,
+                322,
+                922
+              ],
+              [
+                423,
+                602,
+                717,
+                924
+              ],
+              [
+                784,
+                615,
+                1112,
+                910
+              ],
+              [
+                1173,
+                610,
+                1483,
+                916
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "日芒兑换章",
+              "月坑岩",
+              "聚能透镜",
+              "三叶光阑",
+              "星座孔板",
+              "观星筒",
+              "六分仪兑换章",
+              "史诗双星核"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "squareCropsPx": {
+              "x": [
+                0,
+                384,
+                768,
+                1152
+              ],
+              "y": [
+                80,
+                557
+              ],
+              "width": 384,
+              "height": 384
+            },
+            "squarePreviewSizePx": [
+              48,
+              48
+            ],
+            "squareCropsValidated": true,
+            "reviewedAt": "2026-12-26T04:38:46+08:00"
+          }
+        },
+        {
+          "id": "chibi-orbit-treasure-cases-v1",
+          "label": "星轨赛季宝箱图集",
+          "sourceTemplateId": "loot-chests",
+          "sourceTemplatePromptSha256": "91ba2f60601aab90fe9d5e7861c57add7c821ed3ddd1ebe2f97ef02d930cf06b",
+          "prompt": "Use case: stylized-concept. Create ONE original inventory icon atlas for a mobile fantasy arena RPG's stargazing season. Landscape 1536x1024 PNG. Exactly EIGHT SMALL ISOLATED ICONS arranged in FOUR equal columns by TWO equal rows. No visible grid, no gutters. Use one solid flat opaque warm cream #fff7e7 background with no texture or gradients. Invisible cells are 384x512 pixels. Centers at x 192, 576, 960, 1344 on both rows, y 256 and 768. Fit every prop inside a small central 214x270 px box in its OWN cell. Aim for wide empty space, at least 20 percent margin on EVERY side within each cell, including protruding parts. No item overlaps. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick dark cocoa #654c3f outlines, ceramic ivory, caramel wood and honey gold #ffc857 reward trim. Sky cyan #60c9e8 only for energy, lavender #ab8ee6 only for epic quality, no red or green. Broad bevels, gentle upper-left highlights, consistent optical weight, few details, strong distinct silhouettes readable at 48px. Clean cutout edges on cream. No people, faces, scenery, ground shadows, ambient glows, particles, floating bits, text, letters, numbers, watermarks, logos, labels, UI frames or tiles. Eight fantasy loot chests and gifts inspired by the toy observatory. EVERY item is a miniature jewelry box with a clearly visible horizontal closed lid seam and one prominent honey-gold latch centered on the front over that seam. All fully SHUT. Nothing visible inside. Friendly front three-quarter view. TOP ROW left to right: 1. Observatory reward box, ivory hemispherical observatory dome with a narrow closed chocolate-brown shutter stripe over its crown on a low round caramel base. 2. Satellite supply case, plump cocoa cube body and two short thick rectangular ivory side wings attached, tiny gold corner studs. 3. Energy planet chest, round sky-cyan globe with one solid thick ivory tilted Saturn ring physically attached at the waist and a gold lock on the ring. 4. Epic celestial vault, a lavender dodecahedral jewel casket with large pentagonal facets set in thick raised honey-gold ribs and a short foot. BOTTOM ROW left to right: 5. Legendary rocket coffer, upright squat toy rocket with gold conical nose, ivory body, a little circular cocoa window and two tiny gold side fins, no flames. 6. Saucer gift case, low wide flying-saucer silhouette with a caramel dome, broad thick cream rim and three little brown feet, centered clasp. 7. Moon rover parcel, horizontal cocoa trunk with two large chunky wheels visible in profile, a short folded ivory carrying handle and a buckled cream lid. 8. Armillary treasure box, a small cream globe encircled by two thick attached perpendicular honey-gold hoops atop a short flared cocoa pedestal, seam and latch on the globe fully visible. Use no cyan or lavender beyond items 3 and 4. Keep each object self-contained with no loose accessories, no exhaust or open lids.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "progression",
+          "benchmarkId": null,
+          "promptVersion": "chibi-orbit-treasure-cases-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "36443093ae3e00a5bafc5cafc6a869f1400521983ad8c60a3c0e231e3f1b1b9b",
+          "path": "assets/daily/2026/12/26/20261226-043428/library/chibi-fantasy/chibi-orbit-treasure-cases-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1143160,
+          "sha256": "d6172c8d35b124b5ecca7a09583b8060297e51b0ba7a60c9281aa223a925d3be",
+          "recordedAt": "2026-12-26T04:37:12+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-26T04:36:46+08:00",
+            "resultObservedAt": "2026-12-26T04:37:11+08:00"
+          },
+          "sourceFile": "exec-e23e3a89-cd29-4133-8303-351a154342e2.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  225
+                ],
+                [
+                  252,
+                  243,
+                  228
+                ],
+                [
+                  252,
+                  241,
+                  220
+                ],
+                [
+                  254,
+                  245,
+                  231
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                64,
+                128,
+                345,
+                423
+              ],
+              [
+                414,
+                160,
+                741,
+                398
+              ],
+              [
+                790,
+                144,
+                1118,
+                409
+              ],
+              [
+                1179,
+                115,
+                1483,
+                429
+              ],
+              [
+                56,
+                574,
+                342,
+                914
+              ],
+              [
+                409,
+                648,
+                733,
+                877
+              ],
+              [
+                791,
+                619,
+                1115,
+                906
+              ],
+              [
+                1173,
+                577,
+                1484,
+                922
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "天文台宝箱",
+              "卫星补给箱",
+              "能量行星盒",
+              "史诗星晶匣",
+              "传说火箭箱",
+              "飞碟礼盒",
+              "月球车补给箱",
+              "浑天仪宝匣"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "squareCropsPx": {
+              "x": [
+                0,
+                384,
+                768,
+                1152
+              ],
+              "y": [
+                80,
+                557
+              ],
+              "width": 384,
+              "height": 384
+            },
+            "squarePreviewSizePx": [
+              48,
+              48
+            ],
+            "squareCropsValidated": true,
+            "reviewedAt": "2026-12-26T04:38:46+08:00"
+          }
+        }
+      ],
+      "themeId": "rewards",
+      "startedAt": "2026-12-26T04:34:29+08:00",
+      "scheduledFor": "2026-12-26T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-26T04:34:39+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-26T04:35:21+08:00",
+          "outputPath": "assets/daily/2026/12/26/20261226-043428/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-5a8ad6ae-40b6-42f4-b023-df84bd04d59c.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-26T04:35:22+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-26T04:35:27+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-26T04:35:54+08:00",
+          "outputPath": "assets/daily/2026/12/26/20261226-043428/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-487492bc-fabe-41e0-8e0e-6b5567b3553a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-26T04:35:55+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-orbit-exchange-v1",
+          "group": "library",
+          "startedAt": "2026-12-26T04:36:09+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "f1989b46e28d70bc6bff66d6c15fb116b38b7fa519227583bd2330d307bb9aa1",
+          "resultObservedAt": "2026-12-26T04:36:41+08:00",
+          "outputPath": "assets/daily/2026/12/26/20261226-043428/library/chibi-fantasy/chibi-orbit-exchange-v1.png",
+          "sourceFile": "exec-41590c3e-ddd9-4152-b588-9497c2cd2df0.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-26T04:36:42+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-orbit-treasure-cases-v1",
+          "group": "library",
+          "startedAt": "2026-12-26T04:36:46+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "36443093ae3e00a5bafc5cafc6a869f1400521983ad8c60a3c0e231e3f1b1b9b",
+          "resultObservedAt": "2026-12-26T04:37:11+08:00",
+          "outputPath": "assets/daily/2026/12/26/20261226-043428/library/chibi-fantasy/chibi-orbit-treasure-cases-v1.png",
+          "sourceFile": "exec-e23e3a89-cd29-4133-8303-351a154342e2.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-26T04:37:12+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-orbit-exchange-v1",
+          "label": "星轨赛季兑换材料图集",
+          "filename": "chibi-orbit-exchange-v1.png",
+          "sourceTemplateId": "currencies",
+          "sourceTemplatePromptSha256": "1e2b50d81be6263676a015f75fc33f161cb328e1d1b3164a512204f9bc74cf70",
+          "prompt": "Use case: stylized-concept. Create ONE original inventory icon atlas for a mobile fantasy arena RPG's stargazing season. Landscape 1536x1024 PNG. Exactly EIGHT SMALL ISOLATED ICONS arranged in FOUR equal columns by TWO equal rows. No visible grid, no gutters. Use one solid flat opaque warm cream #fff7e7 background with no texture or gradients. Invisible cells are 384x512 pixels. Centers at x 192, 576, 960, 1344 on both rows, y 256 and 768. Fit every prop inside a small central 214x270 px box in its OWN cell. Aim for wide empty space, at least 20 percent margin on EVERY side within each cell, including protruding parts. No item overlaps. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick dark cocoa #654c3f outlines, ceramic ivory, caramel wood and honey gold #ffc857 reward trim. Sky cyan #60c9e8 only for energy, lavender #ab8ee6 only for epic quality, no red or green. Broad bevels, gentle upper-left highlights, consistent optical weight, few details, strong distinct silhouettes readable at 48px. Clean cutout edges on cream. No people, faces, scenery, ground shadows, ambient glows, particles, floating bits, text, letters, numbers, watermarks, logos, labels, UI frames or tiles. Eight game currency and upgrade materials from a tiny celestial observatory. Each item is a collectible object, no cases, no clasps. TOP ROW from left to right: 1. Sunburst exchange token, solid honey gold with a blank raised circular center and eight broad short rounded rays all joined to the disk, shown front-on. 2. Moon rock, a single lumpy ivory stone with three big round crater dimples and warm tan shading. 3. Power lens, one thick glossy sky-cyan convex optical lens tilted slightly back within a thin cocoa and gold elliptical rim, no handle, no eye. 4. Iris component, three broad curved caramel blades fitted together into a thick rounded triangle around one small open triangular aperture, tiny gold pivots, no projecting fins. BOTTOM ROW from left to right: 5. Constellation stencil, a single upright amber rounded rectangular plate with five large punched circular holes linked by one slender inset zigzag groove, no writing. 6. Collapsed spyglass part, one short diagonal two-section ivory and cocoa telescope with gold rims and a dark brown objective lens, no tripod. 7. Sextant exchange badge, a honey-gold open fan-shaped frame with two straight arms forming a triangular sector, a thick curved bottom arc and a central pivoting arm, no tick marks or scale. 8. Epic binary core, two touching plump lavender faceted spheres one larger and one smaller held together diagonally by a short ivory bridge, no orbit ring. Avoid starfish, crescent moons, five-pointed stars and conventional coin piles.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "progression",
+          "benchmarkId": null,
+          "promptVersion": "chibi-orbit-exchange-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "f1989b46e28d70bc6bff66d6c15fb116b38b7fa519227583bd2330d307bb9aa1"
+        },
+        {
+          "id": "chibi-orbit-treasure-cases-v1",
+          "label": "星轨赛季宝箱图集",
+          "filename": "chibi-orbit-treasure-cases-v1.png",
+          "sourceTemplateId": "loot-chests",
+          "sourceTemplatePromptSha256": "91ba2f60601aab90fe9d5e7861c57add7c821ed3ddd1ebe2f97ef02d930cf06b",
+          "prompt": "Use case: stylized-concept. Create ONE original inventory icon atlas for a mobile fantasy arena RPG's stargazing season. Landscape 1536x1024 PNG. Exactly EIGHT SMALL ISOLATED ICONS arranged in FOUR equal columns by TWO equal rows. No visible grid, no gutters. Use one solid flat opaque warm cream #fff7e7 background with no texture or gradients. Invisible cells are 384x512 pixels. Centers at x 192, 576, 960, 1344 on both rows, y 256 and 768. Fit every prop inside a small central 214x270 px box in its OWN cell. Aim for wide empty space, at least 20 percent margin on EVERY side within each cell, including protruding parts. No item overlaps. Charming chibi fantasy game art, big heads and compact two-head-tall bodies for characters, rounded chunky shapes, warm cream background where opaque, cocoa outlines, soft hand-painted toy-like 3D depth, broad clean highlights, matte materials, clear silhouettes. Honey gold for actions and rewards, sky cyan for selection and energy, coral only for health or danger, mint only for healing, lavender only for epic rarity. No gritty dark metal, photorealism, sharp gothic spikes or realistic adult proportions. Thick dark cocoa #654c3f outlines, ceramic ivory, caramel wood and honey gold #ffc857 reward trim. Sky cyan #60c9e8 only for energy, lavender #ab8ee6 only for epic quality, no red or green. Broad bevels, gentle upper-left highlights, consistent optical weight, few details, strong distinct silhouettes readable at 48px. Clean cutout edges on cream. No people, faces, scenery, ground shadows, ambient glows, particles, floating bits, text, letters, numbers, watermarks, logos, labels, UI frames or tiles. Eight fantasy loot chests and gifts inspired by the toy observatory. EVERY item is a miniature jewelry box with a clearly visible horizontal closed lid seam and one prominent honey-gold latch centered on the front over that seam. All fully SHUT. Nothing visible inside. Friendly front three-quarter view. TOP ROW left to right: 1. Observatory reward box, ivory hemispherical observatory dome with a narrow closed chocolate-brown shutter stripe over its crown on a low round caramel base. 2. Satellite supply case, plump cocoa cube body and two short thick rectangular ivory side wings attached, tiny gold corner studs. 3. Energy planet chest, round sky-cyan globe with one solid thick ivory tilted Saturn ring physically attached at the waist and a gold lock on the ring. 4. Epic celestial vault, a lavender dodecahedral jewel casket with large pentagonal facets set in thick raised honey-gold ribs and a short foot. BOTTOM ROW left to right: 5. Legendary rocket coffer, upright squat toy rocket with gold conical nose, ivory body, a little circular cocoa window and two tiny gold side fins, no flames. 6. Saucer gift case, low wide flying-saucer silhouette with a caramel dome, broad thick cream rim and three little brown feet, centered clasp. 7. Moon rover parcel, horizontal cocoa trunk with two large chunky wheels visible in profile, a short folded ivory carrying handle and a buckled cream lid. 8. Armillary treasure box, a small cream globe encircled by two thick attached perpendicular honey-gold hoops atop a short flared cocoa pedestal, seam and latch on the globe fully visible. Use no cyan or lavender beyond items 3 and 4. Keep each object self-contained with no loose accessories, no exhaust or open lids.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "progression",
+          "benchmarkId": null,
+          "promptVersion": "chibi-orbit-treasure-cases-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "36443093ae3e00a5bafc5cafc6a869f1400521983ad8c60a3c0e231e3f1b1b9b"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 25 日相同提示词样本并排查看，三个操作按钮从横排改为左侧竖排，HP、MP、XP 移到按钮下方。中间的银发角色为 48 级，昨日左侧黑发角色为 42 级。属性从七项变为六项。",
+            "主按钮及 READY TO BATTLE? 文字清楚。4×2 背包移到右上，剑和斧柄这次均完整，青色选中框从紫戒移到长剑。标签由五个变为六个，OVERVIEW 高亮从天青改为金色，偏离选中颜色约定。徽章增至五个，底部增加下拉选择、搜索、步进器与视图切换。",
+            "主观上，竖排按钮更容易逐个辨认，缩小后弹窗说明和底部文字较细。单次布局与裁切变化可能来自随机采样，不能据此判断模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "inventoryAxeHandleClipped": false,
+            "inventorySwordTipClipped": false,
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 6,
+            "badgeCount": 5,
+            "switchCount": 2,
+            "requiredTextReadable": true,
+            "selectedTabColorMatches": false,
+            "selectedInventoryCellVisible": true
+          },
+          "comparedWith": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 25 日同哈希样本并排查看，八件装备顺序一致。双刃斧更接近直立，头盔朝向反转，药瓶没有了两根绳尾。盾面由四块带金色细纹的分区换为纵纹底和弧形金属加强条。",
+            "以 384×512 像素等分，八格主体、刀尖和斧柄均完整，未见文字或格线。卷轴左右仅余约 29 和 27 像素，未达到每侧 20% 留白，深色底有轻微色差。",
+            "主观上，青色盾心与弧形加强条在小图中更突出。装饰和朝向可能随采样变化，单次输出不能证明性能变化。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  23,
+                  29,
+                  35
+                ],
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  35
+                ],
+                [
+                  24,
+                  30,
+                  38
+                ],
+                [
+                  20,
+                  24,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                60,
+                60,
+                340,
+                464
+              ],
+              [
+                431,
+                51,
+                717,
+                456
+              ],
+              [
+                836,
+                129,
+                1086,
+                382
+              ],
+              [
+                1225,
+                91,
+                1460,
+                421
+              ],
+              [
+                63,
+                558,
+                333,
+                950
+              ],
+              [
+                449,
+                571,
+                709,
+                938
+              ],
+              [
+                797,
+                603,
+                1125,
+                878
+              ],
+              [
+                1213,
+                575,
+                1477,
+                924
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true
+          },
+          "comparedWith": {
+            "runId": "20261225-043212",
+            "date": "2026-12-25",
+            "path": "assets/daily/2026/12/25/20261225-043212/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-orbit-exchange-v1",
+          "type": "library-review",
+          "observations": [
+            "八件兑换材料均按顺序出现，三处大月坑、三叶光阑与五孔星座板清楚。天青透镜对应能量，淡紫双星核对应史诗品质。奶油底不透明，有轻微色差，无文字或边框。",
+            "按 384×512 等分后逐格检查 48×64 像素预览，并检查 48×48 方形预览，主体均完整。六分仪左侧仅约 16 像素，图标大小超出目标框，未满足每侧 20% 留白。",
+            "日芒章缩小时也像齿轮，双星核的两颗球体由短杆连接，轮廓接近哑铃，建议搭配短名称。尚未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  253,
+                  244,
+                  228
+                ],
+                [
+                  252,
+                  244,
+                  231
+                ],
+                [
+                  252,
+                  243,
+                  226
+                ],
+                [
+                  254,
+                  247,
+                  234
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                53,
+                135,
+                357,
+                429
+              ],
+              [
+                423,
+                150,
+                718,
+                423
+              ],
+              [
+                812,
+                142,
+                1094,
+                431
+              ],
+              [
+                1176,
+                143,
+                1478,
+                425
+              ],
+              [
+                86,
+                599,
+                322,
+                922
+              ],
+              [
+                423,
+                602,
+                717,
+                924
+              ],
+              [
+                784,
+                615,
+                1112,
+                910
+              ],
+              [
+                1173,
+                610,
+                1483,
+                916
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "日芒兑换章",
+              "月坑岩",
+              "聚能透镜",
+              "三叶光阑",
+              "星座孔板",
+              "观星筒",
+              "六分仪兑换章",
+              "史诗双星核"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "squareCropsPx": {
+              "x": [
+                0,
+                384,
+                768,
+                1152
+              ],
+              "y": [
+                80,
+                557
+              ],
+              "width": 384,
+              "height": 384
+            },
+            "squarePreviewSizePx": [
+              48,
+              48
+            ],
+            "squareCropsValidated": true
+          }
+        },
+        {
+          "assetId": "chibi-orbit-treasure-cases-v1",
+          "type": "library-review",
+          "observations": [
+            "八只宝箱闭合，均有前置金扣。天青行星盒和淡紫史诗星晶匣颜色与用途一致。行星盒以倾斜环带代替明显的水平合盖缝，部分缝线被装饰遮住。奶油底不透明，略有色差，无字样或边框。",
+            "等分的 48×64 像素预览和方形 48×48 像素预览均未截断主体。浑天仪左侧仅约 21 像素，卫星右侧约 27 像素。多件宝箱超出目标框，未满足每侧 20% 留白。",
+            "小图中可用金扣区分宝箱与材料。卫星侧翼较短，外形也像带侧袋的背包。建议展示物品名。尚未在微信小程序内实测。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "canvasClippingObserved": false,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  253,
+                  243,
+                  226
+                ],
+                [
+                  253,
+                  243,
+                  225
+                ],
+                [
+                  252,
+                  243,
+                  228
+                ],
+                [
+                  252,
+                  241,
+                  220
+                ],
+                [
+                  254,
+                  245,
+                  231
+                ]
+              ],
+              "expectedRGB": [
+                255,
+                247,
+                231
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                64,
+                128,
+                345,
+                423
+              ],
+              [
+                414,
+                160,
+                741,
+                398
+              ],
+              [
+                790,
+                144,
+                1118,
+                409
+              ],
+              [
+                1179,
+                115,
+                1483,
+                429
+              ],
+              [
+                56,
+                574,
+                342,
+                914
+              ],
+              [
+                409,
+                648,
+                733,
+                877
+              ],
+              [
+                791,
+                619,
+                1115,
+                906
+              ],
+              [
+                1173,
+                577,
+                1484,
+                922
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice. Seam pixel counts use the two adjacent columns or rows at each cut.",
+            "individualCropsValidated": true,
+            "smallProgramIntegrationTested": false,
+            "itemLabelsRowMajor": [
+              "天文台宝箱",
+              "卫星补给箱",
+              "能量行星盒",
+              "史诗星晶匣",
+              "传说火箭箱",
+              "飞碟礼盒",
+              "月球车补给箱",
+              "浑天仪宝匣"
+            ],
+            "nominalGridCropSafe": true,
+            "suggestedGridCropSafe": true,
+            "squareCropsPx": {
+              "x": [
+                0,
+                384,
+                768,
+                1152
+              ],
+              "y": [
+                80,
+                557
+              ],
+              "width": 384,
+              "height": 384
+            },
+            "squarePreviewSizePx": [
+              48,
+              48
+            ],
+            "squareCropsValidated": true
+          }
+        }
+      ],
+      "notes": [
+        "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+        "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+        "核对既有养成与奖励主题，并查看 12 月 5、12、19 日的图集，避开已有的新月盒、海星章和海港礼盒等造型。本次选择星轨赛季兑换材料和星轨赛季宝箱，各 4 列 2 行，目标 1536×1024 像素，不透明底。",
+        "两种风格逐图登记，固定对照归入 dark-metal，奖励扩展归入 chibi-fantasy。",
+        "保留全部原图及可见偏差，未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-26T04:38:46+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-25",
+        "reviewedAt": "2026-12-26T04:38:46+08:00"
+      }
     }
   ]
 }
