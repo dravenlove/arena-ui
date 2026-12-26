@@ -53933,6 +53933,1151 @@
         "comparisonDate": "2026-12-25",
         "reviewedAt": "2026-12-26T04:38:46+08:00"
       }
+    },
+    {
+      "id": "20261227-043135",
+      "date": "2026-12-27",
+      "time": "04:31:35",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/27/20261227-043135/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/27/20261227-043135/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1746610,
+          "sha256": "dcec781c1b976fc262ed3c611029bd147f5cbca782548805ec1dc6ff1423d403",
+          "recordedAt": "2026-12-27T04:32:24+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-27T04:31:39+08:00",
+            "resultObservedAt": "2026-12-27T04:32:23+08:00"
+          },
+          "sourceFile": "exec-e29451ae-ca64-4425-a1e7-b029da9bf7aa.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "modalActionCount": 2,
+            "requiredTextReadable": true,
+            "layoutOverlapObserved": false,
+            "visibleWatermarkObserved": false,
+            "reviewedAt": "2026-12-27T04:35:25+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/27/20261227-043135/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1448706,
+          "sha256": "27d0afecbb4bb1ec7677758f6d967ea073cb97c1070ef647f5313d58ebb275f0",
+          "recordedAt": "2026-12-27T04:32:58+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-27T04:32:30+08:00",
+            "resultObservedAt": "2026-12-27T04:32:57+08:00"
+          },
+          "sourceFile": "exec-1f1d545a-fc28-40cd-adc4-46f78fbbb21a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  21,
+                  27,
+                  34
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  25,
+                  31,
+                  40
+                ],
+                [
+                  18,
+                  23,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                53,
+                52,
+                348,
+                446
+              ],
+              [
+                428,
+                51,
+                724,
+                445
+              ],
+              [
+                827,
+                113,
+                1093,
+                362
+              ],
+              [
+                1222,
+                73,
+                1463,
+                421
+              ],
+              [
+                62,
+                559,
+                327,
+                962
+              ],
+              [
+                428,
+                565,
+                711,
+                939
+              ],
+              [
+                796,
+                617,
+                1119,
+                878
+              ],
+              [
+                1207,
+                573,
+                1475,
+                916
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": true,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "reviewedAt": "2026-12-27T04:35:25+08:00"
+          }
+        },
+        {
+          "id": "chibi-dune-wind-organ-arena-v1",
+          "label": "沙丘风琴竞技场",
+          "sourceTemplateId": "desert-arena",
+          "sourceTemplatePromptSha256": "6909796f6fcdf6e05928d7d38653fe0cc9c44255d6c4f9945ef16ac9e14d3e40",
+          "prompt": "Use case: stylized-concept. Asset type: one original, full-bleed 1536x1024 landscape PNG, fully opaque campaign selection background for Arena UI, a mobile fantasy arena RPG. Paint a continuous world from edge to edge. High-end chibi fantasy environment art with chunky rounded silhouettes like a handmade toy village, thick softened edges, subtle cocoa contour strokes, hand-painted gouache texture, matte ceramic cream #fff7e7 and carved cocoa wood #654c3f, soft bounced light and dramatic layered depth. Inviting miniature proportions. No people, creatures, faces or statues. No photorealism, gritty dark metal, gothic spikes, labels, lettering, glyphs, numbers, logos, watermarks, borders or interface elements. Color roles: honey gold #ffc857 marks the single reward detail. Sky cyan #60c9e8 marks one small contained energy feature. No coral red, mint green or lavender accents; reserve these for danger, healing or epic quality. Wide establishing shot from slightly above arena level, using a normal lens. Show a complete small empty circular dueling floor and its single landmark together on the RIGHT. The viewpoint is pulled back enough to show the full silhouette with breathing room, including the base and all steps. Keep the landmark centered at 79 percent of canvas width, contained within x 1024 to 1440, y 190 to 725. Place the circular platform entirely within x 810 to 1480 and y 590 to 870. Avoid clipping the platform, the top of the landmark and the right edge. Keep the top and bottom 10 percent expendable for a wide banner crop. The entire LEFT HALF is calm shadow for light-colored live game text to be added later. There paint only very broad hazy low-contrast shapes in deep muted cocoa tones, with a naturally shaded midground. No highlights, light source, crisp objects, hard line, visual effects or decorative particles in this left area. Transition from shadow to the right-hand light smoothly through natural scenery, no artificial panel, no divider, no flat black void. Scene: the deserted wind organ arena at the edge of a sea of wind-carved dunes at dusk. A little sandstone fighting circle partly buried in sand, a thin concentric cocoa inlay, three low rounded steps. Beyond it on the far right stands the WIND ORGAN, a sculptural cluster of five tall hollow ivory ceramic organ pipes staggered in height like a pan flute, tallest in the middle. Clear elliptical open mouths with toasted rims, one rounded horizontal dark cocoa wooden brace. One small luminous sky-cyan diamond energy crystal set into the center of the brace. A single honey-gold reward chime hangs from a short arm at its side. The organ sits on its own low rounded masonry plinth connected to the platform. A ruined half arch of a few dark warm stone blocks is a small secondary shape behind the pipes to their right. Warm peach rim light rakes across the pipes and upper right dunes, dusty layered ochre mesas far beyond. Left foreground is the smooth back of one dark dune sweeping gently downward, its crest barely visible against a muted cocoa dusk sky. The sun is out of frame to the right. No sails, sundial, domed pavilion, instruments lying on the floor, keyboard, floating notes or staff lines.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "environments",
+          "benchmarkId": null,
+          "promptVersion": "chibi-dune-wind-organ-arena-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "fdc394930df0bd6b322fa198c283f9b90cfab3e7937856ef8037ca75ad611240",
+          "path": "assets/daily/2026/12/27/20261227-043135/library/chibi-fantasy/chibi-dune-wind-organ-arena-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1799774,
+          "sha256": "29b45d7e61732f13825d3afbd695eaaf2f61d3c7b72678b15f8f2e21bad0937e",
+          "recordedAt": "2026-12-27T04:33:41+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-27T04:33:10+08:00",
+            "resultObservedAt": "2026-12-27T04:33:40+08:00"
+          },
+          "sourceFile": "exec-1d3f5cb0-fad8-4f57-ad36-c2fa4890d602.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "singleFullBleedEnvironment": true,
+            "mainFocalArchitectureOnRight": true,
+            "rightThirdPlacementFullyMet": false,
+            "mainLandmarkCoreClippingObserved": false,
+            "mainLandmarkBaseClippingObserved": false,
+            "mainArchitectureBreathingRoomMet": true,
+            "peripheralSceneClippingObserved": true,
+            "leftHalfQuietRequirementFullyMet": false,
+            "leftTextAreaHasLocalIntrusions": true,
+            "textOrWatermarkObserved": false,
+            "peopleOrAnimalsObserved": false,
+            "liveTextContrastTested": false,
+            "mobileCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "bannerCropVisuallyReviewed": true,
+            "pixelAnalysis": {
+              "method": "Relative luminance computed from linearized sRGB. Contrast against solid #fff7e7 before scaling or compositing. Bounds are [left, top, right, bottom), in original pixels.",
+              "leftHalf": {
+                "boundsPx": [
+                  0,
+                  0,
+                  768,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.0553,
+                "stdRelativeLuminance": 0.0273,
+                "maxRelativeLuminance": 0.4258,
+                "minCreamContrastRatio": 2.07,
+                "fractionAtLeast4_5": 0.99384
+              },
+              "rightHalf": {
+                "boundsPx": [
+                  768,
+                  0,
+                  1536,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.2393,
+                "stdRelativeLuminance": 0.1348,
+                "maxRelativeLuminance": 0.9037,
+                "minCreamContrastRatio": 1.03,
+                "fractionAtLeast4_5": 0.39219
+              },
+              "textArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  672,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0501,
+                "stdRelativeLuminance": 0.0166,
+                "maxRelativeLuminance": 0.1268,
+                "minCreamContrastRatio": 5.58,
+                "fractionAtLeast4_5": 1.0
+              },
+              "banner16x9Px": [
+                0,
+                80,
+                1536,
+                944
+              ],
+              "recommendedTextArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  576,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0456,
+                "stdRelativeLuminance": 0.0124,
+                "maxRelativeLuminance": 0.0988,
+                "minCreamContrastRatio": 6.62,
+                "fractionAtLeast4_5": 1.0
+              }
+            },
+            "reviewedAt": "2026-12-27T04:35:25+08:00"
+          }
+        },
+        {
+          "id": "chibi-woodland-waterwheel-arena-v1",
+          "label": "幽林水轮竞技场",
+          "sourceTemplateId": "forest-arena",
+          "sourceTemplatePromptSha256": "6a36c337c7045d8a4085cf472c502dc4f3407aaaf6d3bd51fdfc4108670e6c3f",
+          "prompt": "Use case: stylized-concept. Asset type: one original, full-bleed 1536x1024 landscape PNG, fully opaque campaign selection background for Arena UI, a mobile fantasy arena RPG. Paint a continuous world from edge to edge. High-end chibi fantasy environment art with chunky rounded silhouettes like a handmade toy village, thick softened edges, subtle cocoa contour strokes, hand-painted gouache texture, matte ceramic cream #fff7e7 and carved cocoa wood #654c3f, soft bounced light and dramatic layered depth. Inviting miniature proportions. No people, creatures, faces or statues. No photorealism, gritty dark metal, gothic spikes, labels, lettering, glyphs, numbers, logos, watermarks, borders or interface elements. Color roles: honey gold #ffc857 marks the single reward detail. Sky cyan #60c9e8 marks one small contained energy feature. No coral red, mint green or lavender accents; reserve these for danger, healing or epic quality. Wide establishing shot from slightly above arena level, using a normal lens. Show a complete small empty circular dueling floor and its single landmark together on the RIGHT. The viewpoint is pulled back enough to show the full silhouette with breathing room, including the base and all steps. Keep the landmark centered at 79 percent of canvas width, contained within x 1024 to 1440, y 190 to 725. Place the circular platform entirely within x 810 to 1480 and y 590 to 870. Avoid clipping the platform, the top of the landmark and the right edge. Keep the top and bottom 10 percent expendable for a wide banner crop. The entire LEFT HALF is calm shadow for light-colored live game text to be added later. There paint only very broad hazy low-contrast shapes in deep muted cocoa tones, with a naturally shaded midground. No highlights, light source, crisp objects, hard line, visual effects or decorative particles in this left area. Transition from shadow to the right-hand light smoothly through natural scenery, no artificial panel, no divider, no flat black void. Scene: the lost watermill arena in an ancient woodland at blue hour. One abandoned circular arena paved in cream flagstones with rounded cocoa seams reclaimed by tree roots and soft tufts of muted olive-brown moss. The landmark behind the arena at right is a compact upright wooden WATERWHEEL set at a slight three-quarter angle on two sturdy timber supports. Eight broad caramel paddles, chunky wooden spokes, a solid raised hub containing a single small sky-cyan energy core. Show the hub and paddles clearly. A short stone flume feeds a thin thread of pearly water onto the upper right paddles and into a tiny recessed stream at the foot, with reflections confined to that right side. A partial broken cream stone arch frames just the far side of the flume and holds one tiny honey-gold reward lantern. A little cream stair connects the arena to the mill. Huge distant cocoa trunks recede into cool fine blue-gray mist. Rounded clusters of buttery cream and muted ochre leaves above the mill catch a soft shaft of light from the upper right. On the left only very soft distant trunks, deep brown shaded clearing and atmospheric haze. No open portal in the wheel, no windmill sails, mushroom cap, root bridge, tree house, or giant luminous pool.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "environments",
+          "benchmarkId": null,
+          "promptVersion": "chibi-woodland-waterwheel-arena-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "1a0e41d4751bc27276819b031478d1b80426b06ff5930f46acf861de0a3c683d",
+          "path": "assets/daily/2026/12/27/20261227-043135/library/chibi-fantasy/chibi-woodland-waterwheel-arena-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1878995,
+          "sha256": "d53af0c0a99bc2a52e33c418d432baaeb9b017bfa5c97288872756c76525ad94",
+          "recordedAt": "2026-12-27T04:34:19+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-27T04:33:48+08:00",
+            "resultObservedAt": "2026-12-27T04:34:18+08:00"
+          },
+          "sourceFile": "exec-f7289617-3563-4a20-8065-7941d044afdb.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "singleFullBleedEnvironment": true,
+            "mainFocalArchitectureOnRight": true,
+            "rightThirdPlacementFullyMet": false,
+            "mainLandmarkCoreClippingObserved": false,
+            "mainLandmarkBaseClippingObserved": false,
+            "mainArchitectureBreathingRoomMet": false,
+            "peripheralSceneClippingObserved": true,
+            "leftHalfQuietRequirementFullyMet": false,
+            "leftTextAreaHasLocalIntrusions": true,
+            "textOrWatermarkObserved": false,
+            "peopleOrAnimalsObserved": false,
+            "liveTextContrastTested": false,
+            "mobileCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "bannerCropVisuallyReviewed": true,
+            "pixelAnalysis": {
+              "method": "Relative luminance computed from linearized sRGB. Contrast against solid #fff7e7 before scaling or compositing. Bounds are [left, top, right, bottom), in original pixels.",
+              "leftHalf": {
+                "boundsPx": [
+                  0,
+                  0,
+                  768,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.0582,
+                "stdRelativeLuminance": 0.0404,
+                "maxRelativeLuminance": 0.6627,
+                "minCreamContrastRatio": 1.38,
+                "fractionAtLeast4_5": 0.98536
+              },
+              "rightHalf": {
+                "boundsPx": [
+                  768,
+                  0,
+                  1536,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.2223,
+                "stdRelativeLuminance": 0.181,
+                "maxRelativeLuminance": 0.9829,
+                "minCreamContrastRatio": 1.0,
+                "fractionAtLeast4_5": 0.53789
+              },
+              "textArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  672,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0547,
+                "stdRelativeLuminance": 0.0286,
+                "maxRelativeLuminance": 0.6627,
+                "minCreamContrastRatio": 1.38,
+                "fractionAtLeast4_5": 0.99491
+              },
+              "banner16x9Px": [
+                0,
+                80,
+                1536,
+                944
+              ],
+              "recommendedTextArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  576,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0495,
+                "stdRelativeLuminance": 0.014,
+                "maxRelativeLuminance": 0.0968,
+                "minCreamContrastRatio": 6.71,
+                "fractionAtLeast4_5": 1.0
+              }
+            },
+            "reviewedAt": "2026-12-27T04:35:25+08:00"
+          }
+        }
+      ],
+      "themeId": "environments",
+      "startedAt": "2026-12-27T04:31:35+08:00",
+      "scheduledFor": "2026-12-27T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-27T04:31:39+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-27T04:32:23+08:00",
+          "outputPath": "assets/daily/2026/12/27/20261227-043135/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-e29451ae-ca64-4425-a1e7-b029da9bf7aa.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-27T04:32:24+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-27T04:32:30+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-27T04:32:57+08:00",
+          "outputPath": "assets/daily/2026/12/27/20261227-043135/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-1f1d545a-fc28-40cd-adc4-46f78fbbb21a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-27T04:32:58+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-dune-wind-organ-arena-v1",
+          "group": "library",
+          "startedAt": "2026-12-27T04:33:10+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "fdc394930df0bd6b322fa198c283f9b90cfab3e7937856ef8037ca75ad611240",
+          "resultObservedAt": "2026-12-27T04:33:40+08:00",
+          "outputPath": "assets/daily/2026/12/27/20261227-043135/library/chibi-fantasy/chibi-dune-wind-organ-arena-v1.png",
+          "sourceFile": "exec-1d3f5cb0-fad8-4f57-ad36-c2fa4890d602.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-27T04:33:41+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-woodland-waterwheel-arena-v1",
+          "group": "library",
+          "startedAt": "2026-12-27T04:33:48+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "1a0e41d4751bc27276819b031478d1b80426b06ff5930f46acf861de0a3c683d",
+          "resultObservedAt": "2026-12-27T04:34:18+08:00",
+          "outputPath": "assets/daily/2026/12/27/20261227-043135/library/chibi-fantasy/chibi-woodland-waterwheel-arena-v1.png",
+          "sourceFile": "exec-f7289617-3563-4a20-8065-7941d044afdb.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-27T04:34:19+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-dune-wind-organ-arena-v1",
+          "label": "沙丘风琴竞技场",
+          "filename": "chibi-dune-wind-organ-arena-v1.png",
+          "sourceTemplateId": "desert-arena",
+          "sourceTemplatePromptSha256": "6909796f6fcdf6e05928d7d38653fe0cc9c44255d6c4f9945ef16ac9e14d3e40",
+          "prompt": "Use case: stylized-concept. Asset type: one original, full-bleed 1536x1024 landscape PNG, fully opaque campaign selection background for Arena UI, a mobile fantasy arena RPG. Paint a continuous world from edge to edge. High-end chibi fantasy environment art with chunky rounded silhouettes like a handmade toy village, thick softened edges, subtle cocoa contour strokes, hand-painted gouache texture, matte ceramic cream #fff7e7 and carved cocoa wood #654c3f, soft bounced light and dramatic layered depth. Inviting miniature proportions. No people, creatures, faces or statues. No photorealism, gritty dark metal, gothic spikes, labels, lettering, glyphs, numbers, logos, watermarks, borders or interface elements. Color roles: honey gold #ffc857 marks the single reward detail. Sky cyan #60c9e8 marks one small contained energy feature. No coral red, mint green or lavender accents; reserve these for danger, healing or epic quality. Wide establishing shot from slightly above arena level, using a normal lens. Show a complete small empty circular dueling floor and its single landmark together on the RIGHT. The viewpoint is pulled back enough to show the full silhouette with breathing room, including the base and all steps. Keep the landmark centered at 79 percent of canvas width, contained within x 1024 to 1440, y 190 to 725. Place the circular platform entirely within x 810 to 1480 and y 590 to 870. Avoid clipping the platform, the top of the landmark and the right edge. Keep the top and bottom 10 percent expendable for a wide banner crop. The entire LEFT HALF is calm shadow for light-colored live game text to be added later. There paint only very broad hazy low-contrast shapes in deep muted cocoa tones, with a naturally shaded midground. No highlights, light source, crisp objects, hard line, visual effects or decorative particles in this left area. Transition from shadow to the right-hand light smoothly through natural scenery, no artificial panel, no divider, no flat black void. Scene: the deserted wind organ arena at the edge of a sea of wind-carved dunes at dusk. A little sandstone fighting circle partly buried in sand, a thin concentric cocoa inlay, three low rounded steps. Beyond it on the far right stands the WIND ORGAN, a sculptural cluster of five tall hollow ivory ceramic organ pipes staggered in height like a pan flute, tallest in the middle. Clear elliptical open mouths with toasted rims, one rounded horizontal dark cocoa wooden brace. One small luminous sky-cyan diamond energy crystal set into the center of the brace. A single honey-gold reward chime hangs from a short arm at its side. The organ sits on its own low rounded masonry plinth connected to the platform. A ruined half arch of a few dark warm stone blocks is a small secondary shape behind the pipes to their right. Warm peach rim light rakes across the pipes and upper right dunes, dusty layered ochre mesas far beyond. Left foreground is the smooth back of one dark dune sweeping gently downward, its crest barely visible against a muted cocoa dusk sky. The sun is out of frame to the right. No sails, sundial, domed pavilion, instruments lying on the floor, keyboard, floating notes or staff lines.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "environments",
+          "benchmarkId": null,
+          "promptVersion": "chibi-dune-wind-organ-arena-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "fdc394930df0bd6b322fa198c283f9b90cfab3e7937856ef8037ca75ad611240"
+        },
+        {
+          "id": "chibi-woodland-waterwheel-arena-v1",
+          "label": "幽林水轮竞技场",
+          "filename": "chibi-woodland-waterwheel-arena-v1.png",
+          "sourceTemplateId": "forest-arena",
+          "sourceTemplatePromptSha256": "6a36c337c7045d8a4085cf472c502dc4f3407aaaf6d3bd51fdfc4108670e6c3f",
+          "prompt": "Use case: stylized-concept. Asset type: one original, full-bleed 1536x1024 landscape PNG, fully opaque campaign selection background for Arena UI, a mobile fantasy arena RPG. Paint a continuous world from edge to edge. High-end chibi fantasy environment art with chunky rounded silhouettes like a handmade toy village, thick softened edges, subtle cocoa contour strokes, hand-painted gouache texture, matte ceramic cream #fff7e7 and carved cocoa wood #654c3f, soft bounced light and dramatic layered depth. Inviting miniature proportions. No people, creatures, faces or statues. No photorealism, gritty dark metal, gothic spikes, labels, lettering, glyphs, numbers, logos, watermarks, borders or interface elements. Color roles: honey gold #ffc857 marks the single reward detail. Sky cyan #60c9e8 marks one small contained energy feature. No coral red, mint green or lavender accents; reserve these for danger, healing or epic quality. Wide establishing shot from slightly above arena level, using a normal lens. Show a complete small empty circular dueling floor and its single landmark together on the RIGHT. The viewpoint is pulled back enough to show the full silhouette with breathing room, including the base and all steps. Keep the landmark centered at 79 percent of canvas width, contained within x 1024 to 1440, y 190 to 725. Place the circular platform entirely within x 810 to 1480 and y 590 to 870. Avoid clipping the platform, the top of the landmark and the right edge. Keep the top and bottom 10 percent expendable for a wide banner crop. The entire LEFT HALF is calm shadow for light-colored live game text to be added later. There paint only very broad hazy low-contrast shapes in deep muted cocoa tones, with a naturally shaded midground. No highlights, light source, crisp objects, hard line, visual effects or decorative particles in this left area. Transition from shadow to the right-hand light smoothly through natural scenery, no artificial panel, no divider, no flat black void. Scene: the lost watermill arena in an ancient woodland at blue hour. One abandoned circular arena paved in cream flagstones with rounded cocoa seams reclaimed by tree roots and soft tufts of muted olive-brown moss. The landmark behind the arena at right is a compact upright wooden WATERWHEEL set at a slight three-quarter angle on two sturdy timber supports. Eight broad caramel paddles, chunky wooden spokes, a solid raised hub containing a single small sky-cyan energy core. Show the hub and paddles clearly. A short stone flume feeds a thin thread of pearly water onto the upper right paddles and into a tiny recessed stream at the foot, with reflections confined to that right side. A partial broken cream stone arch frames just the far side of the flume and holds one tiny honey-gold reward lantern. A little cream stair connects the arena to the mill. Huge distant cocoa trunks recede into cool fine blue-gray mist. Rounded clusters of buttery cream and muted ochre leaves above the mill catch a soft shaft of light from the upper right. On the left only very soft distant trunks, deep brown shaded clearing and atmospheric haze. No open portal in the wheel, no windmill sails, mushroom cap, root bridge, tree house, or giant luminous pool.",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "environments",
+          "benchmarkId": null,
+          "promptVersion": "chibi-woodland-waterwheel-arena-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "promptSha256": "1a0e41d4751bc27276819b031478d1b80426b06ff5930f46acf861de0a3c683d"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 26 日并排看，三个主按钮从左侧竖排改为左上横排，角色面板移至右上，背包八格移至左下。标题、三项操作、三条数值和战斗确认文字均可辨。",
+            "本次有五个页签、四枚徽章与两个开关，未见昨日底部的搜索框和步进器。XP 标注 16,250 / 20,000，填充目测略短于 81.25%。",
+            "主观上更容易扫到装备与战斗操作，但底部小字缩小后偏密。布局差异可能来自随机采样，单次结果无法说明模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "modalActionCount": 2,
+            "requiredTextReadable": true,
+            "layoutOverlapObserved": false,
+            "visibleWatermarkObserved": false
+          },
+          "comparedWith": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 26 日同哈希样本相比，双刃斧由斜置变为竖直，头盔转向另一侧，卷轴金印下的红缎带更长。两次八件装备顺序相同。",
+            "按 384×512 等格逐件检查，轮廓完整，切线上未检出显著前景。卷轴左侧估计只余 28 像素，未满足每侧 20% 留白。角点和中心底色有差异，不宜按单一色值抠除背景。",
+            "主观上直立斧头在缩略图中较易辨认。姿态和装饰变化可能源于随机采样，不能据此推断模型有改进。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  21,
+                  27,
+                  34
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  22,
+                  28,
+                  36
+                ],
+                [
+                  25,
+                  31,
+                  40
+                ],
+                [
+                  18,
+                  23,
+                  31
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                53,
+                52,
+                348,
+                446
+              ],
+              [
+                428,
+                51,
+                724,
+                445
+              ],
+              [
+                827,
+                113,
+                1093,
+                362
+              ],
+              [
+                1222,
+                73,
+                1463,
+                421
+              ],
+              [
+                62,
+                559,
+                327,
+                962
+              ],
+              [
+                428,
+                565,
+                711,
+                939
+              ],
+              [
+                796,
+                617,
+                1119,
+                878
+              ],
+              [
+                1207,
+                573,
+                1475,
+                916
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": true,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ]
+          },
+          "comparedWith": {
+            "runId": "20261226-043428",
+            "date": "2026-12-26",
+            "path": "assets/daily/2026/12/26/20261226-043428/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-dune-wind-organ-arena-v1",
+          "type": "library-review",
+          "observations": [
+            "右侧可见五根陶管、天青菱形晶石和一枚金色挂铃，沙丘与夕照延伸到画面边缘。无可见文字、人物或界面。",
+            "管口高于预定范围，挂铃偏左，石台左阶进入左半幅，部分下阶被沙掩住。16∶9 居中预裁仍能保留管口和台阶。",
+            "左侧远山与沙脊有局部明暗变化。原图像素区域 [96,240,576,704) 上奶油白 #fff7e7 的最低对比度约 6.62∶1，未实测小程序渲染。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "singleFullBleedEnvironment": true,
+            "mainFocalArchitectureOnRight": true,
+            "rightThirdPlacementFullyMet": false,
+            "mainLandmarkCoreClippingObserved": false,
+            "mainLandmarkBaseClippingObserved": false,
+            "mainArchitectureBreathingRoomMet": true,
+            "peripheralSceneClippingObserved": true,
+            "leftHalfQuietRequirementFullyMet": false,
+            "leftTextAreaHasLocalIntrusions": true,
+            "textOrWatermarkObserved": false,
+            "peopleOrAnimalsObserved": false,
+            "liveTextContrastTested": false,
+            "mobileCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "bannerCropVisuallyReviewed": true,
+            "pixelAnalysis": {
+              "method": "Relative luminance computed from linearized sRGB. Contrast against solid #fff7e7 before scaling or compositing. Bounds are [left, top, right, bottom), in original pixels.",
+              "leftHalf": {
+                "boundsPx": [
+                  0,
+                  0,
+                  768,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.0553,
+                "stdRelativeLuminance": 0.0273,
+                "maxRelativeLuminance": 0.4258,
+                "minCreamContrastRatio": 2.07,
+                "fractionAtLeast4_5": 0.99384
+              },
+              "rightHalf": {
+                "boundsPx": [
+                  768,
+                  0,
+                  1536,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.2393,
+                "stdRelativeLuminance": 0.1348,
+                "maxRelativeLuminance": 0.9037,
+                "minCreamContrastRatio": 1.03,
+                "fractionAtLeast4_5": 0.39219
+              },
+              "textArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  672,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0501,
+                "stdRelativeLuminance": 0.0166,
+                "maxRelativeLuminance": 0.1268,
+                "minCreamContrastRatio": 5.58,
+                "fractionAtLeast4_5": 1.0
+              },
+              "banner16x9Px": [
+                0,
+                80,
+                1536,
+                944
+              ],
+              "recommendedTextArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  576,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0456,
+                "stdRelativeLuminance": 0.0124,
+                "maxRelativeLuminance": 0.0988,
+                "minCreamContrastRatio": 6.62,
+                "fractionAtLeast4_5": 1.0
+              }
+            }
+          }
+        },
+        {
+          "assetId": "chibi-woodland-waterwheel-arena-v1",
+          "type": "library-review",
+          "observations": [
+            "木制水轮有八根辐条，天青轮心、金灯和细流分布在右侧。下半轮受支架和台阶遮挡，无法逐片确认八块外桨板。无可见文字或角色。",
+            "轮体偏左，石台延伸至画面左半，右侧拱石靠边。16∶9 居中裁切保留轮心和台阶，最下一级贴近下边。建议保留该裁切高度。",
+            "奶油白 #fff7e7 在 [96,240,672,704) 右下亮石处最低约 1.38∶1。把文字右界收至 x=576 后最低约 6.71∶1。仅按原图像素计算，未实测设备。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "singleFullBleedEnvironment": true,
+            "mainFocalArchitectureOnRight": true,
+            "rightThirdPlacementFullyMet": false,
+            "mainLandmarkCoreClippingObserved": false,
+            "mainLandmarkBaseClippingObserved": false,
+            "mainArchitectureBreathingRoomMet": false,
+            "peripheralSceneClippingObserved": true,
+            "leftHalfQuietRequirementFullyMet": false,
+            "leftTextAreaHasLocalIntrusions": true,
+            "textOrWatermarkObserved": false,
+            "peopleOrAnimalsObserved": false,
+            "liveTextContrastTested": false,
+            "mobileCropTested": false,
+            "smallProgramIntegrationTested": false,
+            "bannerCropVisuallyReviewed": true,
+            "pixelAnalysis": {
+              "method": "Relative luminance computed from linearized sRGB. Contrast against solid #fff7e7 before scaling or compositing. Bounds are [left, top, right, bottom), in original pixels.",
+              "leftHalf": {
+                "boundsPx": [
+                  0,
+                  0,
+                  768,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.0582,
+                "stdRelativeLuminance": 0.0404,
+                "maxRelativeLuminance": 0.6627,
+                "minCreamContrastRatio": 1.38,
+                "fractionAtLeast4_5": 0.98536
+              },
+              "rightHalf": {
+                "boundsPx": [
+                  768,
+                  0,
+                  1536,
+                  1024
+                ],
+                "meanRelativeLuminance": 0.2223,
+                "stdRelativeLuminance": 0.181,
+                "maxRelativeLuminance": 0.9829,
+                "minCreamContrastRatio": 1.0,
+                "fractionAtLeast4_5": 0.53789
+              },
+              "textArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  672,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0547,
+                "stdRelativeLuminance": 0.0286,
+                "maxRelativeLuminance": 0.6627,
+                "minCreamContrastRatio": 1.38,
+                "fractionAtLeast4_5": 0.99491
+              },
+              "banner16x9Px": [
+                0,
+                80,
+                1536,
+                944
+              ],
+              "recommendedTextArea": {
+                "boundsPx": [
+                  96,
+                  240,
+                  576,
+                  704
+                ],
+                "meanRelativeLuminance": 0.0495,
+                "stdRelativeLuminance": 0.014,
+                "maxRelativeLuminance": 0.0968,
+                "minCreamContrastRatio": 6.71,
+                "fractionAtLeast4_5": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "notes": [
+        "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+        "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+        "核对 13 张已有场景，并查看 8 张 Q 版原图的缩略预览，避开风帆、日晷、根桥和菌伞等地标。本次选择沙丘风琴和幽林水轮两张全幅战役背景，目标 1536×1024 像素，不透明底。",
+        "两种风格逐图登记，固定对照归入 dark-metal，场景扩展归入 chibi-fantasy。",
+        "保留全部原图及可见偏差，未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-27T04:35:25+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-26",
+        "reviewedAt": "2026-12-27T04:35:25+08:00"
+      }
     }
   ]
 }
