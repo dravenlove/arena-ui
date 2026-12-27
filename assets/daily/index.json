@@ -55078,6 +55078,1071 @@
         "comparisonDate": "2026-12-26",
         "reviewedAt": "2026-12-27T04:35:25+08:00"
       }
+    },
+    {
+      "id": "20261228-043002",
+      "date": "2026-12-28",
+      "time": "04:30:02",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/28/20261228-043002/manifest.json",
+      "kind": "scheduled",
+      "status": "complete",
+      "assets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          },
+          "path": "assets/daily/2026/12/28/20261228-043002/benchmark/ui-kit-board.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1715038,
+          "sha256": "cb5fb50b19e1735cde921b87ebcf14066a67efad423cbb70ae6bf02b556ed4b0",
+          "recordedAt": "2026-12-28T04:30:51+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-28T04:30:05+08:00",
+            "resultObservedAt": "2026-12-28T04:30:50+08:00"
+          },
+          "sourceFile": "exec-27a49b5c-b802-474e-b11a-3110683f8d67.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "progressBarMeasurements": [
+              {
+                "label": "HP",
+                "scanY": 237,
+                "fillExtentX": [
+                  433,
+                  833
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 87.7,
+                "labelPercent": 88.75
+              },
+              {
+                "label": "MP",
+                "scanY": 321,
+                "fillExtentX": [
+                  433,
+                  749
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 69.3,
+                "labelPercent": 67.19
+              },
+              {
+                "label": "XP",
+                "scanY": 407,
+                "fillExtentX": [
+                  433,
+                  805
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 81.6,
+                "labelPercent": 78.42
+              }
+            ],
+            "progressBarMethod": "Approximate colored run where |R-B| > 65 on one scanline within x=[433,889). Rounded ends, antialiasing and border placement can affect this estimate.",
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "modalActionCount": 2,
+            "requiredTextReadable": true,
+            "layoutOverlapObserved": false,
+            "visibleWatermarkObserved": false,
+            "reviewedAt": "2026-12-28T04:34:42+08:00"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          },
+          "path": "assets/daily/2026/12/28/20261228-043002/benchmark/equipment-atlas.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1488460,
+          "sha256": "68c607b188433cbdf8633703d80e1f45f02613964069eabafc23076294663241",
+          "recordedAt": "2026-12-28T04:31:28+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-28T04:30:57+08:00",
+            "resultObservedAt": "2026-12-28T04:31:28+08:00"
+          },
+          "sourceFile": "exec-f7159244-73e3-4c48-b33b-5b60f1f5aba9.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  30,
+                  38
+                ],
+                [
+                  21,
+                  27,
+                  36
+                ],
+                [
+                  23,
+                  30,
+                  38
+                ],
+                [
+                  20,
+                  25,
+                  32
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                67,
+                50,
+                352,
+                462
+              ],
+              [
+                435,
+                63,
+                715,
+                446
+              ],
+              [
+                832,
+                129,
+                1085,
+                376
+              ],
+              [
+                1213,
+                82,
+                1444,
+                420
+              ],
+              [
+                64,
+                554,
+                345,
+                960
+              ],
+              [
+                446,
+                563,
+                717,
+                939
+              ],
+              [
+                792,
+                605,
+                1117,
+                887
+              ],
+              [
+                1189,
+                583,
+                1468,
+                911
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": true,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ],
+            "reviewedAt": "2026-12-28T04:34:42+08:00"
+          }
+        },
+        {
+          "id": "chibi-pangolin-warden-portrait-v1",
+          "label": "穿山甲重甲守望者",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-pangolin-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Create one original Arena UI role-playing game avatar illustration, square 1024x1024 opaque PNG. A premium hand-painted chibi fantasy portrait, like a sculpted designer toy with smooth matte surfaces, softly beveled chunky shapes, plush rounded volumes, broad highlights from the upper left and tidy tapered cocoa #654c3f outlines. Oversized head with very compact shoulders in two-head-tall chibi proportions. Quiet uniform warm cream #fff7e7 background across the entire square. Honey gold #ffc857 for reward or action hardware, sky cyan #60c9e8 reserved for energy or selection. Avoid coral red, mint green and lavender accents (reserved for health, healing and epic items). One clearly centered head-and-shoulders bust only. Show the whole crown with about eight percent breathing room above it and open cream at both sides, let just the lower torso run through the bottom edge. Keep all distinguishing facial features, headgear and the small chest accessory within the central circular avatar crop. Design for instant recognition at 48 pixels, with clear shapes and restrained detail. Deliver a square picture with no drawn circle, frame, border, text, letters, numbers, logos, signature, watermark, particles or scenery. No gritty realism, spikes, glossy chrome, detailed background, weapons or hands. Subject: a dignified adult anthropomorphic pangolin warden, in a slight three-quarter view facing toward the viewer's RIGHT. Make a distinctive pangolin silhouette with a tapering softly downturned cinnamon snout, small oval espresso nose, honey-brown eyes under determined brows, tiny round ears, pale biscuit jaw and three broad overlapping caramel scales on each cheek. No fur, whiskers, mask or visible teeth. Proud yet gentle restrained expression. Hornless sculpted silver-pearl helmet with a low domed crown built from three broad overlapping curved plates echoing pangolin scales and an open face. Keep the eyes and long nose unobstructed. A very thin sky-cyan selection rim light on the shaded edge of the helmet. Chunky charcoal-cocoa heavy shoulder armor with rounded silver trim and one small honey-gold shield clasp tucked high directly under the chin. Distinguish the warm natural scales from the smooth pearly armor.",
+          "promptSha256": "2c106de667e9afbc2a088bb7ab464faa365ecbe6da823c88128d28affeb20d5e",
+          "path": "assets/daily/2026/12/28/20261228-043002/library/chibi-fantasy/chibi-pangolin-warden-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1848259,
+          "sha256": "804de057610486731eeb12269c3df1487447a51c96e96be6db4a4c096fc56617",
+          "recordedAt": "2026-12-28T04:32:23+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-28T04:31:56+08:00",
+            "resultObservedAt": "2026-12-28T04:32:23+08:00"
+          },
+          "sourceFile": "exec-4561b2a9-3ae2-4c3d-8032-88a8930bef21.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShoulders": true,
+            "subjectCount": 1,
+            "fullHeadVisibleInSquare": true,
+            "requestedHeadroomMet": false,
+            "orientation": "right",
+            "textOrWatermarkObserved": false,
+            "circularPreviewSizesPx": [
+              48,
+              64
+            ],
+            "circularCropReviewed": true,
+            "fullBleedCircularCropClipsHeadgear": true,
+            "facialFeaturesVisibleInCircle": true,
+            "chestAccessoryVisibleInCircle": true,
+            "smallProgramIntegrationTested": false,
+            "cropAnalysis": {
+              "method": "Pixels in the top 35% with maximum channel difference from #fff7e7 above 44. Measured against an inscribed circular mask, using each source pixel center. Negative clearance indicates clipping.",
+              "topMarginPx": 10,
+              "topMarginPercent": 0.8,
+              "requestedTopMarginPercent": 8,
+              "fullSizeCircle": {
+                "scale": 1,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 84,
+                "minUpperClearancePercentOfDiameter": -0.24
+              },
+              "insetCircle": {
+                "scale": 0.94,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 0,
+                "minUpperClearancePercentOfDiameter": 5.7
+              }
+            },
+            "reviewedAt": "2026-12-28T04:34:42+08:00"
+          }
+        },
+        {
+          "id": "chibi-tree-frog-alchemist-portrait-v1",
+          "label": "树蛙炼金师",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-tree-frog-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Create one original Arena UI role-playing game avatar illustration, square 1024x1024 opaque PNG. A premium hand-painted chibi fantasy portrait, like a sculpted designer toy with smooth matte surfaces, softly beveled chunky shapes, plush rounded volumes, broad highlights from the upper left and tidy tapered cocoa #654c3f outlines. Oversized head with very compact shoulders in two-head-tall chibi proportions. Quiet uniform warm cream #fff7e7 background across the entire square. Honey gold #ffc857 for reward or action hardware, sky cyan #60c9e8 reserved for energy or selection. Avoid coral red, mint green and lavender accents (reserved for health, healing and epic items). One clearly centered head-and-shoulders bust only. Show the whole crown with about eight percent breathing room above it and open cream at both sides, let just the lower torso run through the bottom edge. Keep all distinguishing facial features, headgear and the small chest accessory within the central circular avatar crop. Design for instant recognition at 48 pixels, with clear shapes and restrained detail. Deliver a square picture with no drawn circle, frame, border, text, letters, numbers, logos, signature, watermark, particles or scenery. No gritty realism, spikes, glossy chrome, detailed background, weapons or hands. Subject: a thoughtful adult anthropomorphic golden olive tree frog alchemist in a slight three-quarter view facing toward the viewer's LEFT. A very broad smooth rounded frog face with a pale custard throat, tiny nostrils, a softly curved closed mouth, subtle dark olive cheek freckles, and two high-set round copper eyes with horizontal oval pupils and calm, inquisitive brows. No hair, ears or human nose. A snug charcoal-cocoa hood follows the silhouette of the raised eyes. A single pair of neutral silver-framed goggles pushed high up on the hood ABOVE the brow, two distinct smoked taupe lenses, visibly separate from the eyes. A compact worn dark cocoa leather collar with a single tiny corked round glass vial of amber liquid attached at the high center of the chest, directly under the chin. Leave the whole little bottle visible with a clear silhouette inside the avatar crop. Gentle reflected highlights on glass only. No glow or decorative magic.",
+          "promptSha256": "b3a8a48a6289fbcaef96583d8d556b85b7bdd68855dcc8bfaf60707936b6c753",
+          "path": "assets/daily/2026/12/28/20261228-043002/library/chibi-fantasy/chibi-tree-frog-alchemist-portrait-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1911425,
+          "sha256": "9751c0a85f001849fb8da841d6a4cf521eabc37227617f487ccc9dabd4203a8b",
+          "recordedAt": "2026-12-28T04:33:01+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-28T04:32:29+08:00",
+            "resultObservedAt": "2026-12-28T04:33:00+08:00"
+          },
+          "sourceFile": "exec-437ea159-26fc-4e47-b602-49c2259efb60.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0,
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShoulders": true,
+            "subjectCount": 1,
+            "fullHeadVisibleInSquare": true,
+            "requestedHeadroomMet": false,
+            "orientation": "left",
+            "textOrWatermarkObserved": false,
+            "circularPreviewSizesPx": [
+              48,
+              64
+            ],
+            "circularCropReviewed": true,
+            "fullBleedCircularCropClipsHeadgear": true,
+            "facialFeaturesVisibleInCircle": true,
+            "chestAccessoryVisibleInCircle": true,
+            "smallProgramIntegrationTested": false,
+            "cropAnalysis": {
+              "method": "Pixels in the top 35% with maximum channel difference from #fff7e7 above 44. Measured against an inscribed circular mask, using each source pixel center. Negative clearance indicates clipping.",
+              "topMarginPx": 20,
+              "topMarginPercent": 1.59,
+              "requestedTopMarginPercent": 8,
+              "fullSizeCircle": {
+                "scale": 1,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 1436,
+                "minUpperClearancePercentOfDiameter": -1.05
+              },
+              "insetCircle": {
+                "scale": 0.94,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 0,
+                "minUpperClearancePercentOfDiameter": 4.72
+              }
+            },
+            "bothPupilsHorizontal": false,
+            "reviewedAt": "2026-12-28T04:34:42+08:00"
+          }
+        }
+      ],
+      "themeId": "portraits",
+      "startedAt": "2026-12-28T04:30:02+08:00",
+      "scheduledFor": "2026-12-28T04:30:00+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "ui-kit-board-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-28T04:30:05+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "resultObservedAt": "2026-12-28T04:30:50+08:00",
+          "outputPath": "assets/daily/2026/12/28/20261228-043002/benchmark/ui-kit-board.png",
+          "sourceFile": "exec-27a49b5c-b802-474e-b11a-3110683f8d67.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-28T04:30:51+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "equipment-atlas-v1",
+          "group": "benchmark",
+          "startedAt": "2026-12-28T04:30:57+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "resultObservedAt": "2026-12-28T04:31:28+08:00",
+          "outputPath": "assets/daily/2026/12/28/20261228-043002/benchmark/equipment-atlas.png",
+          "sourceFile": "exec-f7159244-73e3-4c48-b33b-5b60f1f5aba9.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-28T04:31:28+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-pangolin-warden-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-12-28T04:31:56+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "2c106de667e9afbc2a088bb7ab464faa365ecbe6da823c88128d28affeb20d5e",
+          "resultObservedAt": "2026-12-28T04:32:23+08:00",
+          "outputPath": "assets/daily/2026/12/28/20261228-043002/library/chibi-fantasy/chibi-pangolin-warden-portrait-v1.png",
+          "sourceFile": "exec-4561b2a9-3ae2-4c3d-8032-88a8930bef21.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-28T04:32:23+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-tree-frog-alchemist-portrait-v1",
+          "group": "library",
+          "startedAt": "2026-12-28T04:32:29+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "b3a8a48a6289fbcaef96583d8d556b85b7bdd68855dcc8bfaf60707936b6c753",
+          "resultObservedAt": "2026-12-28T04:33:00+08:00",
+          "outputPath": "assets/daily/2026/12/28/20261228-043002/library/chibi-fantasy/chibi-tree-frog-alchemist-portrait-v1.png",
+          "sourceFile": "exec-437ea159-26fc-4e47-b602-49c2259efb60.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-28T04:33:01+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "ui-kit-board-v1",
+          "label": "组件视觉参考板",
+          "filename": "ui-kit-board.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+          "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "ui-kit-board-v1",
+          "styleId": "dark-metal",
+          "categoryId": "interface",
+          "previousComparable": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/ui-kit-board.png",
+            "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+          }
+        },
+        {
+          "id": "equipment-atlas-v1",
+          "label": "装备图集",
+          "filename": "equipment-atlas.png",
+          "promptVersion": "v1",
+          "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+          "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": false,
+          "group": "benchmark",
+          "benchmarkId": "equipment-atlas-v1",
+          "styleId": "dark-metal",
+          "categoryId": "equipment",
+          "previousComparable": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/equipment-atlas.png",
+            "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+          }
+        },
+        {
+          "id": "chibi-pangolin-warden-portrait-v1",
+          "label": "穿山甲重甲守望者",
+          "filename": "chibi-pangolin-warden-portrait-v1.png",
+          "sourceTemplateId": "warden-portrait",
+          "sourceTemplatePromptSha256": "f28e1d615e6bc8100404d2e43bb61f3c8d8e7a8b7ad6682e551a86cac1661dfe",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-pangolin-warden-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Create one original Arena UI role-playing game avatar illustration, square 1024x1024 opaque PNG. A premium hand-painted chibi fantasy portrait, like a sculpted designer toy with smooth matte surfaces, softly beveled chunky shapes, plush rounded volumes, broad highlights from the upper left and tidy tapered cocoa #654c3f outlines. Oversized head with very compact shoulders in two-head-tall chibi proportions. Quiet uniform warm cream #fff7e7 background across the entire square. Honey gold #ffc857 for reward or action hardware, sky cyan #60c9e8 reserved for energy or selection. Avoid coral red, mint green and lavender accents (reserved for health, healing and epic items). One clearly centered head-and-shoulders bust only. Show the whole crown with about eight percent breathing room above it and open cream at both sides, let just the lower torso run through the bottom edge. Keep all distinguishing facial features, headgear and the small chest accessory within the central circular avatar crop. Design for instant recognition at 48 pixels, with clear shapes and restrained detail. Deliver a square picture with no drawn circle, frame, border, text, letters, numbers, logos, signature, watermark, particles or scenery. No gritty realism, spikes, glossy chrome, detailed background, weapons or hands. Subject: a dignified adult anthropomorphic pangolin warden, in a slight three-quarter view facing toward the viewer's RIGHT. Make a distinctive pangolin silhouette with a tapering softly downturned cinnamon snout, small oval espresso nose, honey-brown eyes under determined brows, tiny round ears, pale biscuit jaw and three broad overlapping caramel scales on each cheek. No fur, whiskers, mask or visible teeth. Proud yet gentle restrained expression. Hornless sculpted silver-pearl helmet with a low domed crown built from three broad overlapping curved plates echoing pangolin scales and an open face. Keep the eyes and long nose unobstructed. A very thin sky-cyan selection rim light on the shaded edge of the helmet. Chunky charcoal-cocoa heavy shoulder armor with rounded silver trim and one small honey-gold shield clasp tucked high directly under the chin. Distinguish the warm natural scales from the smooth pearly armor.",
+          "promptSha256": "2c106de667e9afbc2a088bb7ab464faa365ecbe6da823c88128d28affeb20d5e"
+        },
+        {
+          "id": "chibi-tree-frog-alchemist-portrait-v1",
+          "label": "树蛙炼金师",
+          "filename": "chibi-tree-frog-alchemist-portrait-v1.png",
+          "sourceTemplateId": "alchemist-portrait",
+          "sourceTemplatePromptSha256": "4d720a4d7969e57a12a9bf28acbbcabc813556a2db5d345142d28756e1ac36b8",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "portraits",
+          "benchmarkId": null,
+          "promptVersion": "chibi-tree-frog-alchemist-portrait-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Create one original Arena UI role-playing game avatar illustration, square 1024x1024 opaque PNG. A premium hand-painted chibi fantasy portrait, like a sculpted designer toy with smooth matte surfaces, softly beveled chunky shapes, plush rounded volumes, broad highlights from the upper left and tidy tapered cocoa #654c3f outlines. Oversized head with very compact shoulders in two-head-tall chibi proportions. Quiet uniform warm cream #fff7e7 background across the entire square. Honey gold #ffc857 for reward or action hardware, sky cyan #60c9e8 reserved for energy or selection. Avoid coral red, mint green and lavender accents (reserved for health, healing and epic items). One clearly centered head-and-shoulders bust only. Show the whole crown with about eight percent breathing room above it and open cream at both sides, let just the lower torso run through the bottom edge. Keep all distinguishing facial features, headgear and the small chest accessory within the central circular avatar crop. Design for instant recognition at 48 pixels, with clear shapes and restrained detail. Deliver a square picture with no drawn circle, frame, border, text, letters, numbers, logos, signature, watermark, particles or scenery. No gritty realism, spikes, glossy chrome, detailed background, weapons or hands. Subject: a thoughtful adult anthropomorphic golden olive tree frog alchemist in a slight three-quarter view facing toward the viewer's LEFT. A very broad smooth rounded frog face with a pale custard throat, tiny nostrils, a softly curved closed mouth, subtle dark olive cheek freckles, and two high-set round copper eyes with horizontal oval pupils and calm, inquisitive brows. No hair, ears or human nose. A snug charcoal-cocoa hood follows the silhouette of the raised eyes. A single pair of neutral silver-framed goggles pushed high up on the hood ABOVE the brow, two distinct smoked taupe lenses, visibly separate from the eyes. A compact worn dark cocoa leather collar with a single tiny corked round glass vial of amber liquid attached at the high center of the chest, directly under the chin. Leave the whole little bottle visible with a clear silhouette inside the avatar crop. Gentle reflected highlights on glass only. No glow or decorative magic.",
+          "promptSha256": "b3a8a48a6289fbcaef96583d8d556b85b7bdd68855dcc8bfaf60707936b6c753"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "ui-kit-board-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 27 日同哈希样本并排看，三个主按钮从横排改为左侧竖排，进度条移至上排中间，右上角色面板的六项属性变成五项。八格背包、战斗确认弹窗与五个页签仍在，主要文字可读。",
+            "HP、MP、XP 填充宽度按中心行估算约为 87.7%、69.3%、81.6%，文字对应 88.75%、67.19%、78.42%。XP 偏长约 3.2 个百分点，描边与圆角会影响估算。",
+            "主观上三个操作更容易逐行扫读，但底部徽章的小字仍显拥挤。版式差异可能源于随机采样，单次对照不足以判断模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "progressBarMeasurements": [
+              {
+                "label": "HP",
+                "scanY": 237,
+                "fillExtentX": [
+                  433,
+                  833
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 87.7,
+                "labelPercent": 88.75
+              },
+              {
+                "label": "MP",
+                "scanY": 321,
+                "fillExtentX": [
+                  433,
+                  749
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 69.3,
+                "labelPercent": 67.19
+              },
+              {
+                "label": "XP",
+                "scanY": 407,
+                "fillExtentX": [
+                  433,
+                  805
+                ],
+                "estimatedTrackX": [
+                  433,
+                  889
+                ],
+                "approxFillPercent": 81.6,
+                "labelPercent": 78.42
+              }
+            ],
+            "progressBarMethod": "Approximate colored run where |R-B| > 65 on one scanline within x=[433,889). Rounded ends, antialiasing and border placement can affect this estimate.",
+            "inventoryCellCount": 8,
+            "inventoryGrid": [
+              4,
+              2
+            ],
+            "actionButtonCount": 3,
+            "progressBarCount": 3,
+            "tabCount": 5,
+            "badgeCount": 4,
+            "switchCount": 2,
+            "modalActionCount": 2,
+            "requiredTextReadable": true,
+            "layoutOverlapObserved": false,
+            "visibleWatermarkObserved": false
+          },
+          "comparedWith": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/ui-kit-board.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "equipment-atlas-v1",
+          "type": "benchmark-comparison",
+          "observations": [
+            "与 12 月 27 日同哈希样本相比，盾牌内侧的银色卷纹更明显，头盔从朝右改为朝左，卷轴角度更陡。八件装备顺序相同，均可按 4×2 等分。",
+            "在 48×64 像素逐格预览中未见主体截断。卷轴左侧估计只余 24 像素，不满足每侧 20% 留白。角点与中心背景颜色略有变化，无法按单一颜色精确抠图。",
+            "主观上盾牌的轮廓仍清楚，但银色纹饰缩小后不突出。姿态与装饰可能因随机采样改变，不能解读为模型升级。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": true,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "sideBySideComparisonReviewed": true,
+            "backgroundSamples": {
+              "coordinates": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1535,
+                  0
+                ],
+                [
+                  0,
+                  1023
+                ],
+                [
+                  1535,
+                  1023
+                ],
+                [
+                  768,
+                  512
+                ]
+              ],
+              "rgb": [
+                [
+                  22,
+                  29,
+                  36
+                ],
+                [
+                  22,
+                  30,
+                  38
+                ],
+                [
+                  21,
+                  27,
+                  36
+                ],
+                [
+                  23,
+                  30,
+                  38
+                ],
+                [
+                  20,
+                  25,
+                  32
+                ]
+              ],
+              "expectedRGB": [
+                23,
+                28,
+                36
+              ]
+            },
+            "estimatedBoundsPx": [
+              [
+                67,
+                50,
+                352,
+                462
+              ],
+              [
+                435,
+                63,
+                715,
+                446
+              ],
+              [
+                832,
+                129,
+                1085,
+                376
+              ],
+              [
+                1213,
+                82,
+                1444,
+                420
+              ],
+              [
+                64,
+                554,
+                345,
+                960
+              ],
+              [
+                446,
+                563,
+                717,
+                939
+              ],
+              [
+                792,
+                605,
+                1117,
+                887
+              ],
+              [
+                1189,
+                583,
+                1468,
+                911
+              ]
+            ],
+            "nominalSeamForegroundPixels": 0,
+            "suggestedCropBoundariesPx": {
+              "topRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "bottomRowX": [
+                0,
+                384,
+                768,
+                1152,
+                1536
+              ],
+              "y": [
+                0,
+                512,
+                1024
+              ]
+            },
+            "suggestedSeamForegroundPixels": 0,
+            "grid": [
+              4,
+              2
+            ],
+            "expectedCellCount": 8,
+            "observedCellCount": 8,
+            "itemOrderMatches": true,
+            "cellOverlapObserved": false,
+            "iconToIconOverlapObserved": false,
+            "requestedCellMarginMet": false,
+            "textOrWatermarkObserved": false,
+            "uniformBackgroundMet": false,
+            "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Maximum absolute RGB channel difference from requested background greater than 38 within each suggested slice.",
+            "individualCropsValidated": true,
+            "itemLabelsRowMajor": [
+              "长剑",
+              "盾牌",
+              "紫宝石戒指",
+              "红药水",
+              "双刃斧",
+              "无角头盔",
+              "金印卷轴",
+              "天青晶簇"
+            ]
+          },
+          "comparedWith": {
+            "runId": "20261227-043135",
+            "date": "2026-12-27",
+            "path": "assets/daily/2026/12/27/20261227-043135/benchmark/equipment-atlas.png",
+            "samePromptHash": true
+          }
+        },
+        {
+          "assetId": "chibi-pangolin-warden-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "穿山甲重甲守望者朝右，额甲有天青边光，面颊鳞片、长吻和金色盾扣清晰。暖奶油色背景不透明，无文字或边框。实际 1254×1254，偏离请求的 1024×1024。",
+            "盔顶上方约 10 像素，低于预期的 8% 留白。原图铺满头像框后裁圆会略切盔顶。建议按框宽 94% 底部居中，奶油色补底。",
+            "检查了 48 与 64 像素圆形预览，长吻和盾扣可辨。主观上面部轮廓也近似刺猬，建议保留颊部鳞片。未在微信小程序实机验证。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShoulders": true,
+            "subjectCount": 1,
+            "fullHeadVisibleInSquare": true,
+            "requestedHeadroomMet": false,
+            "orientation": "right",
+            "textOrWatermarkObserved": false,
+            "circularPreviewSizesPx": [
+              48,
+              64
+            ],
+            "circularCropReviewed": true,
+            "fullBleedCircularCropClipsHeadgear": true,
+            "facialFeaturesVisibleInCircle": true,
+            "chestAccessoryVisibleInCircle": true,
+            "smallProgramIntegrationTested": false,
+            "cropAnalysis": {
+              "method": "Pixels in the top 35% with maximum channel difference from #fff7e7 above 44. Measured against an inscribed circular mask, using each source pixel center. Negative clearance indicates clipping.",
+              "topMarginPx": 10,
+              "topMarginPercent": 0.8,
+              "requestedTopMarginPercent": 8,
+              "fullSizeCircle": {
+                "scale": 1,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 84,
+                "minUpperClearancePercentOfDiameter": -0.24
+              },
+              "insetCircle": {
+                "scale": 0.94,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 0,
+                "minUpperClearancePercentOfDiameter": 5.7
+              }
+            }
+          }
+        },
+        {
+          "assetId": "chibi-tree-frog-alchemist-portrait-v1",
+          "type": "library-review",
+          "observations": [
+            "树蛙炼金师朝左，兜帽、护目镜和琥珀药瓶可辨。画面左侧瞳孔竖向，右侧瞳孔横向，未达到双眼横瞳要求。无文字或边框，暖奶油底不透明。实际 1254×1254，偏离请求的 1024×1024。",
+            "镜框距顶约 20 像素，低于预期的 8% 留白。铺满裁圆会切到左上镜框。建议按框宽 94% 底部居中，避免外框压住药瓶底部。",
+            "检查了 48 与 64 像素圆形预览，表情和药瓶仍可辨。两眼方向偏差在大图上很明显，保留原图供复核。未做微信小程序实机验证。"
+          ],
+          "visualValidation": {
+            "visuallyReviewed": true,
+            "alphaVerified": true,
+            "opaqueBackgroundVerified": true,
+            "requestedSizeMet": false,
+            "productionReady": false,
+            "qualityStatus": "retained-with-notes",
+            "styleVerified": true,
+            "categoryVerified": true,
+            "headAndShoulders": true,
+            "subjectCount": 1,
+            "fullHeadVisibleInSquare": true,
+            "requestedHeadroomMet": false,
+            "orientation": "left",
+            "textOrWatermarkObserved": false,
+            "circularPreviewSizesPx": [
+              48,
+              64
+            ],
+            "circularCropReviewed": true,
+            "fullBleedCircularCropClipsHeadgear": true,
+            "facialFeaturesVisibleInCircle": true,
+            "chestAccessoryVisibleInCircle": true,
+            "smallProgramIntegrationTested": false,
+            "cropAnalysis": {
+              "method": "Pixels in the top 35% with maximum channel difference from #fff7e7 above 44. Measured against an inscribed circular mask, using each source pixel center. Negative clearance indicates clipping.",
+              "topMarginPx": 20,
+              "topMarginPercent": 1.59,
+              "requestedTopMarginPercent": 8,
+              "fullSizeCircle": {
+                "scale": 1,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 1436,
+                "minUpperClearancePercentOfDiameter": -1.05
+              },
+              "insetCircle": {
+                "scale": 0.94,
+                "anchor": "bottom-center",
+                "outsideUpperOutlinePixels": 0,
+                "minUpperClearancePercentOfDiameter": 4.72
+              }
+            },
+            "bothPupilsHorizontal": false
+          }
+        }
+      ],
+      "notes": [
+        "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+        "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+        "核对历史角色头像，查看 12 张已有 Q 版头像的缩略预览。本次选用穿山甲重甲守望者与树蛙炼金师，目标为 1024×1024 像素的暖奶油色不透明方形头像。",
+        "两种风格逐图登记，固定对照归入 dark-metal，头像扩展归入 chibi-fantasy。",
+        "保留全部原图及可见偏差，未重抽、缩放或修图。",
+        "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+      ],
+      "completedAt": "2026-12-28T04:34:42+08:00",
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "benchmarkAssets": 2,
+        "libraryAssets": 2,
+        "localDateTotalToolCalls": 4,
+        "attemptBudgetRespected": true,
+        "originalFilesPreserved": true,
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+        "browserVisualVerification": false,
+        "separateStyleSectionsVerified": true,
+        "comparisonDate": "2026-12-27",
+        "reviewedAt": "2026-12-28T04:34:42+08:00"
+      }
     }
   ]
 }
