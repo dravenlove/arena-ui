@@ -238,6 +238,8 @@
     "chibi-dune-wind-organ-arena-v1": "environments",
     "chibi-woodland-waterwheel-arena-v1": "environments",
     "chibi-pangolin-warden-portrait-v1": "portraits",
-    "chibi-tree-frog-alchemist-portrait-v1": "portraits"
+    "chibi-tree-frog-alchemist-portrait-v1": "portraits",
+    "chibi-empty-rook-reliquary-v1": "feedback",
+    "chibi-knight-victory-trophy-v1": "feedback"
   }
 }
