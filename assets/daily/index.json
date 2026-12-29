@@ -60879,6 +60879,514 @@
         "manualCallsThisRun": 4
       },
       "completedAt": "2026-12-29T11:09:59+08:00"
+    },
+    {
+      "id": "20261229-111751-chess-club",
+      "date": "2026-12-29",
+      "time": "11:17:51",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/29/20261229-111751-chess-club/manifest.json",
+      "kind": "manual-extension",
+      "status": "complete",
+      "styleId": "chibi-fantasy",
+      "themeId": "chess-club",
+      "startedAt": "2026-12-29T11:17:51+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "chibi-chess-cat-club-shop-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T11:17:57+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "4ab117dae71cf0a47b3b4f3a517ca0de50093ec3ba82634c0a69045dd0c275eb",
+          "resultObservedAt": "2026-12-29T11:18:47+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-shop-v1.png",
+          "sourceFile": "exec-cd2f811c-034f-47a2-9737-e463f5ec8924.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T11:18:53+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "chibi-chess-cat-club-daily-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T11:19:09+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "2ebf28dfffe8b4d8a195cc72a1549e7865a99e8cac9351da35d3eea1b95129a3",
+          "resultObservedAt": "2026-12-29T11:19:41+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-daily-v1.png",
+          "sourceFile": "exec-4298dd54-df95-4185-bb03-a9fc52123300.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T11:19:42+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-chess-cat-club-tasks-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T11:19:49+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d9bcf3411ec373cc181a6a1f53878d5e329c8d2db9b30ed0966e014282427e02",
+          "resultObservedAt": "2026-12-29T11:20:23+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-tasks-v1.png",
+          "sourceFile": "exec-c4a8a000-7e7a-4f66-90ad-a4f14708703e.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T11:20:24+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-chess-cat-club-ranks-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T11:22:40+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "494c09c9a6937899f054c8ff050b87e938d259122034b174088a9e477f352a74",
+          "resultObservedAt": "2026-12-29T11:24:20+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-ranks-v1.png",
+          "sourceFile": "exec-a7daacb6-5f70-4358-b43c-5721c4729cff.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T11:24:21+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "chibi-chess-cat-club-shop-v1",
+          "label": "棋室商城 · 奶糖喵的橱窗",
+          "group": "library",
+          "filename": "chibi-chess-cat-club-shop-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "shop",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-shop-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. \nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nTheme: honey peach, vanilla and vermilion, a tiny magical chess boutique in a pastel European village. Golden late morning light. In the header on the right a smiling IVORY kitten shopkeeper with a curled tuft, peach apron and teal bow tie, holding up a single handsome glossy golden chess knight like a treasure to show it to us, a tiny honey jar of paw-stamped gold coins beside it. A foreshortened ivory and cocoa checker-pattern counter under its paws doubles as the top of the large panel. Cozy scalloped red and ivory fabric sunshade sweeps in from the TOP RIGHT, delicate brass bell, a couple of ribbon-wrapped small parcels and tiny plants along the counter at the edge. Soft warm sky and distant hazy village roofs on the left. Rich amber and chestnut panel rim with restrained gold corner trim, warm pink paw-pad studs.",
+          "promptSha256": "4ab117dae71cf0a47b3b4f3a517ca0de50093ec3ba82634c0a69045dd0c275eb"
+        },
+        {
+          "id": "chibi-chess-cat-club-daily-v1",
+          "label": "每日签到 · 晨露礼盒",
+          "group": "library",
+          "filename": "chibi-chess-cat-club-daily-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "daily",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-daily-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: DAILY GIFT in a fresh spring orchard, luminous apricot sunrise, mint green and buttercup gold. A delighted milk-ivory kitten in a tiny mint-green kerchief on the RIGHT with one happy closed wink, round paws presenting a jewel-like mint gift box with a large glossy butter-yellow satin bow and a tiny gold chess pawn charm. A few tiny petals and dewdrops, soft leafy branches with small white daisies around the upper right and outer side edges, morning light filtering through. Airy pale lemon and mint sky across the upper left. The panel rim is light celadon green enamel with the same gold trim and little mint leaves and daisy corner studs. Everything feels dewy, fresh, lucky. No calendar page, no dates, no table, no squares, no daily streak graphics. Preserve a single large entirely empty cream panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "2ebf28dfffe8b4d8a195cc72a1549e7865a99e8cac9351da35d3eea1b95129a3"
+        },
+        {
+          "id": "chibi-chess-cat-club-tasks-v1",
+          "label": "每日任务 · 可可喵邮局",
+          "group": "library",
+          "filename": "chibi-chess-cat-club-tasks-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "tasks",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-tasks-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: DAILY MISSIONS, an adventurous kitten's airmail delivery station among drifting clouds. Bright cerulean and turquoise, honey gold and maple. Turn the kitten into the milk-chocolate COCOA BROWN kitten with lighter caramel muzzle, brown curled tuft and a tiny golden scarf, perky pointed ears and a teal messenger cap askew with one little gold wing emblem. On the RIGHT the bright-eyed kitten raises a sealed pale envelope with a ruby red wax paw stamp. A cylindrical map roll and tiny brass compass resting at the upper panel edge. Small red and ivory hot air balloon with a trailing ribbon in the distant sky at the far side. Vast soft blue sky to upper left, distant cream clouds. The narrow frame has saddle brown leather edging, tiny stitch details, blue and gold corner studs like a beautiful travel case. No writing on letters, no lines, no checkboxes or symbols in the cream panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "d9bcf3411ec373cc181a6a1f53878d5e329c8d2db9b30ed0966e014282427e02"
+        },
+        {
+          "id": "chibi-chess-cat-club-ranks-v1",
+          "label": "棋室排行 · 星夜金杯",
+          "group": "library",
+          "filename": "chibi-chess-cat-club-ranks-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "ranks",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-ranks-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: CHESS LEAGUE HALL OF FAME at an indigo starlight gala. Replace all daytime scenery with a deep velvety violet and navy night sky. Leave a softly glowing, richly DARK indigo area free of details at upper left for a light title. On the right the proud chocolate-brown kitten with caramel muzzle and little curled tuft, wearing a tiny gold crown and plum velvet royal cape, hugs a luminous two-handled gold trophy with a bold chess knight relief and a sapphire in its base. Kitten face and trophy both fully visible and distinct. Gold laurels, a few tiny gold confetti flecks, soft sparkling lights of a distant palace in the upper background and deep violet velvet drapes pulled to the top right edge. Ornate narrow royal amethyst enamel rim and thin polished gold trim with small gold star corner caps. Keep the interior of the one large vanilla panel bright and completely empty. No podiums, numbers, names, medals or chart elements on the panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "494c09c9a6937899f054c8ff050b87e938d259122034b174088a9e477f352a74"
+        }
+      ],
+      "assets": [
+        {
+          "id": "chibi-chess-cat-club-shop-v1",
+          "label": "棋室商城 · 奶糖喵的橱窗",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "shop",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-shop-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. \nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nTheme: honey peach, vanilla and vermilion, a tiny magical chess boutique in a pastel European village. Golden late morning light. In the header on the right a smiling IVORY kitten shopkeeper with a curled tuft, peach apron and teal bow tie, holding up a single handsome glossy golden chess knight like a treasure to show it to us, a tiny honey jar of paw-stamped gold coins beside it. A foreshortened ivory and cocoa checker-pattern counter under its paws doubles as the top of the large panel. Cozy scalloped red and ivory fabric sunshade sweeps in from the TOP RIGHT, delicate brass bell, a couple of ribbon-wrapped small parcels and tiny plants along the counter at the edge. Soft warm sky and distant hazy village roofs on the left. Rich amber and chestnut panel rim with restrained gold corner trim, warm pink paw-pad studs.",
+          "promptSha256": "4ab117dae71cf0a47b3b4f3a517ca0de50093ec3ba82634c0a69045dd0c275eb",
+          "path": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-shop-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2050983,
+          "sha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760",
+          "recordedAt": "2026-12-29T11:18:53+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T11:17:57+08:00",
+            "resultObservedAt": "2026-12-29T11:18:47+08:00"
+          },
+          "sourceFile": "exec-cd2f811c-034f-47a2-9737-e463f5ec8924.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          }
+        },
+        {
+          "id": "chibi-chess-cat-club-daily-v1",
+          "label": "每日签到 · 晨露礼盒",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "daily",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-daily-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: DAILY GIFT in a fresh spring orchard, luminous apricot sunrise, mint green and buttercup gold. A delighted milk-ivory kitten in a tiny mint-green kerchief on the RIGHT with one happy closed wink, round paws presenting a jewel-like mint gift box with a large glossy butter-yellow satin bow and a tiny gold chess pawn charm. A few tiny petals and dewdrops, soft leafy branches with small white daisies around the upper right and outer side edges, morning light filtering through. Airy pale lemon and mint sky across the upper left. The panel rim is light celadon green enamel with the same gold trim and little mint leaves and daisy corner studs. Everything feels dewy, fresh, lucky. No calendar page, no dates, no table, no squares, no daily streak graphics. Preserve a single large entirely empty cream panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "2ebf28dfffe8b4d8a195cc72a1549e7865a99e8cac9351da35d3eea1b95129a3",
+          "path": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-daily-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1915207,
+          "sha256": "8ae3151594644c864fcb4ce5c9bde3f71fbf06cb9d9d5c123d07f2eafda5d1dd",
+          "recordedAt": "2026-12-29T11:19:42+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T11:19:09+08:00",
+            "resultObservedAt": "2026-12-29T11:19:41+08:00"
+          },
+          "sourceFile": "exec-4298dd54-df95-4185-bb03-a9fc52123300.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760"
+        },
+        {
+          "id": "chibi-chess-cat-club-tasks-v1",
+          "label": "每日任务 · 可可喵邮局",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "tasks",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-tasks-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: DAILY MISSIONS, an adventurous kitten's airmail delivery station among drifting clouds. Bright cerulean and turquoise, honey gold and maple. Turn the kitten into the milk-chocolate COCOA BROWN kitten with lighter caramel muzzle, brown curled tuft and a tiny golden scarf, perky pointed ears and a teal messenger cap askew with one little gold wing emblem. On the RIGHT the bright-eyed kitten raises a sealed pale envelope with a ruby red wax paw stamp. A cylindrical map roll and tiny brass compass resting at the upper panel edge. Small red and ivory hot air balloon with a trailing ribbon in the distant sky at the far side. Vast soft blue sky to upper left, distant cream clouds. The narrow frame has saddle brown leather edging, tiny stitch details, blue and gold corner studs like a beautiful travel case. No writing on letters, no lines, no checkboxes or symbols in the cream panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "d9bcf3411ec373cc181a6a1f53878d5e329c8d2db9b30ed0966e014282427e02",
+          "path": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-tasks-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1975404,
+          "sha256": "217f20088857440ef1224b4d6b0461a3c1e1e208398aba82f1925c07107f21b0",
+          "recordedAt": "2026-12-29T11:20:24+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T11:19:49+08:00",
+            "resultObservedAt": "2026-12-29T11:20:23+08:00"
+          },
+          "sourceFile": "exec-c4a8a000-7e7a-4f66-90ad-a4f14708703e.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760"
+        },
+        {
+          "id": "chibi-chess-cat-club-ranks-v1",
+          "label": "棋室排行 · 星夜金杯",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "ranks",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-club-ranks-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: precise-object-edit. Image 1 is the edit target, a painted Cat Chess Room shop screen. Design a different screen for the SAME mobile game by repainting the header vignette and changing the border decorations and colorway as specified below. Preserve EXACT panel position, width, height, corner radii, inner blank cream area, hero position to the right and negative space on the upper left. Match the adorable kitten proportions, glossy dot eyes, tiny W mouth, peach cheeks, signature curl, caramel contours and premium tactile hand-painted 2.5D toy rendering. FULLY replace all shop merchandise, market items, shop counter display, striped shop canopy and merchant clothing with the new story. Keep the whole illustrated action above the panel.\nDeliver a single full-bleed portrait mobile game screen art layer, 1024x1536 PNG, 2:3 aspect, opaque, no phone mockup. Designed to receive live UI and localized text later. EXACTLY ONE generous, EMPTY vanilla cream parchment panel occupying the entire lower two thirds. Front view, perfectly straight horizontal and vertical edges, rounded corners, thin dimensional sculpted rim of honey gold and polished wood with little paw decorations ONLY AT THE CORNERS. Its top edge is one third down the image and it extends almost edge to edge and right down to the bottom with only small outside margins. Panel interior must be completely plain warm ivory and uncluttered, a softly shaded blank expanse. NO buttons, rows, dividers, grids, tabs, emblems or icons in this panel. No separate title plaque. \nAll illustrated action belongs in the UPPER THIRD of the canvas. Keep upper LEFT uncluttered and quiet, a soft area of bright atmospheric color reserved for a title to be overlaid. The delightful large hero kitten is on the RIGHT of the header, its face centered near x=73%, y=18% of the full canvas, ears complete. Hero props can peek up along the upper rim, never cover the interior. Continue the illustrated environment as a narrow border along the sides behind the panel. No human figures, text, lettering, letters, numbers, prices, pseudo-writing, logos, signatures, signs, labels or watermarks anywhere. The result must be a high-end finished illustrated UI background.\nNew theme: CHESS LEAGUE HALL OF FAME at an indigo starlight gala. Replace all daytime scenery with a deep velvety violet and navy night sky. Leave a softly glowing, richly DARK indigo area free of details at upper left for a light title. On the right the proud chocolate-brown kitten with caramel muzzle and little curled tuft, wearing a tiny gold crown and plum velvet royal cape, hugs a luminous two-handled gold trophy with a bold chess knight relief and a sapphire in its base. Kitten face and trophy both fully visible and distinct. Gold laurels, a few tiny gold confetti flecks, soft sparkling lights of a distant palace in the upper background and deep violet velvet drapes pulled to the top right edge. Ornate narrow royal amethyst enamel rim and thin polished gold trim with small gold star corner caps. Keep the interior of the one large vanilla panel bright and completely empty. No podiums, numbers, names, medals or chart elements on the panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "494c09c9a6937899f054c8ff050b87e938d259122034b174088a9e477f352a74",
+          "path": "assets/daily/2026/12/29/20261229-111751-chess-club/library/chibi-fantasy/chibi-chess-cat-club-ranks-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1947003,
+          "sha256": "a92652c7350b4833cf2d5ca78f8e672a7c9ed5bf0e1c19755bcff9406208ba7e",
+          "recordedAt": "2026-12-29T11:24:21+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T11:22:40+08:00",
+            "resultObservedAt": "2026-12-29T11:24:20+08:00"
+          },
+          "sourceFile": "exec-a7daacb6-5f70-4358-b43c-5721c4729cff.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "chibi-chess-cat-club-shop-v1",
+          "type": "library-review",
+          "observations": [
+            "奶糖喵在红白遮棚下展示金色棋马，左侧天空留给标题。下方为木质金边商品面板。",
+            "商品示例复用两张棋盘和两枚猫咪棋子。金币、价格和装备状态单独渲染。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.038,
+              0.032,
+              0.399,
+              0.17
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              252.2,
+              231.2,
+              196.3
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "保留整幅 2:3 竖版及四角，按布局文件叠加文字和控件。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-club-daily-v1",
+          "type": "library-review",
+          "observations": [
+            "奶糖喵在花园里捧着绿色礼盒，花朵与金色滚边围住面板。",
+            "前两日已领取，第三天可签到。七个奖励格由页面排布，第七日礼物横跨两列。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.035,
+              0.033,
+              0.38,
+              0.17
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              253.3,
+              235.0,
+              201.7
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "保留整幅 2:3 竖版及四角，按布局文件叠加文字和控件。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-club-tasks-v1",
+          "type": "library-review",
+          "observations": [
+            "可可喵戴着邮差帽，信封上有红色猫爪火漆。左侧热气球占用部分天空，标题向右上调整以露出气球。",
+            "四个任务使用独立的进度条和跳转或领奖按钮。状态由本地操作生成。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.115,
+              0.018,
+              0.343,
+              0.124
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              252.0,
+              232.8,
+              202.0
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "保留整幅 2:3 竖版及四角，按布局文件叠加文字和控件。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-club-ranks-v1",
+          "type": "library-review",
+          "observations": [
+            "夜色城堡、紫色舞台帷幕与金杯突出可可喵。月桂和奖杯局限于上方插画。",
+            "周榜与好友榜共用前三名领奖台，展示第四、第五与自己所在的行。周榜省略中间名次。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.036,
+              0.037,
+              0.387,
+              0.16
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              251.9,
+              231.1,
+              199.8
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "保留整幅 2:3 竖版及四角，按布局文件叠加文字和控件。"
+          }
+        }
+      ],
+      "notes": [
+        "猫咪棋室手动追加商城、每日签到、每日任务、排行榜，均归入 Q 版奇幻的界面参考。",
+        "以本批首张商城底图作为其余界面改绘来源，按实际结果分别保存原始 PNG。此前批次与自动化计划不变。",
+        "四张均为不透明竖屏底图，未烘焙标题、数值或控件。保留原尺寸及完整外框，使用 layout.json 中的位置叠加内容。",
+        "本地交互示例复用前批图集。金币、签到天数、任务进度与排行榜均为模拟数据，刷新后重置。未接入支付或后端，未做微信小程序实机测试。"
+      ],
+      "authorization": {
+        "type": "explicit-manual-addition",
+        "request": "继续生成一些猫咪棋室的Q版商城、每日签到、任务和排行榜界面素材",
+        "plannedAdditionalCalls": 4,
+        "callsAlreadyToday": 24
+      },
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "attempts": 4,
+        "originalFilesPreserved": true,
+        "styleArchiveVerified": true,
+        "newStyleId": "chibi-fantasy",
+        "noResampling": true,
+        "reviewedAt": "2026-12-29T11:30:06+08:00",
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged history page source",
+        "browserVisualVerification": true,
+        "browserScope": "Offline Chrome at widths 320, 390, 1500. Gallery and single views, purchase, equip, daily check-in, four mission rewards, week and friends lists, original art and reset. No WeChat device test.",
+        "previousRunsUnchanged": true,
+        "localDateTotalToolCalls": 28,
+        "scheduledCallsToday": 4,
+        "priorManualCallsToday": 20,
+        "manualCallsThisRun": 4
+      },
+      "completedAt": "2026-12-29T11:30:06+08:00"
     }
   ]
 }

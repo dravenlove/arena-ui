@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261229-111751-chess-club",
+  "styleId": "chibi-fantasy",
+  "origin": "top-left",
+  "rectOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "sourceRoot": "relative to layout.json",
+  "boxUnits": "normalized to source image",
+  "frameUnits": "PNG pixels",
+  "shop": {
+    "label": "棋室商城 · 奶糖喵的橱窗",
+    "source": "library/chibi-fantasy/chibi-chess-cat-club-shop-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "titleBox": [
+      0.038,
+      0.032,
+      0.399,
+      0.17
+    ],
+    "bodyBox": [
+      0.078,
+      0.369,
+      0.844,
+      0.565
+    ],
+    "assetId": "chibi-chess-cat-club-shop-v1",
+    "sha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760"
+  },
+  "daily": {
+    "label": "每日签到 · 晨露礼盒",
+    "source": "library/chibi-fantasy/chibi-chess-cat-club-daily-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "titleBox": [
+      0.035,
+      0.033,
+      0.38,
+      0.17
+    ],
+    "bodyBox": [
+      0.078,
+      0.369,
+      0.844,
+      0.565
+    ],
+    "assetId": "chibi-chess-cat-club-daily-v1",
+    "sha256": "8ae3151594644c864fcb4ce5c9bde3f71fbf06cb9d9d5c123d07f2eafda5d1dd"
+  },
+  "tasks": {
+    "label": "每日任务 · 可可喵邮局",
+    "source": "library/chibi-fantasy/chibi-chess-cat-club-tasks-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "titleBox": [
+      0.115,
+      0.018,
+      0.343,
+      0.124
+    ],
+    "bodyBox": [
+      0.078,
+      0.369,
+      0.844,
+      0.565
+    ],
+    "assetId": "chibi-chess-cat-club-tasks-v1",
+    "sha256": "217f20088857440ef1224b4d6b0461a3c1e1e208398aba82f1925c07107f21b0"
+  },
+  "ranks": {
+    "label": "棋室排行 · 星夜金杯",
+    "source": "library/chibi-fantasy/chibi-chess-cat-club-ranks-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "titleBox": [
+      0.036,
+      0.037,
+      0.387,
+      0.16
+    ],
+    "bodyBox": [
+      0.078,
+      0.369,
+      0.844,
+      0.565
+    ],
+    "assetId": "chibi-chess-cat-club-ranks-v1",
+    "sha256": "a92652c7350b4833cf2d5ca78f8e672a7c9ed5bf0e1c19755bcff9406208ba7e"
+  },
+  "buttons": {
+    "gold": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        50,
+        14,
+        1101,
+        320
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    },
+    "teal": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        50,
+        349,
+        1102,
+        321
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    },
+    "cream": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        50,
+        683,
+        1101,
+        322
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    }
+  },
+  "rewards": {
+    "coin": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        1203,
+        49,
+        276,
+        276
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    },
+    "star": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        1205,
+        383,
+        267,
+        253
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    },
+    "medal": {
+      "source": "../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "frame": [
+        1204,
+        681,
+        262,
+        339
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"
+    }
+  },
+  "boards": {
+    "caramel": {
+      "source": "../20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-milk-board-v1.png",
+      "frame": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "663aa8b6f3a9111bc0fc2505a4a7f8c1904d16cb4b8b6e33faadd37327be2e55"
+    },
+    "moon": {
+      "source": "../20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-moon-board-v1.png",
+      "frame": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "83f11c0978ac5a320daf7ba7c9dba0b5fa40603a18ebdeeec2bd37e291394af4"
+    }
+  },
+  "pieces": {
+    "wK": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        36,
+        8,
+        440,
+        1009
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wQ": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        545,
+        182,
+        451,
+        835
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wB": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        1065,
+        195,
+        419,
+        822
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wN": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        45,
+        80,
+        499,
+        869
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "wR": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        587,
+        245,
+        426,
+        704
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "wP": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        1091,
+        417,
+        376,
+        532
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "bK": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        34,
+        7,
+        444,
+        1009
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bQ": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        545,
+        179,
+        451,
+        837
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bB": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        1065,
+        192,
+        419,
+        824
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bN": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        45,
+        80,
+        501,
+        870
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    },
+    "bR": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        587,
+        245,
+        426,
+        704
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    },
+    "bP": {
+      "source": "../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        1089,
+        417,
+        379,
+        532
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    }
+  }
+}

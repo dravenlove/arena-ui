@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>猫咪棋室 · 棋室日常</title>
+<style>
+:root{
+  font:15px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:#4a291a;background:#f9eddc;color-scheme:light;
+  --line:#9e5c232f;--muted:#7c5841;--paper:#fffcf2
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  margin:0;min-height:100svh;padding:clamp(16px,4svh,54px) 3vw max(16px,env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse at 14% 0%,#fffdf4,transparent 60%),linear-gradient(120deg,#fcf0dc,#f0dabc)
+}
+h1,h2,p{margin:0}
+button{
+  appearance:none;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;
+  touch-action:manipulation;white-space:nowrap;-webkit-tap-highlight-color:transparent
+}
+button:hover:not(:disabled){filter:brightness(1.045)}
+button:focus-visible{outline:3px solid #008eac;outline-offset:2px}
+button:disabled{cursor:default}
+main{max-width:1700px;margin:auto}
+header,.brand,.tools,.toolbar,.tabs,footer,.caption,.row,.inline,.wallet,.toggle,.rank-switch,.title,.toast{
+  display:flex;align-items:center
+}
+header,footer,.caption,.row{justify-content:space-between}
+header{gap:14px;flex-wrap:wrap;padding-bottom:clamp(14px,2.6svh,28px);margin-bottom:clamp(18px,3.2svh,34px);border-bottom:1px solid var(--line)}
+.eyebrow{font:750 11px/1.4 system-ui;letter-spacing:.195em;color:#a34e17;margin-bottom:4px}
+h1{font-size:clamp(23px,2vw,32px);letter-spacing:.04em;line-height:1.2}
+h1 span{font-size:.51em;font-weight:550;letter-spacing:.03em;color:var(--muted);margin-left:12px;vertical-align:middle}
+.toolbar{gap:12px}
+.tools,.tabs{gap:8px;font-size:13px;font-weight:650}
+.tools button{padding:9px 15px;border-radius:24px;border:1px solid #9655114d;background:#fff9e9be}
+.tools button[aria-pressed=true]{background:#693619;color:#fff6de}
+.tabs{background:#67371111;padding:4px;gap:3px;border-radius:40px}
+.tabs button{border-radius:40px;padding:8px 16px;color:#805a40;line-height:1.5}
+.tabs button[aria-pressed=true]{color:#843a0b;background:var(--paper);box-shadow:0 2px 6px #562d0b24,0 0 0 1px #93501a12}
+#gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,1.48vw,28px)}
+article{min-width:0;position:relative}
+.stage{
+  position:relative;isolation:isolate;container-type:inline-size;width:100%;aspect-ratio:2/3;
+  border-radius:clamp(14px,1.55vw,24px);overflow:hidden;background:#fae3bc;
+  box-shadow:0 13px 28px -11px #48280b4e,0 2px 4px #67351b21,0 0 0 1px #a3652929
+}
+.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;pointer-events:none}
+.caption{width:100%;text-align:left;font-size:15px;font-weight:750;margin-top:16px;padding:0 3px;cursor:zoom-in}
+.caption em{font:750 12px/1.4 system-ui;color:#af621d;letter-spacing:.05em;margin-right:9px}
+.caption small,footer{font-size:12px;color:var(--muted);font-weight:500}
+footer{gap:10px;flex-wrap:wrap;margin-top:24px}
+#error{padding:10px 12px;border:1px solid var(--line);background:#fff9e9;border-radius:12px;margin-bottom:14px}
+[data-mode=single] #gallery{display:block;width:min(100%,max(360px,calc((100svh - 184px)*.6666667)),580px);margin:auto}
+[data-mode=single] article:not(.active),[data-mode=single] .caption,[data-mode=single] #hint{display:none}
+[data-mode=single] footer{justify-content:center}
+[data-raw=true] .overlay{visibility:hidden}
+#shop{--accent:#ad4c1b;--stroke:#6e2e13;--light:#fff3bf}
+#daily{--accent:#187566;--stroke:#15483f;--light:#fff4be}
+#tasks{--accent:#145e85;--stroke:#143b5b;--light:#fff2bc}
+#ranks{--accent:#77417e;--stroke:#482548;--light:#fff0bd}
+.overlay,.title,.panel{position:absolute}
+.overlay{inset:0}
+.title{
+  justify-content:center;container-type:size;line-height:1.18;
+  font-family:"Arial Rounded MT Bold","PingFang SC","Microsoft YaHei",sans-serif;
+  font-weight:1000;color:var(--light);white-space:nowrap;pointer-events:none
+}
+.title span{
+  display:inline-block;font-size:min(22.3cqw,69cqh);letter-spacing:.03em;
+  -webkit-text-stroke:.105em var(--stroke);paint-order:stroke fill;
+  text-shadow:0 .045em #ffbc48,0 .105em var(--stroke),0 .165em var(--stroke),0 .215em .18em #482b1994
+}
+.title span:first-child{transform:rotate(-6deg)}
+.title span:nth-child(2){transform:translateY(-.062em) rotate(3deg)}
+.title span:nth-child(3){transform:translateY(-.062em) rotate(-3deg)}
+.title span:last-child{transform:rotate(6deg)}
+.panel{
+  container-type:size;display:grid;font-variant-numeric:tabular-nums;font-weight:800;line-height:1.22;
+  color:#562c19;text-shadow:0 .025em #fff8dcba
+}
+.panel>*{min-width:0;min-height:0}
+.panel .row{font-size:min(5.15cqw,5.35cqh);line-height:1.15}
+.row small{font-weight:700;font-size:.78em;color:var(--muted)}
+.inline{gap:1.2cqw}
+.wallet{background:#633414;color:#ffefac;padding:.5cqh 3cqw .5cqh 1.1cqw;line-height:1.1;border-radius:9cqw;gap:1.25cqw;text-shadow:none;box-shadow:inset 0 0 0 .45cqw #99582e}
+.sprite{background-repeat:no-repeat;display:block;flex:none}
+.icon{height:100%;max-width:90%}
+.wallet .icon{height:5.95cqw}
+.skin{
+  display:flex;align-items:center;justify-content:center;gap:1cqw;
+  color:#57270a;font-weight:850;line-height:1;text-shadow:0 .07em .12em #fff9c5;
+  filter:drop-shadow(0 .48cqw .5cqw #6b3c1126);border-radius:9cqw
+}
+.skin:hover:not(:disabled){filter:brightness(1.045) drop-shadow(0 .5cqw .7cqw #65360831)}
+.skin:active:not(:disabled){transform:translateY(.4cqh) scale(.98)}
+.skin>*{transform:translateY(4%)}
+.skin.teal{color:#123b4c;text-shadow:0 .07em #ffffff8c}
+.skin:disabled{filter:saturate(.62)}
+.skin .icon{height:54%}
+.well{border:1px solid #d9ab7059;box-shadow:0 .45cqh #99580f12,inset 0 .4cqh #fffefa8c;background:linear-gradient(180deg,#fffef9ec,#fce7bec2);border-radius:4.5cqw}
+/* 商城 */
+#shop .panel{grid-template-rows:9% 88%;align-content:space-between}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:2.5cqh 3cqw}
+.product{display:grid;grid-template-rows:51% 17% 32%;padding:1.1cqh 0 1cqh;justify-items:center;align-items:center}
+.product b{white-space:nowrap;font-size:min(4.5cqw,4.75cqh)}
+.product .skin{height:100%;width:82%;font-size:min(4.55cqw,4.6cqh)}
+.product .visual{height:98%;width:100%;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 .7cqh .5cqh #703d1d26)}
+.product:nth-child(2),.product:nth-child(4){background:linear-gradient(#fffff8ed,#d6f2eed7);border-color:#86b9bf6b}
+.product .visual .icon{height:98%}
+/* 签到 */
+#daily .panel{grid-template-rows:9% 68% 17%;align-content:space-between}
+.streak em{font-size:1.22em;font-style:normal;color:var(--accent)}
+.week{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:2.5cqh 1.7cqw}
+.day{display:grid;grid-template-rows:25% 48% 27%;align-items:center;justify-items:center;position:relative}
+.day b{font-size:min(3.96cqw,4cqh);white-space:nowrap}
+.day span{font-size:min(4.5cqw,4.3cqh);white-space:nowrap}
+.day .icon{height:88%;max-width:none}
+.day.claimed{background:linear-gradient(#fffdf0de,#d5f0dcd9);color:#27684a;border-color:#76b89770}
+.claimed .icon{opacity:.48}
+.day.claimed span{font-size:min(3.74cqw,4cqh)}
+.day.today{color:#783908;border-color:#ff9f13;box-shadow:inset 0 0 0 .55cqw #ffc443,0 .6cqh 1.7cqh #dc830c38;background:linear-gradient(#fffbed,#ffdc78)}
+.day.big{grid-column:span 2;background:linear-gradient(140deg,#fff7df,#ffd8a2);border-color:#eca650}
+.big .inline{height:100%;justify-content:center}
+#checkIn{height:100%;width:66%;justify-self:center;font-size:min(5.7cqw,6cqh)}
+/* 任务 */
+#tasks .panel{grid-template-rows:9% repeat(4,20.45%);align-content:space-between}
+.task{
+  display:grid;grid-template-columns:13% 49% 32%;gap:3%;align-items:center;
+  padding:0 2.1cqw;border-radius:3.8cqw
+}
+.task .icon{height:auto;max-height:14cqh;width:auto;max-width:100%;align-self:center;justify-self:center}
+.task .icon{height:11.4cqh}
+.task .label{font-size:min(4.44cqw,4.55cqh);white-space:nowrap}
+.task .metric{margin-top:1.7cqh;display:flex;align-items:center;gap:1.5cqw;font-size:min(3.7cqw,3.8cqh);color:var(--accent);line-height:1}
+.track{height:2.6cqh;flex:1;border-radius:4cqw;overflow:hidden;background:#7d4f2526;box-shadow:inset 0 .45cqh .6cqh #80482121}
+.track i{height:100%;display:block;border-radius:inherit;background:linear-gradient(#96f0ff,#30b4d7);box-shadow:inset 0 0 0 .33cqw #02729b4d}
+.done .track i{background:linear-gradient(#b7efa1,#65be87);box-shadow:inset 0 0 0 .33cqw #217c4340}
+.task .skin{width:100%;height:60%;font-size:min(4.08cqw,4.3cqh)}
+.task .skin .icon{height:52%}
+/* 排行榜 */
+#ranks .panel{grid-template-rows:11% 41% 39%;align-content:space-between}
+.rank-switch{justify-self:center;padding:.75cqh;width:75%;border-radius:10cqw;background:#65212813;box-shadow:inset 0 .35cqh .6cqh #69222a17}
+.rank-switch button{font-size:min(4.52cqw,4.65cqh);height:100%;width:50%;border-radius:8cqw;color:var(--muted);font-weight:800}
+.rank-switch [aria-pressed=true]{background:linear-gradient(#fff6ae,#ffb940);box-shadow:0 .52cqh .75cqh #86451926,inset 0 0 0 .3cqw #cc7d2466;color:#633015}
+.podium{display:flex;align-items:end;justify-content:space-between}
+.winner{width:32%;height:85%;display:grid;grid-template-rows:51% 29% 20%;align-items:center;justify-items:center;position:relative;background:linear-gradient(transparent 27%,#fffcf1d1 27%,var(--tint));border-radius:4cqw}
+.winner .icon{height:100%;filter:drop-shadow(0 .65cqh .55cqh #5b301f33)}
+.winner.first{height:100%;--tint:#ffda6e}
+.winner.second{--tint:#c2e0eb}
+.winner.third{--tint:#ffc191}
+.winner b{font-size:min(4.3cqw,4.25cqh);white-space:nowrap;align-self:end}
+.winner small{font-size:min(3.91cqw,3.88cqh);white-space:nowrap;color:#633714}
+.place{position:absolute;left:3.5%;top:33%;display:flex;justify-content:center;align-items:center;width:7.4cqw;aspect-ratio:1;border-radius:50%;background:var(--tint);border:.52cqw solid #fffbeb;font-size:4.15cqw;font-weight:900;box-shadow:0 .35cqh .8cqh #7d49212b}
+.ladder{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:.8cqh}
+.player{display:grid;align-items:center;grid-template-columns:12% 14% 49% 25%;padding:0 3cqw 0 1cqw;background:#efd8b352;border-radius:3cqw;font-size:min(4.4cqw,4.55cqh)}
+.player .icon{height:9.65cqh;justify-self:center}
+.player small{font:inherit;text-align:center}
+.player strong{text-align:right}
+.player.mine{background:linear-gradient(95deg,#c7f5ed,#e0faf9);box-shadow:inset 0 0 0 .44cqw #6ccbc5;color:#155650}
+.toast{
+  position:absolute;z-index:3;top:24%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;
+  padding:2.1cqw 4cqw;color:#fffdee;background:#442412ef;border-radius:12cqw;font-size:4.2cqw;font-weight:700;
+  pointer-events:none;box-shadow:0 1cqw 3cqw #4b251733
+}
+@media(min-width:791px) and (max-width:1139px){
+  [data-mode=gallery] main{max-width:920px}
+  #gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .toolbar{flex-wrap:wrap}.tabs button{padding:7px 12px}
+}
+@media(max-width:790px){
+  .skin,.rank-switch button{position:relative}
+  .skin::before,.rank-switch button::before{content:"";position:absolute;inset:50% 0 auto;transform:translateY(-50%);height:max(100%,42px)}
+  .product .skin::before{height:max(100%,38px)}
+  body{padding:14px 3.2vw max(16px,env(safe-area-inset-bottom))}
+  main{max-width:560px}
+  header{gap:11px;margin-bottom:12px;padding-bottom:0;border:0;display:grid;grid-template-columns:1fr auto}
+  h1{font-size:clamp(18px,5.1vw,24px)}
+  .eyebrow,h1 span,#overview{display:none}
+  .toolbar{display:contents}
+  .tabs{grid-column:1/-1;grid-row:2}
+  .tabs button{padding:7px 0;flex:1;font-size:13px}
+  .tools{gap:6px}
+  .tools button{font-size:12px;padding:7px 11px}
+  [data-mode=single] #gallery{width:min(100%,max(320px,calc((100svh - 165px)*.6666667)))}
+  .stage{border-radius:16px}
+  .caption{display:none}
+  footer{margin-top:14px}
+}
+</style>
+</head>
+<body data-mode="gallery" data-raw="false" data-ready="false">
+<main>
+  <header>
+    <div>
+      <p class="eyebrow">ARENA UI &nbsp; / &nbsp; CAT CHESS</p>
+      <h1>猫咪棋室<span>棋室日常</span></h1>
+    </div>
+    <div class="toolbar">
+      <nav class="tabs" aria-label="选择界面">
+        <button id="overview">总览</button>
+        <button data-scene="shop">商城</button>
+        <button data-scene="daily">签到</button>
+        <button data-scene="tasks">任务</button>
+        <button data-scene="ranks">排行榜</button>
+      </nav>
+      <div class="tools">
+        <button id="raw" aria-pressed="false">只看原画</button>
+        <button id="reset">重置</button>
+      </div>
+    </div>
+  </header>
+  <p id="error" role="alert" hidden>部分素材未能载入，请检查原画和图集路径。</p>
+  <div id="gallery"></div>
+  <footer><span>离线演示 · 金币与排名均为示例，刷新后重置</span><span id="hint">点击屏幕下方标题可展开单屏</span></footer>
+</main>
+<script>
+'use strict';
+const atlas = {"schemaVersion":1,"runId":"20261229-111751-chess-club","styleId":"chibi-fantasy","origin":"top-left","rectOrder":["x","y","width","height"],"sourceRoot":"relative to layout.json","boxUnits":"normalized to source image","frameUnits":"PNG pixels","shop":{"label":"棋室商城 · 奶糖喵的橱窗","source":"library/chibi-fantasy/chibi-chess-cat-club-shop-v1.png","size":[1024,1536],"titleBox":[0.038,0.032,0.399,0.17],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-club-shop-v1","sha256":"547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760"},"daily":{"label":"每日签到 · 晨露礼盒","source":"library/chibi-fantasy/chibi-chess-cat-club-daily-v1.png","size":[1024,1536],"titleBox":[0.035,0.033,0.38,0.17],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-club-daily-v1","sha256":"8ae3151594644c864fcb4ce5c9bde3f71fbf06cb9d9d5c123d07f2eafda5d1dd"},"tasks":{"label":"每日任务 · 可可喵邮局","source":"library/chibi-fantasy/chibi-chess-cat-club-tasks-v1.png","size":[1024,1536],"titleBox":[0.115,0.018,0.343,0.124],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-club-tasks-v1","sha256":"217f20088857440ef1224b4d6b0461a3c1e1e208398aba82f1925c07107f21b0"},"ranks":{"label":"棋室排行 · 星夜金杯","source":"library/chibi-fantasy/chibi-chess-cat-club-ranks-v1.png","size":[1024,1536],"titleBox":[0.036,0.037,0.387,0.16],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-club-ranks-v1","sha256":"a92652c7350b4833cf2d5ca78f8e672a7c9ed5bf0e1c19755bcff9406208ba7e"},"buttons":{"gold":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,14,1101,320],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"teal":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,349,1102,321],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"cream":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,683,1101,322],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"}},"rewards":{"coin":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1203,49,276,276],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"star":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1205,383,267,253],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"medal":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1204,681,262,339],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"}},"boards":{"caramel":{"source":"../20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-milk-board-v1.png","frame":[0,0,1254,1254],"size":[1254,1254],"sha256":"663aa8b6f3a9111bc0fc2505a4a7f8c1904d16cb4b8b6e33faadd37327be2e55"},"moon":{"source":"../20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-moon-board-v1.png","frame":[0,0,1254,1254],"size":[1254,1254],"sha256":"83f11c0978ac5a320daf7ba7c9dba0b5fa40603a18ebdeeec2bd37e291394af4"}},"pieces":{"wK":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[36,8,440,1009],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wQ":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[545,182,451,835],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wB":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[1065,195,419,822],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wN":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[45,80,499,869],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"wR":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[587,245,426,704],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"wP":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[1091,417,376,532],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"bK":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[34,7,444,1009],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bQ":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[545,179,451,837],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bB":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[1065,192,419,824],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bN":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[45,80,501,870],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"},"bR":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[587,245,426,704],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"},"bP":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[1089,417,379,532],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"}}};
+const $ = id => document.getElementById(id);
+const narrow = matchMedia('(max-width:790px)');
+const screens = {shop:'棋室商城',daily:'每日签到',tasks:'每日任务',ranks:'排行榜'};
+const products = [
+  ['boards','caramel','焦糖棋盘',220],['boards','moon','月光棋盘',320],
+  ['pieces','wQ','奶霜王后',120],['pieces','bN','黑糖骑士',180]
+];
+const ranks = {
+  week: [['wK','云朵大王',2650],['bQ','乌龙茶',2460],['wN','奶盖喵',2380],['bB','小布丁',2110],['bK','黑芝麻',1890]],
+  friends: [['bK','黑芝麻',1890],['wN','小鱼干',1820],['bB','团子',1760],['wK','栗子酥',1710],['bQ','可可',1690]]
+};
+const newState = () => ({coins:860,paid:new Set(),worn:{},checkIn:false,shopped:false,friends:false,claimed:new Set(),board:'week'});
+let state = newState(), active = 'shop', overview = !narrow.matches;
+const timers = {};
+function box([x,y,w,h]) {
+  return `left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%`;
+}
+function frame({size:[W,H],frame:[x,y,w,h],source}) {
+  return `background-image:url('${source}');background-size:${W/w*100}% ${H/h*100}%;background-position:${x/(W-w||1)*100}% ${y/(H-h||1)*100}%`;
+}
+function icon(item) {
+  return `<i class="sprite icon" aria-hidden="true" style="aspect-ratio:${item.frame[2]}/${item.frame[3]};${frame(item)}"></i>`;
+}
+function action(color,label,attrs,withCoin=false) {
+  return `<button class="sprite skin ${color}" ${attrs} style="${frame(atlas.buttons[color])}">${withCoin?icon(atlas.rewards.coin):''}<span>${label}</span></button>`;
+}
+function wallet() {
+  return `<span class="wallet" aria-label="金币余额 ${state.coins}">${icon(atlas.rewards.coin)}${state.coins}</span>`;
+}
+function scene(key,index) {
+  const art = atlas[key], name = screens[key];
+  return `<article id="${key}" aria-label="${name}">
+    <div class="stage" style="aspect-ratio:${art.size[0]}/${art.size[1]}">
+      <img class="scene" src="${art.source}" alt="${name}原画">
+      <div class="overlay">
+        <h2 class="title" style="${box(art.titleBox)}">${Array.from(name,c=>`<span>${c}</span>`).join('')}</h2>
+        <div class="panel" style="${box(art.bodyBox)}"></div>
+        <div class="toast" role="status" hidden></div>
+      </div>
+    </div>
+    <button class="caption" data-open="${key}"><span><em>0${index+1}</em>${name}</span><small>展开 ↗</small></button>
+  </article>`;
+}
+function shop() {
+  return `<div class="row"><b>精选装扮</b>${wallet()}</div>
+    <div class="products">${products.map(([type,key,title,price])=>{
+      const paid = state.paid.has(key), worn = state.worn[type]===key;
+      const name = worn ? '已装备' : paid ? '装备' : price;
+      return `<div class="product well">
+        <div class="visual">${icon(atlas[type][key])}</div><b>${title}</b>
+        ${action(worn?'cream':paid?'teal':'gold',name,`data-item="${key}" aria-label="${paid?name+title:`购买${title}，${price}金币`}" ${worn?'disabled':''}`,!paid)}
+      </div>`;
+    }).join('')}</div>`;
+}
+function daily() {
+  const signed = state.checkIn;
+  const gifts = [['coin',60],['star',2],['coin',120],['star',5],['coin',180],['medal',1],['medal',300]];
+  return `<div class="row"><b class="streak">连续签到 <em>${signed?3:2}</em> 天</b>${wallet()}</div>
+    <div class="week">${gifts.map(([kind,count],i)=>{
+      const claimed = i<2 || i===2&&signed;
+      const big = i===6;
+      const image = icon(atlas.rewards[kind]);
+      return `<div class="day well ${claimed?'claimed':i===2?'today':big?'big':''}">
+        <b>${big?'第 7 天 · 大礼':`第 ${i+1} 天`}</b>
+        ${big?`<div class="inline">${image}${icon(atlas.rewards.coin)}</div>`:image}
+        <span>${claimed?'已领取':big?'勋章 + 300 金':`×${count}`}</span>
+      </div>`;
+    }).join('')}</div>
+    ${action(signed?'cream':'gold',signed?'今日已签到':'签到 +120',`id="checkIn" ${signed?'disabled':''}`,!signed)}`;
+}
+function missions() {
+  return [
+    ['login','登录棋室','star',1,1,30,''],
+    ['daily','连续签到三天','coin',state.checkIn?3:2,3,60,'去签到'],
+    ['shop','逛逛商城','coin',+state.shopped,1,40,'去商城'],
+    ['ranks','查看好友榜','medal',+state.friends,1,50,'去查看']
+  ];
+}
+function tasks() {
+  return `<div class="row"><b>今日奖励 <small>已领 ${state.claimed.size}/4</small></b>${wallet()}</div>`+
+    missions().map(([key,title,kind,now,goal,value,link])=>{
+      const done = now===goal, claimed = state.claimed.has(key);
+      const button = claimed?'已领取':done?`+${value}`:link;
+      return `<div class="task well ${done?'done':''}">${icon(atlas.rewards[kind])}
+        <div><div class="label">${title}</div>
+        <div class="metric"><div class="track"><i style="width:${now/goal*100}%"></i></div>${now}/${goal}</div></div>
+        ${action(claimed?'cream':done?'gold':'teal',button,`data-task="${key}" aria-label="${done&&!claimed?`领取${value}金币`:button}，${title}" ${claimed?'disabled':''}`,done&&!claimed)}
+      </div>`;
+    }).join('');
+}
+function ladder() {
+  const list = ranks[state.board];
+  const self = [state.worn.pieces||'wB','我',1650];
+  return `<div class="rank-switch" role="group" aria-label="榜单">
+      <button data-board="week" aria-pressed="${state.board==='week'}">本周榜</button>
+      <button data-board="friends" aria-pressed="${state.board==='friends'}">好友榜</button>
+    </div>
+    <div class="podium">${[1,0,2].map(i=>{
+      const [piece,name,points] = list[i];
+      return `<div class="winner ${['first','second','third'][i]}">${icon(atlas.pieces[piece])}
+        <span class="place">${i+1}</span><b>${name}</b><small>${points} 分</small></div>`;
+    }).join('')}</div>
+    <div class="ladder">${[...list.slice(3),self].map(([piece,name,points],i)=>`
+      <div class="player ${i===2?'mine':''}"><small>${i===2&&state.board==='week'?18:i+4}</small>
+        ${icon(atlas.pieces[piece])}<b>${name}</b><strong>${points}</strong></div>`).join('')}</div>`;
+}
+function render() {
+  const focus = document.activeElement;
+  const prev = focus.closest('.panel') ? (focus.id?`#${focus.id}`:Object.keys(focus.dataset).map(k=>`[data-${k}="${focus.dataset[k]}"]`).join('')):'';
+  document.body.dataset.mode = overview?'gallery':'single';
+  $('overview').setAttribute('aria-pressed',overview);
+  document.querySelectorAll('[data-scene]').forEach(tab=>tab.setAttribute('aria-pressed',!overview&&tab.dataset.scene===active));
+  for(const [key,draw] of Object.entries({shop,daily,tasks,ranks:ladder})) {
+    $(key).classList.toggle('active',key===active);
+    $(key).querySelector('.panel').innerHTML = draw();
+  }
+  if(prev) document.querySelector(prev)?.focus({preventScroll:true});
+}
+function toast(key,label) {
+  const target = $(key).querySelector('.toast');
+  clearTimeout(timers[key]);
+  target.textContent = label;
+  target.hidden = false;
+  timers[key] = setTimeout(()=>target.hidden=true,1650);
+}
+function openScene(key) {
+  if(key==='shop' && document.body.dataset.raw==='false') state.shopped=true;
+  active = key;
+  overview = false;
+  render();
+  window.scrollTo(0,0);
+}
+function raw(value) {
+  document.body.dataset.raw = value;
+  $('raw').setAttribute('aria-pressed',value);
+  $('raw').textContent = value?'显示界面':'只看原画';
+}
+function buy(key) {
+  const [type,,name,cost] = products.find(p=>p[1]===key);
+  state.shopped = true;
+  if(state.paid.has(key)) {
+    state.worn[type] = key;
+    toast('shop',`已装备${name}`);
+  } else if(state.coins>=cost) {
+    state.coins -= cost;
+    state.paid.add(key);
+    toast('shop',`${name}已入手`);
+  } else toast('shop','金币不足，去做任务吧');
+  render();
+}
+function claim(key) {
+  const [,,,now,goal,value] = missions().find(m=>m[0]===key);
+  if(now<goal) return openScene(key);
+  if(state.claimed.has(key)) return;
+  state.claimed.add(key);
+  state.coins += value;
+  render();
+  toast('tasks',`奖励到账 +${value} 金币`);
+}
+$('gallery').innerHTML = Object.keys(screens).map(scene).join('');
+document.querySelector('main').addEventListener('click',event=>{
+  const button = event.target.closest('button');
+  if(!button || button.disabled) return;
+  const {scene,open,item,task,board} = button.dataset;
+  if(open||scene) return openScene(open||scene);
+  if(button.id==='raw') return raw(document.body.dataset.raw!=='true');
+  if(button.id==='overview') overview = true;
+  if(button.id==='reset') {
+    state = newState();
+    raw(false);
+    document.querySelectorAll('.toast').forEach(t=>t.hidden=true);
+    toast(overview?'shop':active,'已重置');
+  }
+  if(item) return buy(item);
+  if(task) return claim(task);
+  if(button.id==='checkIn'&&!state.checkIn) {
+    state.checkIn = true;
+    state.coins += 120;
+    toast('daily','签到成功 +120 金币');
+  }
+  if(board) {
+    state.board = board;
+    if(board==='friends') state.friends = true;
+  }
+  render();
+});
+narrow.addEventListener('change',()=>{
+  if(narrow.matches) overview = false;
+  render();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!narrow.matches) {overview = true;render();}
+});
+render();
+const resources = [ ...Object.keys(screens).map(key=>atlas[key]), ...[atlas.buttons,atlas.rewards,atlas.pieces,atlas.boards].flatMap(group=>Object.values(group)) ];
+Promise.all([...new Set(resources.map(item=>item.source))].map(source=>{
+  const image = new Image();
+  image.src = source;
+  return image.decode();
+})).then(()=>document.body.dataset.ready='true').catch(()=>{
+  document.body.dataset.ready='error';
+  $('error').hidden=false;
+});
+</script>
+</body>
+</html>

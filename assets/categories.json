@@ -260,6 +260,10 @@
     "chibi-chess-cat-sunroom-v1": "interface",
     "chibi-chess-cat-moon-search-v1": "interface",
     "chibi-chess-cat-result-panel-v1": "feedback",
-    "chibi-chess-cat-action-rewards-v1": "interface"
+    "chibi-chess-cat-action-rewards-v1": "interface",
+    "chibi-chess-cat-club-shop-v1": "interface",
+    "chibi-chess-cat-club-daily-v1": "interface",
+    "chibi-chess-cat-club-tasks-v1": "interface",
+    "chibi-chess-cat-club-ranks-v1": "interface"
   }
 }

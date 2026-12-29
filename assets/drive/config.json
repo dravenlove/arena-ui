@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3419740
+      "size": 3464315
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 10988
+      "size": 11191
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 211947
+      "size": 218746
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-105510-chess-lobby",
-    "folderId": "1vSMb9K2qFo0AflctJs2O7cF5p6MkUuoi",
+    "runId": "20261229-111751-chess-club",
+    "folderId": "1jl81nKN24POd9vaaqmyjvePlNEcsu9KN",
     "styleFolders": {
-      "chibi-fantasy": "1eNdfuzrXLNUgh4MJfgaEXkq8kyxZDx3M"
+      "chibi-fantasy": "1ad011vEZRBeZIado1h1obgnI2gtwXYXG"
     },
-    "manifestFileId": "1v1jqbt913K7jl4fVHMWpwXKqwFETCYiZ"
+    "manifestFileId": "149DL8HBiTjpGDQII4i7x2qLoH43_0Zd-"
   }
 }
