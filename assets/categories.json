@@ -240,6 +240,10 @@
     "chibi-pangolin-warden-portrait-v1": "portraits",
     "chibi-tree-frog-alchemist-portrait-v1": "portraits",
     "chibi-empty-rook-reliquary-v1": "feedback",
-    "chibi-knight-victory-trophy-v1": "feedback"
+    "chibi-knight-victory-trophy-v1": "feedback",
+    "chibi-chess-search-pawn-v1": "feedback",
+    "chibi-chess-draw-balance-v1": "feedback",
+    "chibi-chess-fallen-king-v1": "feedback",
+    "chibi-chess-promotion-crown-v1": "feedback"
   }
 }

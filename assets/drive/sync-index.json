@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-29T04:43:19+08:00",
+  "lastSyncedAt": "2026-12-29T09:38:42+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1210,6 +1210,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "3cfd9a906c6a36fe5c9b7d0b5af908538c28c9b0b5788e5d59123d2daf7769a3",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261229-093020-chess-feedback",
+      "date": "2026-12-29",
+      "assetCount": 4,
+      "sourceManifestSha256": "ab8917d778eaadc9a58a078a594c626c06162f4a6dd43a465fda0d4ee5a7e8dd",
+      "fileName": "2026-12-29__20261229-093020-chess-feedback__manual-extension.zip",
+      "bytes": 2962719,
+      "sha256": "952d8767cbbb5b5500a02afcf0319f54472a6736553c424a4e075d52e1c2ec82",
+      "md5": "1fa479866ee5f72dc1e1f31f91ed4e1a",
+      "driveFileId": "1z_vmO7CGCfp4Eb_78Re9xQHPraVXqrxI",
+      "driveUrl": "https://drive.google.com/file/d/1z_vmO7CGCfp4Eb_78Re9xQHPraVXqrxI/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-29T01:37:48.548Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "952d8767cbbb5b5500a02afcf0319f54472a6736553c424a4e075d52e1c2ec82",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -3182,6 +3201,74 @@
       "remoteChecksum": "08cbe1c381e7da025bf8590b1dab1f07394171f1657f4f722f6d6ef00e87f83f",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-search-pawn-v1",
+      "runId": "20261229-093020-chess-feedback",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "sha256": "0588c9d0b9ad1912bf661436c9c0f50b90e464d92de62732699af2b6ed87716d",
+      "driveFileId": "1E9TYwn2BXy-KjKxii4wSQRx3l0pBoGcQ",
+      "driveUrl": "https://drive.google.com/file/d/1E9TYwn2BXy-KjKxii4wSQRx3l0pBoGcQ/view?usp=drivesdk",
+      "bytes": 1017617,
+      "parentFolderId": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_",
+      "uploadedAt": "2026-12-29T01:37:51.834Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "0588c9d0b9ad1912bf661436c9c0f50b90e464d92de62732699af2b6ed87716d",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-draw-balance-v1",
+      "runId": "20261229-093020-chess-feedback",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "sha256": "4b5555c6e9189ecddd47f17dea9a75cde85b4ccea60079d67ac6471c977e1de2",
+      "driveFileId": "1zGZTMdwE-a6Vv-uPNg9Ik1IzyEw9L_V1",
+      "driveUrl": "https://drive.google.com/file/d/1zGZTMdwE-a6Vv-uPNg9Ik1IzyEw9L_V1/view?usp=drivesdk",
+      "bytes": 632062,
+      "parentFolderId": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_",
+      "uploadedAt": "2026-12-29T01:37:43.336Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "4b5555c6e9189ecddd47f17dea9a75cde85b4ccea60079d67ac6471c977e1de2",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-fallen-king-v1",
+      "runId": "20261229-093020-chess-feedback",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "sha256": "edae52aba5917f36547267882ecbc4a1df85ebb8e60d3a79e3f566134137bdb1",
+      "driveFileId": "1yxTzASAUtTZu-nDrbmeqbszwti_lzRFm",
+      "driveUrl": "https://drive.google.com/file/d/1yxTzASAUtTZu-nDrbmeqbszwti_lzRFm/view?usp=drivesdk",
+      "bytes": 812676,
+      "parentFolderId": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_",
+      "uploadedAt": "2026-12-29T01:38:05.280Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "edae52aba5917f36547267882ecbc4a1df85ebb8e60d3a79e3f566134137bdb1",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-promotion-crown-v1",
+      "runId": "20261229-093020-chess-feedback",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "sha256": "256b5eb5077c8dd03b08fbe204491f1e94a7360189d842540e9ad71627abb65e",
+      "driveFileId": "1uVvaifzqchpDwet62uU82srjIuix5bws",
+      "driveUrl": "https://drive.google.com/file/d/1uVvaifzqchpDwet62uU82srjIuix5bws/view?usp=drivesdk",
+      "bytes": 783421,
+      "parentFolderId": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_",
+      "uploadedAt": "2026-12-29T01:38:01.257Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "256b5eb5077c8dd03b08fbe204491f1e94a7360189d842540e9ad71627abb65e",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -3899,6 +3986,44 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "343970b1ac55501442891ee3ec7a6d99737481d7fc7d7ce17699f13cc742b35d",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261229-093020-chess-feedback",
+      "folderId": "11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
+      "folderUrl": "https://drive.google.com/drive/folders/11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
+      "styleFolders": {
+        "chibi-fantasy": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "ab8917d778eaadc9a58a078a594c626c06162f4a6dd43a465fda0d4ee5a7e8dd",
+          "driveFileId": "1Ze24qofp_mAF2fb5cSG62H897kwdQgFC",
+          "driveUrl": "https://drive.google.com/file/d/1Ze24qofp_mAF2fb5cSG62H897kwdQgFC/view?usp=drivesdk",
+          "bytes": 43848,
+          "parentFolderId": "11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
+          "uploadedAt": "2026-12-29T01:37:56.580Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "ab8917d778eaadc9a58a078a594c626c06162f4a6dd43a465fda0d4ee5a7e8dd",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "layout.json",
+          "sha256": "fdf0c8936f05186277b6577fa74dd18e057b23e3f34e87e3ec5197c8b3eabbbe",
+          "driveFileId": "1vmFDCg_KOh6Ye89lv9WRnFfIMA0Ef4Vu",
+          "driveUrl": "https://drive.google.com/file/d/1vmFDCg_KOh6Ye89lv9WRnFfIMA0Ef4Vu/view?usp=drivesdk",
+          "bytes": 2583,
+          "parentFolderId": "11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
+          "uploadedAt": "2026-12-29T01:38:10.564Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "fdf0c8936f05186277b6577fa74dd18e057b23e3f34e87e3ec5197c8b3eabbbe",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }

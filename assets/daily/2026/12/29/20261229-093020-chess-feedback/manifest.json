@@ -1,0 +1,897 @@
+{
+  "id": "20261229-093020-chess-feedback",
+  "date": "2026-12-29",
+  "time": "09:30:20",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/29/20261229-093020-chess-feedback/manifest.json",
+  "kind": "manual-extension",
+  "status": "complete",
+  "styleId": "chibi-fantasy",
+  "themeId": "chess-feedback",
+  "startedAt": "2026-12-29T09:30:20+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "chibi-chess-search-pawn-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T09:30:36+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "4d680baf6601f6e9df75c26a16aab3114e08f90fe134647e37ccad7dd006ded4",
+      "resultObservedAt": "2026-12-29T09:31:15+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-search-pawn-v1.png",
+      "sourceFile": "exec-b3236a2a-b140-4ccc-929b-5c461f059359.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T09:31:17+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "chibi-chess-draw-balance-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T09:31:24+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "503366e099b613db1314df1453d66e00abb0123f3a9d3544ed732b3fbc650fbd",
+      "resultObservedAt": "2026-12-29T09:32:04+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-draw-balance-v1.png",
+      "sourceFile": "exec-241e044b-f6c4-43d6-89e4-848ffaf06c6c.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T09:32:07+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-chess-fallen-king-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T09:32:15+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "02c764d6a8b1ff4ee74f80e78657750b1cd4bee0d68aff961f1d2118ab5b2549",
+      "resultObservedAt": "2026-12-29T09:32:57+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-fallen-king-v1.png",
+      "sourceFile": "exec-a735ba93-f105-48a9-8293-f8ec91510398.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T09:33:04+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-chess-promotion-crown-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T09:33:13+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "ebb1d9bf14d64c457f290491dd1ddf89270d8f7ec57dc318f386aff44e5ea210",
+      "resultObservedAt": "2026-12-29T09:33:50+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-promotion-crown-v1.png",
+      "sourceFile": "exec-cb4d3443-4f9d-48c7-a196-756f154738a9.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T09:33:52+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "chibi-chess-search-pawn-v1",
+      "label": "匹配中 · 寻棋放大镜",
+      "group": "library",
+      "filename": "chibi-chess-search-pawn-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "matching",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-search-pawn-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: searching for a chess opponent. One oversized round magnifying glass tilted with its stubby cocoa wooden handle pointing down and right at 4:30. Show the lens nearly face-on. It has a wide softly beveled warm ivory rim with a narrow bright sky-cyan inner ring and a single simple blue glint. A single chunky ivory chess pawn with a dark cocoa edge is centered WITHIN the circular glass, viewed straight on, easy to recognize. The pawn has a perfectly round ball head, disk collar, pinched neck and a broad stepped circular foot. The full pawn fits inside the lens. The glass behind it is a clean light sky-cyan tint, no scenery or reflection of a room. Keep the handle connected and distinct. No other chessmen, no clocks, no gold or red.",
+      "promptSha256": "4d680baf6601f6e9df75c26a16aab3114e08f90fe134647e37ccad7dd006ded4"
+    },
+    {
+      "id": "chibi-chess-draw-balance-v1",
+      "label": "和局 · 双兵天平",
+      "group": "library",
+      "filename": "chibi-chess-draw-balance-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "draw",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-draw-balance-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: a perfectly balanced draw. Make a single symmetrical toy tabletop balance scale seen straight on. Its stout dark cocoa central post on a short stepped ivory pedestal supports one perfectly HORIZONTAL honey-colored natural maple wood beam with a round ivory pivot. On each end a simple broad shallow level pan attached directly to that beam from below like a two-pan mechanical kitchen balance. No strings or chains. Exactly two matching classic chess pawns, the SAME SIZE and the SAME HEIGHT. One vanilla ivory pawn on top of the left cocoa pan, one dark cocoa pawn on top of the right ivory pan. Each pawn has a large ball head, disk collar, short flared waist and broad foot. Both clearly visible in open air, with empty space between them. Keep post and beam modest and thick; the two pawns are the focus. No tilt, no inequality, no other pieces, no gaudy metallic gold, cyan or red. Warm neutral palette throughout.",
+      "promptSha256": "503366e099b613db1314df1453d66e00abb0123f3a9d3544ed732b3fbc650fbd"
+    },
+    {
+      "id": "chibi-chess-fallen-king-v1",
+      "label": "战败 · 倾倒的王棋",
+      "group": "library",
+      "filename": "chibi-chess-fallen-king-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "defeat",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-fallen-king-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: a lost chess match. ONE toppled ivory chess king lying completely on its side. In an oblique three-quarter view the large dark cocoa stepped round base is at upper LEFT and the unmistakable chunky ivory plus-shaped finial is at lower RIGHT. The shaft runs diagonally from upper left to lower right, almost horizontal. The full shape reads as a single fallen king chess piece, with a sweeping tapered ivory body, stepped collars and a wide rounded crown under the attached short plus finial. A saturated coral-red enamel band around the collar with one small zigzag crack on that band only is the sole color accent for loss. A subdued matte finish, soft scuff or two. No separate pieces, shards, blood, crossed weapons, extra symbols, board or stand. No gold or cyan.",
+      "promptSha256": "02c764d6a8b1ff4ee74f80e78657750b1cd4bee0d68aff961f1d2118ab5b2549"
+    },
+    {
+      "id": "chibi-chess-promotion-crown-v1",
+      "label": "晋级 · 加冕金兵",
+      "group": "library",
+      "filename": "chibi-chess-promotion-crown-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "promotion",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-promotion-crown-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: rank up. A triumphant ivory chess pawn wearing a snug oversized three-point honey-gold crown. The rounded ball head, flared disk collar, narrow waist and broad stepped cocoa circular foot must read as an unmistakable classic pawn. The crown sits directly on the ball like a cap, its three short rounded tips fully in view, glowing with broad golden enamel highlights but no outer aura. On the front of the dark cocoa plinth in the lower third is an inlaid honey-gold DOUBLE upward chevron, two thick clean stacked upward pointing bands conveying promotion. They are attached to the base, not floating. Front view, slight view from above, centered, powerful vertical silhouette. No wings, leaves, trophy handles, extra coins, gems, ribbons, cyan or red.",
+      "promptSha256": "ebb1d9bf14d64c457f290491dd1ddf89270d8f7ec57dc318f386aff44e5ea210"
+    }
+  ],
+  "assets": [
+    {
+      "id": "chibi-chess-search-pawn-v1",
+      "label": "匹配中 · 寻棋放大镜",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "matching",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-search-pawn-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: searching for a chess opponent. One oversized round magnifying glass tilted with its stubby cocoa wooden handle pointing down and right at 4:30. Show the lens nearly face-on. It has a wide softly beveled warm ivory rim with a narrow bright sky-cyan inner ring and a single simple blue glint. A single chunky ivory chess pawn with a dark cocoa edge is centered WITHIN the circular glass, viewed straight on, easy to recognize. The pawn has a perfectly round ball head, disk collar, pinched neck and a broad stepped circular foot. The full pawn fits inside the lens. The glass behind it is a clean light sky-cyan tint, no scenery or reflection of a room. Keep the handle connected and distinct. No other chessmen, no clocks, no gold or red.",
+      "promptSha256": "4d680baf6601f6e9df75c26a16aab3114e08f90fe134647e37ccad7dd006ded4",
+      "path": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-search-pawn-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1017617,
+      "sha256": "0588c9d0b9ad1912bf661436c9c0f50b90e464d92de62732699af2b6ed87716d",
+      "recordedAt": "2026-12-29T09:31:17+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T09:30:36+08:00",
+        "resultObservedAt": "2026-12-29T09:31:15+08:00"
+      },
+      "sourceFile": "exec-b3236a2a-b140-4ccc-929b-5c461f059359.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.6138678398184819,
+        "visibleAlphaBounds": [
+          140,
+          150,
+          1093,
+          1157
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1218,
+          1221
+        ],
+        "visibleMarginsPx": [
+          140,
+          150,
+          161,
+          97
+        ],
+        "visibleWidthHeightPercent": [
+          76.0,
+          80.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 965317,
+        "veryLowAlphaPixelCount1To8": 7007,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 9,
+          "imageTop": 6,
+          "side": 80,
+          "visibleBounds": [
+            17.93,
+            15.57,
+            78.73,
+            79.81
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-draw-balance-v1",
+      "label": "和局 · 双兵天平",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "draw",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-draw-balance-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: a perfectly balanced draw. Make a single symmetrical toy tabletop balance scale seen straight on. Its stout dark cocoa central post on a short stepped ivory pedestal supports one perfectly HORIZONTAL honey-colored natural maple wood beam with a round ivory pivot. On each end a simple broad shallow level pan attached directly to that beam from below like a two-pan mechanical kitchen balance. No strings or chains. Exactly two matching classic chess pawns, the SAME SIZE and the SAME HEIGHT. One vanilla ivory pawn on top of the left cocoa pan, one dark cocoa pawn on top of the right ivory pan. Each pawn has a large ball head, disk collar, short flared waist and broad foot. Both clearly visible in open air, with empty space between them. Keep post and beam modest and thick; the two pawns are the focus. No tilt, no inequality, no other pieces, no gaudy metallic gold, cyan or red. Warm neutral palette throughout.",
+      "promptSha256": "503366e099b613db1314df1453d66e00abb0123f3a9d3544ed732b3fbc650fbd",
+      "path": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-draw-balance-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 632062,
+      "sha256": "4b5555c6e9189ecddd47f17dea9a75cde85b4ccea60079d67ac6471c977e1de2",
+      "recordedAt": "2026-12-29T09:32:07+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T09:31:24+08:00",
+        "resultObservedAt": "2026-12-29T09:32:04+08:00"
+      },
+      "sourceFile": "exec-241e044b-f6c4-43d6-89e4-848ffaf06c6c.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7884619297991244,
+        "visibleAlphaBounds": [
+          109,
+          249,
+          1142,
+          1100
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          15,
+          1240,
+          1254
+        ],
+        "visibleMarginsPx": [
+          109,
+          249,
+          112,
+          154
+        ],
+        "visibleWidthHeightPercent": [
+          82.4,
+          67.9
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1239869,
+        "veryLowAlphaPixelCount1To8": 15493,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 2,
+          "imageTop": -1,
+          "side": 92,
+          "visibleBounds": [
+            10.0,
+            17.27,
+            85.78,
+            79.7
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-fallen-king-v1",
+      "label": "战败 · 倾倒的王棋",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "defeat",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-fallen-king-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: a lost chess match. ONE toppled ivory chess king lying completely on its side. In an oblique three-quarter view the large dark cocoa stepped round base is at upper LEFT and the unmistakable chunky ivory plus-shaped finial is at lower RIGHT. The shaft runs diagonally from upper left to lower right, almost horizontal. The full shape reads as a single fallen king chess piece, with a sweeping tapered ivory body, stepped collars and a wide rounded crown under the attached short plus finial. A saturated coral-red enamel band around the collar with one small zigzag crack on that band only is the sole color accent for loss. A subdued matte finish, soft scuff or two. No separate pieces, shards, blood, crossed weapons, extra symbols, board or stand. No gold or cyan.",
+      "promptSha256": "02c764d6a8b1ff4ee74f80e78657750b1cd4bee0d68aff961f1d2118ab5b2549",
+      "path": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-fallen-king-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 812676,
+      "sha256": "edae52aba5917f36547267882ecbc4a1df85ebb8e60d3a79e3f566134137bdb1",
+      "recordedAt": "2026-12-29T09:33:03+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T09:32:15+08:00",
+        "resultObservedAt": "2026-12-29T09:32:57+08:00"
+      },
+      "sourceFile": "exec-a735ba93-f105-48a9-8293-f8ec91510398.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7135246954561989,
+        "visibleAlphaBounds": [
+          66,
+          231,
+          1188,
+          1012
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          22,
+          1253,
+          1254
+        ],
+        "visibleMarginsPx": [
+          66,
+          231,
+          66,
+          242
+        ],
+        "visibleWidthHeightPercent": [
+          89.5,
+          62.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1122029,
+        "veryLowAlphaPixelCount1To8": 11965,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 6,
+          "imageTop": 6,
+          "side": 85,
+          "visibleBounds": [
+            10.47,
+            21.66,
+            86.53,
+            74.6
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-promotion-crown-v1",
+      "label": "晋级 · 加冕金兵",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "promotion",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-promotion-crown-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: rank up. A triumphant ivory chess pawn wearing a snug oversized three-point honey-gold crown. The rounded ball head, flared disk collar, narrow waist and broad stepped cocoa circular foot must read as an unmistakable classic pawn. The crown sits directly on the ball like a cap, its three short rounded tips fully in view, glowing with broad golden enamel highlights but no outer aura. On the front of the dark cocoa plinth in the lower third is an inlaid honey-gold DOUBLE upward chevron, two thick clean stacked upward pointing bands conveying promotion. They are attached to the base, not floating. Front view, slight view from above, centered, powerful vertical silhouette. No wings, leaves, trophy handles, extra coins, gems, ribbons, cyan or red.",
+      "promptSha256": "ebb1d9bf14d64c457f290491dd1ddf89270d8f7ec57dc318f386aff44e5ea210",
+      "path": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-promotion-crown-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 783421,
+      "sha256": "256b5eb5077c8dd03b08fbe204491f1e94a7360189d842540e9ad71627abb65e",
+      "recordedAt": "2026-12-29T09:33:52+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T09:33:13+08:00",
+        "resultObservedAt": "2026-12-29T09:33:50+08:00"
+      },
+      "sourceFile": "exec-cb4d3443-4f9d-48c7-a196-756f154738a9.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7169942944936649,
+        "visibleAlphaBounds": [
+          306,
+          99,
+          932,
+          1196
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          18,
+          1234,
+          1254
+        ],
+        "visibleMarginsPx": [
+          306,
+          99,
+          322,
+          58
+        ],
+        "visibleWidthHeightPercent": [
+          49.9,
+          87.5
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1127485,
+        "veryLowAlphaPixelCount1To8": 8791,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 12,
+          "imageTop": 10,
+          "side": 73,
+          "visibleBounds": [
+            29.81,
+            15.76,
+            66.26,
+            79.62
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "chibi-chess-search-pawn-v1",
+      "type": "library-review",
+      "observations": [
+        "天青镜片里是完整的奶油色兵棋，木柄朝右下。镜片有颜色，镜外背景透明。小尺寸下能分辨搜索动作和棋子。",
+        "木柄末端距下边缘约 97 像素，整图纵向占比约 80%，超出预期的中间三分之二。建议保留右下方的透明余量。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1218,
+          1221
+        ],
+        "visibleAlphaBounds": [
+          140,
+          150,
+          1093,
+          1157
+        ],
+        "visibleMarginsPx": [
+          140,
+          150,
+          161,
+          97
+        ],
+        "visibleWidthHeightPercent": [
+          76.0,
+          80.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 965317,
+        "veryLowAlphaPixelCount1To8": 7007,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 9,
+          "imageTop": 6,
+          "side": 80,
+          "visibleBounds": [
+            17.93,
+            15.57,
+            78.73,
+            79.81
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-draw-balance-v1",
+      "type": "library-review",
+      "observations": [
+        "深浅两枚兵棋在平衡梁两端，托盘颜色互换，梁保持水平。48 像素预览可辨双方棋子与平衡关系。",
+        "宽度约占 82%，缩为方形按钮时不宜单独放大。深底上可可色棋子的外沿对比比浅色棋子弱。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          15,
+          1240,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          109,
+          249,
+          1142,
+          1100
+        ],
+        "visibleMarginsPx": [
+          109,
+          249,
+          112,
+          154
+        ],
+        "visibleWidthHeightPercent": [
+          82.4,
+          67.9
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1239869,
+        "veryLowAlphaPixelCount1To8": 15493,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 2,
+          "imageTop": -1,
+          "side": 92,
+          "visibleBounds": [
+            10.0,
+            17.27,
+            85.78,
+            79.7
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-fallen-king-v1",
+      "type": "library-review",
+      "observations": [
+        "王棋的深色底座在左上，十字顶饰在右下，红色颈环有一道裂缝。倒伏方向完整，未见额外碎片。",
+        "可见主体横向占比约 89.5%。48 像素下裂纹不显眼，主要依靠姿态和珊瑚红识别。建议用等比缩放，避免裁去左右端。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          22,
+          1253,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          66,
+          231,
+          1188,
+          1012
+        ],
+        "visibleMarginsPx": [
+          66,
+          231,
+          66,
+          242
+        ],
+        "visibleWidthHeightPercent": [
+          89.5,
+          62.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1122029,
+        "veryLowAlphaPixelCount1To8": 11965,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 6,
+          "imageTop": 6,
+          "side": 85,
+          "visibleBounds": [
+            10.47,
+            21.66,
+            86.53,
+            74.6
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-promotion-crown-v1",
+      "type": "library-review",
+      "observations": [
+        "金冠的三个圆顶、奶油色棋身和底座上的两道向上金纹均可辨。王冠与底座连同棋身形成完整轮廓。",
+        "主体高度约占 87.5%，底部余量约 58 像素。宜用整图缩放，避免底座和双箭头被容器裁去。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          18,
+          1234,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          306,
+          99,
+          932,
+          1196
+        ],
+        "visibleMarginsPx": [
+          306,
+          99,
+          322,
+          58
+        ],
+        "visibleWidthHeightPercent": [
+          49.9,
+          87.5
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1127485,
+        "veryLowAlphaPixelCount1To8": 8791,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 12,
+          "imageTop": 10,
+          "side": 73,
+          "visibleBounds": [
+            29.81,
+            15.76,
+            66.26,
+            79.62
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T09:35:59+08:00"
+      }
+    }
+  ],
+  "notes": [
+    "本次响应用户在定时批次完成后的“继续生成”，手动追加棋赛匹配、和局、战败和晋级四个界面状态。",
+    "此前的 4 次定时调用保留原记录。此批单独登记，每个主题各调用一次，不重抽。定时任务、历史文件和冻结对照不变。",
+    "四张原图请求 1024×1024，实际均为 1254×1254，保留原始字节。可见边界按 alpha > 8 统计，坐标为左上包含、右下不包含。原图边缘有极淡的 alpha=1 像素。",
+    "深色与奶油色底均检查 48、64 像素缩略图及 96 像素摆放。未做小程序实机测试。工具未报告实际模型版本或种子。"
+  ],
+  "authorization": {
+    "type": "explicit-manual-addition",
+    "request": "继续生成",
+    "plannedAdditionalCalls": 4,
+    "callsAlreadyToday": 4
+  },
+  "completedAt": "2026-12-29T09:35:59+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "attempts": 4,
+    "originalFilesPreserved": true,
+    "styleArchiveVerified": true,
+    "newStyleId": "chibi-fantasy",
+    "noResampling": true,
+    "reviewedAt": "2026-12-29T09:35:59+08:00",
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source",
+    "browserVisualVerification": false,
+    "previousRunsUnchanged": true,
+    "localDateTotalToolCalls": 8,
+    "scheduledCallsToday": 4,
+    "manualCallsThisRun": 4
+  }
+}

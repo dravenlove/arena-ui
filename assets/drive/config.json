@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3200526
+      "size": 3247963
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 9981
+      "size": 10174
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 179444
+      "size": 185496
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,12 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-043607",
-    "folderId": "1ifVWqfkczmnp7ZV1pNxBYcXdc8j9VJBK",
+    "runId": "20261229-093020-chess-feedback",
+    "folderId": "11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
     "styleFolders": {
-      "dark-metal": "1UXzZcWx1peDSitg5yiKEPWHjAY1Adyjo",
-      "chibi-fantasy": "16TfhCdQtJ2eFkx8DD1tN6la5CXKMUqo2"
+      "chibi-fantasy": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_"
     },
-    "manifestFileId": "1pNViKuUt7rC24J2wRRaaYVSvADyRmzHs"
+    "manifestFileId": "1Ze24qofp_mAF2fb5cSG62H897kwdQgFC"
   }
 }
