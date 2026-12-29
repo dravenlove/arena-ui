@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-29T11:45:57+08:00",
+  "lastSyncedAt": "2026-12-29T12:03:14+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1343,6 +1343,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "56672e9e7fc91a03ebaa14d7ebea326ae3c2db45fe896052a347da9166afb0a2",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261229-115350-chess-wardrobe",
+      "date": "2026-12-29",
+      "assetCount": 4,
+      "sourceManifestSha256": "b17e23cf73a502c251c86333e229a1343cef1a4ba870bad45c74605abd6d67c6",
+      "fileName": "2026-12-29__20261229-115350-chess-wardrobe__manual-extension.zip",
+      "bytes": 7046603,
+      "sha256": "61c029734fc977693aa258ba4fb52d03019f37e99919140f4b29813a155a70b5",
+      "md5": "5f7be09ac7cf25d241478cb7b779c806",
+      "driveFileId": "1_Gv5qM473HxiOLGbqSfTpEv9_fa3DgZ8",
+      "driveUrl": "https://drive.google.com/file/d/1_Gv5qM473HxiOLGbqSfTpEv9_fa3DgZ8/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-29T04:02:23.873Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "61c029734fc977693aa258ba4fb52d03019f37e99919140f4b29813a155a70b5",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -3791,6 +3810,74 @@
       "remoteChecksum": "b1c6e6cd75a6b22e1b5dfc58ec93b96bc1e66195fff321e9d45ee65a2ba06bac",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-wardrobe-bag-v1",
+      "runId": "20261229-115350-chess-wardrobe",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "b91c41fa7aa0233572274671a30c5019a829e64ddce2ae2619019631400edca3",
+      "driveFileId": "1VnrQo8QVtvMc8fnKfrHiCMjsgdBWkk-Z",
+      "driveUrl": "https://drive.google.com/file/d/1VnrQo8QVtvMc8fnKfrHiCMjsgdBWkk-Z/view?usp=drivesdk",
+      "bytes": 1965103,
+      "parentFolderId": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS",
+      "uploadedAt": "2026-12-29T04:02:17.268Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "b91c41fa7aa0233572274671a30c5019a829e64ddce2ae2619019631400edca3",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-wardrobe-outfit-v1",
+      "runId": "20261229-115350-chess-wardrobe",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "c32838ec35b8973194e04b9beac113b715b338d929c5b0f69986d438a56befc4",
+      "driveFileId": "1nQcmn2LKYpInM06s6mMlsVYSHLhdU0eR",
+      "driveUrl": "https://drive.google.com/file/d/1nQcmn2LKYpInM06s6mMlsVYSHLhdU0eR/view?usp=drivesdk",
+      "bytes": 1896038,
+      "parentFolderId": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS",
+      "uploadedAt": "2026-12-29T04:02:13.230Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "c32838ec35b8973194e04b9beac113b715b338d929c5b0f69986d438a56befc4",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-wardrobe-board-v1",
+      "runId": "20261229-115350-chess-wardrobe",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "adcafda3a61d902eacf75eab2a86f67ca985f38050dd5f7a223b59fcb2b3bbf1",
+      "driveFileId": "1j6DUdcN5OvV8WUX5uEhUxuEhjt5bMaXt",
+      "driveUrl": "https://drive.google.com/file/d/1j6DUdcN5OvV8WUX5uEhUxuEhjt5bMaXt/view?usp=drivesdk",
+      "bytes": 2045789,
+      "parentFolderId": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS",
+      "uploadedAt": "2026-12-29T04:02:28.981Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "adcafda3a61d902eacf75eab2a86f67ca985f38050dd5f7a223b59fcb2b3bbf1",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-wardrobe-awards-v1",
+      "runId": "20261229-115350-chess-wardrobe",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "0cdbb811b75b8bbfe0d2212c95efd2b816f578b48710d739dce9acdc16f524eb",
+      "driveFileId": "1in_k6bgXJ363KXgfvlWexVIOT4n6F_iW",
+      "driveUrl": "https://drive.google.com/file/d/1in_k6bgXJ363KXgfvlWexVIOT4n6F_iW/view?usp=drivesdk",
+      "bytes": 1890804,
+      "parentFolderId": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS",
+      "uploadedAt": "2026-12-29T04:02:38.119Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "0cdbb811b75b8bbfe0d2212c95efd2b816f578b48710d739dce9acdc16f524eb",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -4844,6 +4931,58 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "66b43a2bdf4af5cb889a8894c9d38276b293e4040070217a1d9d21f191ada495",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261229-115350-chess-wardrobe",
+      "folderId": "1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+      "folderUrl": "https://drive.google.com/drive/folders/1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+      "styleFolders": {
+        "chibi-fantasy": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "b17e23cf73a502c251c86333e229a1343cef1a4ba870bad45c74605abd6d67c6",
+          "driveFileId": "1GHEDY2sONYkQ0KIVFjwjvHr2nIkIOszk",
+          "driveUrl": "https://drive.google.com/file/d/1GHEDY2sONYkQ0KIVFjwjvHr2nIkIOszk/view?usp=drivesdk",
+          "bytes": 38361,
+          "parentFolderId": "1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+          "uploadedAt": "2026-12-29T04:02:33.156Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "b17e23cf73a502c251c86333e229a1343cef1a4ba870bad45c74605abd6d67c6",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "layout.json",
+          "sha256": "6d51720b62fc9430c93510eefbb800891647f15033ff45a5940213db905c4325",
+          "driveFileId": "1lOorE8bdP7n13c6GdaLMOdPVtL1_zqhZ",
+          "driveUrl": "https://drive.google.com/file/d/1lOorE8bdP7n13c6GdaLMOdPVtL1_zqhZ/view?usp=drivesdk",
+          "bytes": 11127,
+          "parentFolderId": "1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+          "uploadedAt": "2026-12-29T04:02:56.230Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "6d51720b62fc9430c93510eefbb800891647f15033ff45a5940213db905c4325",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "Arena-UI-Cat-Chess-Wardrobe-2026-12-29.zip",
+          "sha256": "29ca767af36068cb5f8be71c3e6528c1bb9d2ba3833aaf910b46691f2dfde9cd",
+          "driveFileId": "1vNbpfGTAzEzWIdEexz8dvX20okCPLExw",
+          "driveUrl": "https://drive.google.com/file/d/1vNbpfGTAzEzWIdEexz8dvX20okCPLExw/view?usp=drivesdk",
+          "bytes": 28952577,
+          "parentFolderId": "1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+          "uploadedAt": "2026-12-29T04:02:51.838Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "29ca767af36068cb5f8be71c3e6528c1bb9d2ba3833aaf910b46691f2dfde9cd",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }
