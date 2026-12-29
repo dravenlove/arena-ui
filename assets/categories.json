@@ -264,6 +264,10 @@
     "chibi-chess-cat-club-shop-v1": "interface",
     "chibi-chess-cat-club-daily-v1": "interface",
     "chibi-chess-cat-club-tasks-v1": "interface",
-    "chibi-chess-cat-club-ranks-v1": "interface"
+    "chibi-chess-cat-club-ranks-v1": "interface",
+    "chibi-chess-cat-social-profile-v1": "interface",
+    "chibi-chess-cat-social-friends-v1": "interface",
+    "chibi-chess-cat-social-invite-v1": "interface",
+    "chibi-chess-cat-social-chat-v1": "interface"
   }
 }

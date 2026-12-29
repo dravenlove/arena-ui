@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3464315
+      "size": 3503769
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 11191
+      "size": 11407
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 218746
+      "size": 225574
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-111751-chess-club",
-    "folderId": "1jl81nKN24POd9vaaqmyjvePlNEcsu9KN",
+    "runId": "20261229-113800-chess-social",
+    "folderId": "1ahzjpcEURsAB_uruQARKV71AKRtSX7hA",
     "styleFolders": {
-      "chibi-fantasy": "1ad011vEZRBeZIado1h1obgnI2gtwXYXG"
+      "chibi-fantasy": "1RzEqzWr-2IPSYI5DWj4jhXAYT-fSRkOI"
     },
-    "manifestFileId": "149DL8HBiTjpGDQII4i7x2qLoH43_0Zd-"
+    "manifestFileId": "14wIA0_iEGm0wJ4-IZtx0FM1BCOEf-HLV"
   }
 }
