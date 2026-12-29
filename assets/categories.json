@@ -280,6 +280,10 @@
     "chibi-chess-cat-academy-tutorial-v1": "interface",
     "chibi-chess-cat-academy-endgame-v1": "interface",
     "chibi-chess-cat-academy-daily-v1": "interface",
-    "chibi-chess-cat-academy-replay-v1": "interface"
+    "chibi-chess-cat-academy-replay-v1": "interface",
+    "chibi-chess-cat-room-create-v1": "interface",
+    "chibi-chess-cat-room-join-v1": "interface",
+    "chibi-chess-cat-room-duel-v1": "interface",
+    "chibi-chess-cat-room-watch-v1": "interface"
   }
 }

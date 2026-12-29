@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-29T15:00:50+08:00",
+  "lastSyncedAt": "2026-12-29T15:15:31+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1400,6 +1400,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "4ceb7ddea06cbacbe332f90d2ac62d6e69724263ce51f9d83e740aba138797a1",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261229-150715-chess-room",
+      "date": "2026-12-29",
+      "assetCount": 4,
+      "sourceManifestSha256": "49756e5abb970320a571244266fbfeec39d65926fef9e335e0631bf29ea534bb",
+      "fileName": "2026-12-29__20261229-150715-chess-room__manual-extension.zip",
+      "bytes": 6945269,
+      "sha256": "43b319a4f9a6f194ecf97a8ce921a439fe5ee2d3da8c6b629bb6f3c13def346c",
+      "md5": "11456cfc8ad2704055fd217727d47f7b",
+      "driveFileId": "11tiKxfoPXDsZe9_gmPwU-RDOJbO7TG4d",
+      "driveUrl": "https://drive.google.com/file/d/11tiKxfoPXDsZe9_gmPwU-RDOJbO7TG4d/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-29T07:14:50.564Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "43b319a4f9a6f194ecf97a8ce921a439fe5ee2d3da8c6b629bb6f3c13def346c",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -4052,6 +4071,74 @@
       "remoteChecksum": "6561a64f3b4e2b328f8d1c7b7e5c2a9da9a7a3050edf45aa59ed5331382b3e0c",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-room-create-v1",
+      "runId": "20261229-150715-chess-room",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "74fd132959c325165ec75e85c3f13d1dbb65dff7a11b7045906c2f5dc682944e",
+      "driveFileId": "1m1ShXamJb0fWziZrGVNFFITafn2meHgD",
+      "driveUrl": "https://drive.google.com/file/d/1m1ShXamJb0fWziZrGVNFFITafn2meHgD/view?usp=drivesdk",
+      "bytes": 1879947,
+      "parentFolderId": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-",
+      "uploadedAt": "2026-12-29T07:14:54.149Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "74fd132959c325165ec75e85c3f13d1dbb65dff7a11b7045906c2f5dc682944e",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-room-join-v1",
+      "runId": "20261229-150715-chess-room",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "90acd42f9167ac2f92c975d518f7a87449e5fd97c2004e006524accfcb8ce9e0",
+      "driveFileId": "1ApHOAdT2HVpCEBS5nRw1XmXF7YQ_63Qy",
+      "driveUrl": "https://drive.google.com/file/d/1ApHOAdT2HVpCEBS5nRw1XmXF7YQ_63Qy/view?usp=drivesdk",
+      "bytes": 1965210,
+      "parentFolderId": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-",
+      "uploadedAt": "2026-12-29T07:14:24.818Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "90acd42f9167ac2f92c975d518f7a87449e5fd97c2004e006524accfcb8ce9e0",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-room-duel-v1",
+      "runId": "20261229-150715-chess-room",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "609ad5358311947d513057c7c4355c99743481dfa1ac4e720bc29935f09afa24",
+      "driveFileId": "1TqxfoyeIQ0aCfuMW3CBl3NIakIY9djPV",
+      "driveUrl": "https://drive.google.com/file/d/1TqxfoyeIQ0aCfuMW3CBl3NIakIY9djPV/view?usp=drivesdk",
+      "bytes": 1955832,
+      "parentFolderId": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-",
+      "uploadedAt": "2026-12-29T07:15:02.175Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "609ad5358311947d513057c7c4355c99743481dfa1ac4e720bc29935f09afa24",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-room-watch-v1",
+      "runId": "20261229-150715-chess-room",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "1aeb082937fcf1e2f035a464cf4ed18ee2f9df07ea93937d83f552662883a944",
+      "driveFileId": "1W13CeDl_mdV9dOQVUCce5tzw0rSGfmg_",
+      "driveUrl": "https://drive.google.com/file/d/1W13CeDl_mdV9dOQVUCce5tzw0rSGfmg_/view?usp=drivesdk",
+      "bytes": 1861507,
+      "parentFolderId": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-",
+      "uploadedAt": "2026-12-29T07:15:05.834Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "1aeb082937fcf1e2f035a464cf4ed18ee2f9df07ea93937d83f552662883a944",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -5261,6 +5348,58 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "bc0cfaca2d60c24fe74edf5df72b4335be6a8764fcf2b0d11abda18871557e4f",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261229-150715-chess-room",
+      "folderId": "1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+      "folderUrl": "https://drive.google.com/drive/folders/1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+      "styleFolders": {
+        "chibi-fantasy": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "49756e5abb970320a571244266fbfeec39d65926fef9e335e0631bf29ea534bb",
+          "driveFileId": "1o9lRTXOTxtErW3n0YIwX9E7zffiSDcD4",
+          "driveUrl": "https://drive.google.com/file/d/1o9lRTXOTxtErW3n0YIwX9E7zffiSDcD4/view?usp=drivesdk",
+          "bytes": 38845,
+          "parentFolderId": "1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+          "uploadedAt": "2026-12-29T07:14:59.064Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "49756e5abb970320a571244266fbfeec39d65926fef9e335e0631bf29ea534bb",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "layout.json",
+          "sha256": "8fdc5a82eecb817245c82864ce1b256e50421ed874fc658bac600b8fb3c9eca6",
+          "driveFileId": "1gDaLHD-g--zpoLROLERx2CjQs37OUKFs",
+          "driveUrl": "https://drive.google.com/file/d/1gDaLHD-g--zpoLROLERx2CjQs37OUKFs/view?usp=drivesdk",
+          "bytes": 9347,
+          "parentFolderId": "1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+          "uploadedAt": "2026-12-29T07:15:08.861Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "8fdc5a82eecb817245c82864ce1b256e50421ed874fc658bac600b8fb3c9eca6",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "Arena-UI-Cat-Chess-Room-2026-12-29.zip",
+          "sha256": "b1cf4976b5ae42a8047f31d8294390eb5b09a5bc56831dd7e626563e30ecc748",
+          "driveFileId": "1_6J0t0HCYjimI69sJWbD5c7YGV4COVOF",
+          "driveUrl": "https://drive.google.com/file/d/1_6J0t0HCYjimI69sJWbD5c7YGV4COVOF/view?usp=drivesdk",
+          "bytes": 32532956,
+          "parentFolderId": "1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+          "uploadedAt": "2026-12-29T07:14:40.975Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "b1cf4976b5ae42a8047f31d8294390eb5b09a5bc56831dd7e626563e30ecc748",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }
