@@ -60394,6 +60394,491 @@
         "manualCallsThisRun": 4
       },
       "completedAt": "2026-12-29T10:45:13+08:00"
+    },
+    {
+      "id": "20261229-105510-chess-lobby",
+      "date": "2026-12-29",
+      "time": "10:55:10",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/29/20261229-105510-chess-lobby/manifest.json",
+      "kind": "manual-extension",
+      "status": "complete",
+      "styleId": "chibi-fantasy",
+      "themeId": "chess-lobby",
+      "startedAt": "2026-12-29T10:55:10+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "chibi-chess-cat-sunroom-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:55:19+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "21f0103e3d9428c7901ab7a7ecbe20b1ca746434b747df934144e6385ea15b0c",
+          "resultObservedAt": "2026-12-29T10:56:16+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-sunroom-v1.png",
+          "sourceFile": "exec-166ef751-33e8-4fd2-9d2a-9eba46019ce5.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:56:29+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "chibi-chess-cat-moon-search-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:57:20+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "972ff15fdddbcef51c5c21d763ff46a756eb5f77cb2f1de6181f68285a673eee",
+          "resultObservedAt": "2026-12-29T10:57:56+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-moon-search-v1.png",
+          "sourceFile": "exec-6187f87b-b601-41a5-ad04-802a33a5e84a.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:57:59+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-chess-cat-result-panel-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:58:09+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "7b4ea2e697a916a5f2b833a2d24c123bb831fc4ffc4611aa30f25027a7ac0de6",
+          "resultObservedAt": "2026-12-29T10:59:04+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-result-panel-v1.png",
+          "sourceFile": "exec-685ec8f3-b654-4f2b-b304-7d9a3899fd7f.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:59:08+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-chess-cat-action-rewards-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:59:55+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "a4a5e6e8990292ec977098ffd2a3c98611b5f03ad96f36086cca8986cd959b2b",
+          "resultObservedAt": "2026-12-29T11:01:43+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+          "sourceFile": "exec-d8baf36c-c398-4931-bdaa-2872ce78db58.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T11:01:48+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "chibi-chess-cat-sunroom-v1",
+          "label": "奶糖棋屋 · 双猫午后大厅",
+          "group": "library",
+          "filename": "chibi-chess-cat-sunroom-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "home",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-sunroom-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver one full-bleed 1024x1536 portrait 2:3 OPAQUE painted game screen background. Edge-to-edge artwork, not a device mockup. Compose for title and controls to be added separately later: top quarter is a large quiet atmospheric area with no focal objects, focus all character faces, paws, story action and hero props strictly within middle vertical band from 30 to 64 percent of image height. Lower third is a continuous softly lit uncluttered low contrast surface with detail at extreme corners only, middle of bottom third absolutely calm for placement of buttons. No painted interface, signs, banners, panels, buttons or text.\nSubject: a delightful sunlit chess café inside a small patisserie conservatory at golden hour, viewed across a maple table. Two ADORABLE kitten friends engrossed in friendly chess, waist up, one cream kitten on the left with a tiny teal bow tie, one chocolate kitten at the right in a honey-gold scarf. Their heads nearly touch as they study the board. The cream cat raises ONE plump paw holding a small shiny honey-gold knight chessman over the middle of a shallow foreshortened 8 by 8 wooden checkerboard, brown kitten is playful and curious, chin propped on its paws. A few simple miniature ivory and chocolate chessmen with gold base bands. Paw-shaped corner caps on the board. The pair and this little board are the hero of the image, arranged tightly as a story vignette in the middle. At the outer edges of the room, arched maple window, scalloped striped apricot café awning, trailing mint plants, soft stacks of books and a tiny honey jar; clear central upper background of bright luminous vanilla sky, hazy rooftops very far away. Airy pastel aqua, apricot, buttery sun shafts, soft atmospheric perspective. Bottom third is mostly uninterrupted smooth warm honey tabletop fading into soft focus in foreground with only a few peripheral cookie crumbs. Abundant charm, no clutter. Absolutely no words throughout.",
+          "promptSha256": "21f0103e3d9428c7901ab7a7ecbe20b1ca746434b747df934144e6385ea15b0c"
+        },
+        {
+          "id": "chibi-chess-cat-moon-search-v1",
+          "label": "月光鱼池 · 寻找棋友",
+          "group": "library",
+          "filename": "chibi-chess-cat-moon-search-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "match",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-moon-search-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver one full-bleed 1024x1536 portrait 2:3 OPAQUE painted game screen background. Edge-to-edge artwork, not a device mockup. Compose for title and controls to be added separately later: top quarter is a large quiet atmospheric area with no focal objects, focus all character faces, paws, story action and hero props strictly within middle vertical band from 30 to 64 percent of image height. Lower third is a continuous softly lit uncluttered low contrast surface with detail at extreme corners only, middle of bottom third absolutely calm for placement of buttons. No painted interface, signs, banners, panels, buttons or text.\nSubject: searching for a chess partner at a magical moonlit koi pond, cozy deep teal evening counterpart to a warm cat chess café. The ONE hero is a curious round ivory kitten with a small teal bow tie and curled forelock, sitting on a floating miniature walnut wood chess platform in the middle of the image. Three-quarter view of its face as it holds up a round gold-rimmed magnifying glass with one paw to peek through it with one playfully enlarged round eye. Its other paw rests on the platform beside a single small polished ivory pawn with a gold base ring. The face, magnifier and both paws fit comfortably within central third. Behind the kitten, a distant warmly lit little cottage with cat ears, glowing paper lanterns and arched wooden bridge framed by willow branches at the outer edges. Tiny golden fireflies, starry night. One delicate crescent moon at upper right edge and a large expanse of velvety clear dark petrol blue sky across the top center for later title. A loose ring of soft cyan ripples around the platform hints at matchmaking. Two luminous orange and ivory koi along the extreme outer edges of the water. The bottom third is primarily serene dark teal water with a few peripheral light reflections and lotus leaves framing lower corners, leaving the center open. No other cats, no clock, no graphics or text.",
+          "promptSha256": "972ff15fdddbcef51c5c21d763ff46a756eb5f77cb2f1de6181f68285a673eee"
+        },
+        {
+          "id": "chibi-chess-cat-result-panel-v1",
+          "label": "猫爪金章 · 通用结算弹窗",
+          "group": "library",
+          "filename": "chibi-chess-cat-result-panel-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "feedback",
+          "component": "modal",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-result-panel-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver a game-ready RGBA PNG with genuinely transparent background between and outside the artwork. No backdrop, checkerboard, texture behind it, frame around the canvas, cast shadow on the background, outer glow, labels or text. Generous transparent padding so every contour is fully visible. Direct front elevation, no perspective or tilt. Soft light from upper left. Raised enamel bevels, creamy ivory #fff7e7, chocolate cocoa #654c3f edge, warm natural shadows, fine honey-gold #ffc857 piping.\nA single square 1024x1024 TRANSPARENT UI SPRITE. One large empty reusable game results dialog box for the cat chess game. The box itself is nearly square, centered and fills about 92 percent of the canvas. Rounded cream parchment panel with lavish but slim layered caramel, cocoa and gold rim. At the very top center an adorable small three-dimensional golden cat-paw medal with little gold laurel leaves, flanked by two cute tiny kitten heads peeking cheerfully above the rim (cream kitten left, chocolate kitten right), everything within the uppermost 22 percent. Beneath them an unbroken broad, gently curved dark warm cocoa satin ribbon with elegant rolled tails, thin honey gold trim and a LARGE perfectly EMPTY DARK flat central ribbon area to overlay the title later. No icons in the middle of the ribbon. The main body beneath the ribbon, occupying at least 60 percent of the entire canvas height and 80 percent of canvas width, is one completely flat unmarked light vanilla opaque blank expanse. Slim gold corner filigree with a couple of teal enamel diamonds on the outer frame only. Keep the entire lower panel open to let developers add rows of stats, rewards and action buttons later. No sections, dividers, coins, badge inside the body, placeholders, close button, fields, button shapes, scores, markings, words or text. This is just one blank ornate UI frame with a solid cream interior and transparent exterior.",
+          "promptSha256": "7b4ea2e697a916a5f2b833a2d24c123bb831fc4ffc4611aa30f25027a7ac0de6"
+        },
+        {
+          "id": "chibi-chess-cat-action-rewards-v1",
+          "label": "棋室操作按钮与结算奖励图集",
+          "group": "library",
+          "filename": "chibi-chess-cat-action-rewards-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "actions",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-action-rewards-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver a game-ready RGBA PNG with genuinely transparent background between and outside the artwork. No backdrop, checkerboard, texture behind it, frame around the canvas, cast shadow on the background, outer glow, labels or text. Generous transparent padding so every contour is fully visible. Direct front elevation, no perspective or tilt. Soft light from upper left. Raised enamel bevels, creamy ivory #fff7e7, chocolate cocoa #654c3f edge, warm natural shadows, fine honey-gold #ffc857 piping.\nOne 1536x1024 landscape transparent mobile game UI sprite atlas. EXACTLY SIX separate assets in THREE widely spaced horizontal rows. Each row has exactly two objects: one very wide completely BLANK button on the LEFT occupying about two thirds of the image width, and a single small isolated reward item on the RIGHT. All rows equally spaced. Every object fully detached with clear transparent gutters. No connecting panels. \nLeft column: 3 matching LONG horizontal pill-shaped raised lacquered buttons. Each one about 4.8 times as wide as tall, rounded ends, baked chocolate base bevel and a double honey-gold rim, polished highlight along upper left edge, tiny symmetrical cat ears ONLY at the upper outer corners. Wide and completely empty flat center area free of any icon, paw, glyph, line or text for dynamic captions. Right column: 3 little toy treasures each roughly as tall as its corresponding button, clear silhouette for 32px use.\nTOP ROW: blank bright honey-gold button left, a single chunky gold coin embossed with a cat paw on the right. MIDDLE ROW: blank bright sky-cyan teal button left, single faceted golden five-point star with a tiny ivory glint on the right. BOTTOM ROW: blank vanilla cream button left, round rose-gold chess medal embossed with a chess knight on a short sky blue ribbon on the right. The icons float strictly to the right of their respective buttons, never inside them. No characters or faces. No extra content. No writing at all.",
+          "promptSha256": "a4a5e6e8990292ec977098ffd2a3c98611b5f03ad96f36086cca8986cd959b2b"
+        }
+      ],
+      "assets": [
+        {
+          "id": "chibi-chess-cat-sunroom-v1",
+          "label": "奶糖棋屋 · 双猫午后大厅",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "home",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-sunroom-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver one full-bleed 1024x1536 portrait 2:3 OPAQUE painted game screen background. Edge-to-edge artwork, not a device mockup. Compose for title and controls to be added separately later: top quarter is a large quiet atmospheric area with no focal objects, focus all character faces, paws, story action and hero props strictly within middle vertical band from 30 to 64 percent of image height. Lower third is a continuous softly lit uncluttered low contrast surface with detail at extreme corners only, middle of bottom third absolutely calm for placement of buttons. No painted interface, signs, banners, panels, buttons or text.\nSubject: a delightful sunlit chess café inside a small patisserie conservatory at golden hour, viewed across a maple table. Two ADORABLE kitten friends engrossed in friendly chess, waist up, one cream kitten on the left with a tiny teal bow tie, one chocolate kitten at the right in a honey-gold scarf. Their heads nearly touch as they study the board. The cream cat raises ONE plump paw holding a small shiny honey-gold knight chessman over the middle of a shallow foreshortened 8 by 8 wooden checkerboard, brown kitten is playful and curious, chin propped on its paws. A few simple miniature ivory and chocolate chessmen with gold base bands. Paw-shaped corner caps on the board. The pair and this little board are the hero of the image, arranged tightly as a story vignette in the middle. At the outer edges of the room, arched maple window, scalloped striped apricot café awning, trailing mint plants, soft stacks of books and a tiny honey jar; clear central upper background of bright luminous vanilla sky, hazy rooftops very far away. Airy pastel aqua, apricot, buttery sun shafts, soft atmospheric perspective. Bottom third is mostly uninterrupted smooth warm honey tabletop fading into soft focus in foreground with only a few peripheral cookie crumbs. Abundant charm, no clutter. Absolutely no words throughout.",
+          "promptSha256": "21f0103e3d9428c7901ab7a7ecbe20b1ca746434b747df934144e6385ea15b0c",
+          "path": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-sunroom-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2245917,
+          "sha256": "75acb637fedb45220fda1c682aa57e58d71d5d15cc22756d08ae6474f3434dbc",
+          "recordedAt": "2026-12-29T10:56:29+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:55:19+08:00",
+            "resultObservedAt": "2026-12-29T10:56:16+08:00"
+          },
+          "sourceFile": "exec-166ef751-33e8-4fd2-9d2a-9eba46019ce5.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          }
+        },
+        {
+          "id": "chibi-chess-cat-moon-search-v1",
+          "label": "月光鱼池 · 寻找棋友",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "match",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-moon-search-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver one full-bleed 1024x1536 portrait 2:3 OPAQUE painted game screen background. Edge-to-edge artwork, not a device mockup. Compose for title and controls to be added separately later: top quarter is a large quiet atmospheric area with no focal objects, focus all character faces, paws, story action and hero props strictly within middle vertical band from 30 to 64 percent of image height. Lower third is a continuous softly lit uncluttered low contrast surface with detail at extreme corners only, middle of bottom third absolutely calm for placement of buttons. No painted interface, signs, banners, panels, buttons or text.\nSubject: searching for a chess partner at a magical moonlit koi pond, cozy deep teal evening counterpart to a warm cat chess café. The ONE hero is a curious round ivory kitten with a small teal bow tie and curled forelock, sitting on a floating miniature walnut wood chess platform in the middle of the image. Three-quarter view of its face as it holds up a round gold-rimmed magnifying glass with one paw to peek through it with one playfully enlarged round eye. Its other paw rests on the platform beside a single small polished ivory pawn with a gold base ring. The face, magnifier and both paws fit comfortably within central third. Behind the kitten, a distant warmly lit little cottage with cat ears, glowing paper lanterns and arched wooden bridge framed by willow branches at the outer edges. Tiny golden fireflies, starry night. One delicate crescent moon at upper right edge and a large expanse of velvety clear dark petrol blue sky across the top center for later title. A loose ring of soft cyan ripples around the platform hints at matchmaking. Two luminous orange and ivory koi along the extreme outer edges of the water. The bottom third is primarily serene dark teal water with a few peripheral light reflections and lotus leaves framing lower corners, leaving the center open. No other cats, no clock, no graphics or text.",
+          "promptSha256": "972ff15fdddbcef51c5c21d763ff46a756eb5f77cb2f1de6181f68285a673eee",
+          "path": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-moon-search-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2193627,
+          "sha256": "2aa229c281803a7973256b38f6e79b73d1707ab379904a73bab25ab22796ef9a",
+          "recordedAt": "2026-12-29T10:57:59+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:57:20+08:00",
+            "resultObservedAt": "2026-12-29T10:57:56+08:00"
+          },
+          "sourceFile": "exec-6187f87b-b601-41a5-ad04-802a33a5e84a.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          }
+        },
+        {
+          "id": "chibi-chess-cat-result-panel-v1",
+          "label": "猫爪金章 · 通用结算弹窗",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "feedback",
+          "component": "modal",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-result-panel-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver a game-ready RGBA PNG with genuinely transparent background between and outside the artwork. No backdrop, checkerboard, texture behind it, frame around the canvas, cast shadow on the background, outer glow, labels or text. Generous transparent padding so every contour is fully visible. Direct front elevation, no perspective or tilt. Soft light from upper left. Raised enamel bevels, creamy ivory #fff7e7, chocolate cocoa #654c3f edge, warm natural shadows, fine honey-gold #ffc857 piping.\nA single square 1024x1024 TRANSPARENT UI SPRITE. One large empty reusable game results dialog box for the cat chess game. The box itself is nearly square, centered and fills about 92 percent of the canvas. Rounded cream parchment panel with lavish but slim layered caramel, cocoa and gold rim. At the very top center an adorable small three-dimensional golden cat-paw medal with little gold laurel leaves, flanked by two cute tiny kitten heads peeking cheerfully above the rim (cream kitten left, chocolate kitten right), everything within the uppermost 22 percent. Beneath them an unbroken broad, gently curved dark warm cocoa satin ribbon with elegant rolled tails, thin honey gold trim and a LARGE perfectly EMPTY DARK flat central ribbon area to overlay the title later. No icons in the middle of the ribbon. The main body beneath the ribbon, occupying at least 60 percent of the entire canvas height and 80 percent of canvas width, is one completely flat unmarked light vanilla opaque blank expanse. Slim gold corner filigree with a couple of teal enamel diamonds on the outer frame only. Keep the entire lower panel open to let developers add rows of stats, rewards and action buttons later. No sections, dividers, coins, badge inside the body, placeholders, close button, fields, button shapes, scores, markings, words or text. This is just one blank ornate UI frame with a solid cream interior and transparent exterior.",
+          "promptSha256": "7b4ea2e697a916a5f2b833a2d24c123bb831fc4ffc4611aa30f25027a7ac0de6",
+          "path": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-result-panel-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1920250,
+          "sha256": "788546177b1ee20b3b0ddeb91c90b5221e4fb4bef6bfd9c26f4dcdf8ca4b596c",
+          "recordedAt": "2026-12-29T10:59:08+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:58:09+08:00",
+            "resultObservedAt": "2026-12-29T10:59:04+08:00"
+          },
+          "sourceFile": "exec-685ec8f3-b654-4f2b-b304-7d9a3899fd7f.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              255
+            ],
+            "transparentPixelRatio": 0.110014142940358,
+            "visibleAlphaBounds": [
+              7,
+              5,
+              1250,
+              1238
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-action-rewards-v1",
+          "label": "棋室操作按钮与结算奖励图集",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "actions",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-action-rewards-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original art for CAT CHESS ROOM, a premium cozy chibi international chess game on mobile. Warm hand-painted 2.5D storybook miniature, rich saturated palette with elegant color harmony, clean cocoa colored contours, round chunky forms, satin porcelain and carved confectionery wood with soft highlights, intricate but restrained decorative craftsmanship, cinematic lighting and exceptional focal clarity. Kittens are stylized two-head-tall cuddly toy cats with huge round heads, small plush bodies, two triangular peach-lined ears, one curled forelock, dark glossy cocoa bead eyes with two round highlights, a tiny W smile and apricot blush. Cream kitten is milk vanilla ivory. Brown kitten is rich chocolate with pale caramel muzzle. No human figures, lettering, words, glyphs, numerals, signatures, watermark or logo.\nDeliver a game-ready RGBA PNG with genuinely transparent background between and outside the artwork. No backdrop, checkerboard, texture behind it, frame around the canvas, cast shadow on the background, outer glow, labels or text. Generous transparent padding so every contour is fully visible. Direct front elevation, no perspective or tilt. Soft light from upper left. Raised enamel bevels, creamy ivory #fff7e7, chocolate cocoa #654c3f edge, warm natural shadows, fine honey-gold #ffc857 piping.\nOne 1536x1024 landscape transparent mobile game UI sprite atlas. EXACTLY SIX separate assets in THREE widely spaced horizontal rows. Each row has exactly two objects: one very wide completely BLANK button on the LEFT occupying about two thirds of the image width, and a single small isolated reward item on the RIGHT. All rows equally spaced. Every object fully detached with clear transparent gutters. No connecting panels. \nLeft column: 3 matching LONG horizontal pill-shaped raised lacquered buttons. Each one about 4.8 times as wide as tall, rounded ends, baked chocolate base bevel and a double honey-gold rim, polished highlight along upper left edge, tiny symmetrical cat ears ONLY at the upper outer corners. Wide and completely empty flat center area free of any icon, paw, glyph, line or text for dynamic captions. Right column: 3 little toy treasures each roughly as tall as its corresponding button, clear silhouette for 32px use.\nTOP ROW: blank bright honey-gold button left, a single chunky gold coin embossed with a cat paw on the right. MIDDLE ROW: blank bright sky-cyan teal button left, single faceted golden five-point star with a tiny ivory glint on the right. BOTTOM ROW: blank vanilla cream button left, round rose-gold chess medal embossed with a chess knight on a short sky blue ribbon on the right. The icons float strictly to the right of their respective buttons, never inside them. No characters or faces. No extra content. No writing at all.",
+          "promptSha256": "a4a5e6e8990292ec977098ffd2a3c98611b5f03ad96f36086cca8986cd959b2b",
+          "path": "assets/daily/2026/12/29/20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1783676,
+          "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+          "recordedAt": "2026-12-29T11:01:48+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:59:55+08:00",
+            "resultObservedAt": "2026-12-29T11:01:43+08:00"
+          },
+          "sourceFile": "exec-d8baf36c-c398-4931-bdaa-2872ce78db58.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.3343359629313151,
+            "visibleAlphaBounds": [
+              58,
+              22,
+              1471,
+              1012
+            ]
+          }
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "chibi-chess-cat-sunroom-v1",
+          "type": "library-review",
+          "observations": [
+            "午后窗边，奶糖喵举起金色棋马，可可喵在对面。双猫与棋盘集中在画面中段，顶部天空和下部桌面可放标题与主操作。",
+            "透视棋盘属于插画背景，不能按对局棋盘取格。书脊有细小金色纹饰。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 0,
+            "edgeAlphaMax": 255,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "threshold": 8
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-moon-search-v1",
+          "type": "library-review",
+          "observations": [
+            "奶糖喵举放大镜寻找棋友，前方有白兵。月牙与暖灯形成冷暖对比，水面下部可加对手和操作区。",
+            "放大镜内眼睛有刻意放大效果。画中棋台为装饰。计时、寻找和匹配成功文字均可替换。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 0,
+            "edgeAlphaMax": 255,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "threshold": 8
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-result-panel-v1",
+          "type": "library-review",
+          "observations": [
+            "双猫、猫爪金章、可可色缎带与奶油色正文组成通用弹窗。胜利、和棋、惜败示例使用同一张底图，标题和奖品动态叠加。",
+            "外框贴近画布边界，四周最外缘 alpha 最大为 6。取用整图。实际为 1254 × 1254，原始请求为 1024 × 1024。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 172999,
+            "edgeAlphaMax": 6,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "threshold": 8
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-action-rewards-v1",
+          "type": "library-review",
+          "observations": [
+            "左列为金、天青、奶油三枚空白猫耳按钮，右列为猫爪金币、星星与棋马奖章。每个轮廓均相互独立。",
+            "图集 2 列 3 行，左右列宽不同。用独立矩形取图，边界按 alpha 大于 8 计算，保留八像素余量。奖章高于宽，按原比例展示。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 525865,
+            "edgeAlphaMax": 1,
+            "alphaRange": [
+              0,
+              254
+            ],
+            "threshold": 8,
+            "columns": 2,
+            "rows": 3,
+            "frames": {
+              "gold": [
+                50,
+                14,
+                1101,
+                320
+              ],
+              "coin": [
+                1203,
+                49,
+                276,
+                276
+              ],
+              "teal": [
+                50,
+                349,
+                1102,
+                321
+              ],
+              "star": [
+                1205,
+                383,
+                267,
+                253
+              ],
+              "cream": [
+                50,
+                683,
+                1101,
+                322
+              ],
+              "medal": [
+                1204,
+                681,
+                262,
+                339
+              ]
+            },
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0
+          }
+        }
+      ],
+      "notes": [
+        "猫咪棋室手动扩展，包含主界面与匹配场景、结算弹窗及按钮奖励图集。结算弹窗归入状态反馈，场景及控件归入界面参考。",
+        "当日定时批次和其余手动批次均单独保留。",
+        "两张竖版场景为不透明原画。弹窗和奖励按钮图集含实际透明区域。布局文件记录叠加区域与取图矩形。",
+        "离线页面仅展示界面流程。4 秒后配对成功、对手身份和结算数据均为演示内容。未接入网络匹配服务，未在微信小程序实机测试。"
+      ],
+      "authorization": {
+        "type": "explicit-manual-addition",
+        "request": "继续生成一些猫咪棋室的Q版主界面、匹配界面和结算弹窗素材",
+        "plannedAdditionalCalls": 4,
+        "callsAlreadyToday": 20
+      },
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "attempts": 4,
+        "originalFilesPreserved": true,
+        "styleArchiveVerified": true,
+        "newStyleId": "chibi-fantasy",
+        "noResampling": true,
+        "reviewedAt": "2026-12-29T11:09:59+08:00",
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged history page source",
+        "browserVisualVerification": true,
+        "browserScope": "Offline Chrome at widths 320, 390, 1320. Gallery and single views, match cancellation and countdown, win/draw/loss, rematch, home and raw art. No WeChat device test.",
+        "previousRunsUnchanged": true,
+        "localDateTotalToolCalls": 24,
+        "scheduledCallsToday": 4,
+        "priorManualCallsToday": 16,
+        "manualCallsThisRun": 4
+      },
+      "completedAt": "2026-12-29T11:09:59+08:00"
     }
   ]
 }

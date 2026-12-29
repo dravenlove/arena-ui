@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>猫咪棋室 · 对局界面</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  color-scheme:light;
+  font:15px/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:#482817;background:#f8ecd7;
+  --muted:#816149;--gold:#ad6022;--rule:#91470d36;
+  --gap:clamp(14px,1.85vw,30px);
+}
+body{
+  margin:0;min-height:100svh;padding:clamp(16px,3.5vh,42px) 3.5vw max(18px,env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse at 22% 0%,#fffaf0 3%,transparent 68%),linear-gradient(120deg,#f9efd9,#f2dcc1);
+}
+h1,h2,p{margin:0}
+button{
+  font:inherit;color:inherit;border:0;appearance:none;background:none;padding:0;
+  cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;white-space:nowrap;
+}
+button:focus-visible{outline:3px solid #0098b2;outline-offset:2px}
+[hidden]{display:none!important}
+main{max-width:min(1440px,max(880px,calc(200svh - 354px)));margin:auto}
+header,.tools,.tabs,.label,footer,.switcher{display:flex;align-items:center}
+header,footer,.label{justify-content:space-between}
+header{
+  gap:18px;flex-wrap:wrap;padding-bottom:clamp(12px,2.2vh,24px);
+  margin-bottom:clamp(14px,2.6vh,28px);border-bottom:1px solid var(--rule)
+}
+.kicker{font:750 11px/1.3 system-ui;letter-spacing:.19em;color:var(--gold);margin-bottom:4px}
+h1{font-size:clamp(22px,2.1vw,32px);line-height:1.2;letter-spacing:.04em}
+h1 span{font-size:.51em;letter-spacing:.04em;font-weight:550;color:var(--muted);margin-left:12px;vertical-align:middle}
+.tools{gap:14px;font-size:13px;font-weight:600}
+.tabs{gap:2px;background:#64371611;border-radius:30px;padding:4px}
+.tabs button{padding:7px 16px;border-radius:24px;color:var(--muted);line-height:1.5}
+.tabs [aria-pressed=true]{background:#fffcf2;color:#874010;box-shadow:0 2px 5px #52260a22,0 0 0 1px #7c461212}
+#raw,#back{border:1px solid #9655114a;background:#fff8e8ae;border-radius:24px;font-size:13px;font-weight:650;padding:9px 16px}
+#raw[aria-pressed=true]{color:#ffefd5;background:#68402a}
+button:hover{filter:brightness(1.04)}
+.switcher{justify-content:center;gap:14px;margin:0 auto 14px}
+.switcher button{font-size:14px;font-weight:650}
+#gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+article{min-width:0;position:relative}
+.stage{
+  width:100%;aspect-ratio:2/3;overflow:hidden;position:relative;isolation:isolate;container-type:inline-size;
+  border-radius:clamp(14px,1.7vw,26px);background:#fee8bd;
+  box-shadow:0 12px 28px -12px #45210555,0 2px 4px #47220520,0 0 0 1px #94603026;
+}
+.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.open{position:absolute;inset:0;z-index:6;border-radius:20px;cursor:zoom-in}
+.label{font-weight:700;margin:14px 3px 0;gap:8px;font-size:16px}
+.number{font:750 12px/1.4 system-ui;color:var(--gold);margin-right:10px;letter-spacing:.08em}
+.enter{color:var(--muted);font-size:12px;font-weight:500}
+footer{margin-top:22px;color:var(--muted);font-size:12px;gap:10px;flex-wrap:wrap}
+#error{padding:10px 12px;border:1px solid var(--rule);background:#fff9e9;border-radius:12px;margin:0 0 12px}
+[data-mode=single] #gallery{display:block;width:min(100%,max(370px,calc((100svh - 217px) * .6666667)),560px);margin:auto}
+[data-mode=single] article:not(.active),[data-mode=single] .open,[data-mode=single] .label,
+[data-mode=gallery] .switcher{display:none}
+[data-mode=single] footer{justify-content:center}
+[data-mode=single] #deskHint{display:none}
+.ui{position:absolute;inset:0}
+.gameTitle{
+  position:absolute;top:7%;left:0;width:100%;text-align:center;line-height:1.25;
+  font-size:14.3cqw;font-weight:1000;letter-spacing:.045em;color:#fff2b1;
+  -webkit-text-stroke:1.65cqw #723210;paint-order:stroke fill;
+  text-shadow:0 .5cqw #ffbf42,0 1.35cqw #873911,0 2.05cqw #592508,0 2.7cqw 2.6cqw #46200685;
+  font-family:"Arial Rounded MT Bold","PingFang SC","Microsoft YaHei",sans-serif;
+}
+.gameTitle span{display:inline-block;transform:rotate(-5deg)}
+.gameTitle span:nth-child(2){transform:translateY(-.9cqw) rotate(3deg)}
+.gameTitle span:nth-child(3){transform:translateY(-.9cqw) rotate(-2deg)}
+.gameTitle span:nth-child(4){transform:rotate(5deg)}
+.bottom{
+  width:100%;position:absolute;bottom:5%;display:flex;flex-direction:column;
+  align-items:center;gap:3.6cqw;
+}
+.mode{
+  display:flex;align-items:center;gap:1cqw;border-radius:7cqw;padding:1cqw;
+  background:#502408c9;box-shadow:inset 0 0 0 .3cqw #ffdda87a,0 .6cqw 2cqw #33150240;
+}
+.mode button{
+  border-radius:6cqw;width:21cqw;min-height:10cqw;
+  font-size:3.7cqw;line-height:1;font-weight:800;color:#fff5cf;
+}
+.mode [aria-pressed=true]{
+  color:#602903;background:linear-gradient(#fff7c6,#ffc953);
+  box-shadow:inset 0 0 0 .3cqw #fff8c7,inset 0 -.65cqw #d9892d;
+}
+.sprite{background-repeat:no-repeat;display:block}
+.action{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  font-size:5.45cqw;font-weight:950;letter-spacing:.06em;color:#55240b;
+  text-shadow:0 .38cqw .22cqw #fff4c0c4;width:70cqw;height:18cqw;
+  filter:drop-shadow(0 .95cqw 1.3cqw #45230d50);border-radius:7cqw;
+}
+.action span{transform:translateY(4%);line-height:1.3}
+.action:hover{filter:brightness(1.05) drop-shadow(0 .95cqw 1.3cqw #45230d50)}
+.action:active{transform:translateY(.5cqw) scale(.985)}
+.action[data-skin=teal]{color:#103d44;text-shadow:0 .25cqw #c0fafd}
+#match .gameTitle{
+  top:7.3%;font-size:11.4cqw;color:#fff5ca;
+  -webkit-text-stroke:1.4cqw #143d54;text-shadow:0 .45cqw #f8c960,0 1.3cqw #11354b,0 1.7cqw 1.5cqw #0926328c;
+}
+.matchInfo,.rivals{
+  display:flex;align-items:center;justify-content:center;gap:3cqw;
+  border-radius:6cqw;background:#07273edb;box-shadow:inset 0 0 0 .35cqw #9be7ec70,0 .6cqw 1.6cqw #042b402b;
+  color:#fffcdd;font-size:3.7cqw;line-height:1.4;font-weight:750;
+}
+.matchInfo{
+  position:absolute;left:50%;transform:translateX(-50%);top:19%;white-space:nowrap;
+  padding:1.45cqw 4cqw;letter-spacing:.015em;
+}
+#clock{font-variant-numeric:tabular-nums;color:#8febff}
+.rivals{padding:2.35cqw 5.2cqw;gap:4.2cqw;font-size:4.05cqw}
+.rivals small{color:#a3e3e6;font-size:3.2cqw;font-weight:500}
+#opponent{color:#ffdc86}
+#result .scene{filter:blur(1.3cqw) brightness(.48);transform:scale(1.08)}
+.dialog{width:99%;aspect-ratio:1;position:absolute;left:.5%;top:50%;transform:translateY(-50%)}
+#panel{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.box{position:absolute;display:flex;align-items:center;justify-content:center}
+#outcome{
+  color:#fff7c4;font-weight:950;letter-spacing:.045em;white-space:nowrap;line-height:1;
+  -webkit-text-stroke:1.05cqw #703109;paint-order:stroke fill;text-shadow:0 .82cqw #7d380f;
+}
+#details{flex-direction:column;text-align:center;justify-content:space-evenly;container-type:size}
+.resultInfo{font-size:min(5.1cqw,11cqh);font-weight:800;color:#64371b;white-space:nowrap}
+.loot{display:flex;align-items:center;justify-content:space-around;width:100%;gap:2%}
+.loot div{width:31%;display:flex;flex-direction:column;align-items:center;gap:.3cqw}
+.loot i{height:min(20cqw,27cqh);width:auto}
+.loot b{font-size:min(5cqw,10.2cqh);font-variant-numeric:tabular-nums;white-space:nowrap;color:#642e0e}
+.resultActions{display:flex;gap:3%;width:100%;justify-content:center}
+.resultActions .action{width:48.5%;height:min(17cqw,30cqh);font-size:min(5.8cqw,12cqh);letter-spacing:0}
+[data-raw=true] .ui{visibility:hidden}
+[data-raw=true] #result .scene{visibility:hidden}
+[data-raw=true] #result .stage{background:#e4d9c9}
+[data-raw=true] #result .dialog{width:100%;left:0}
+@media(max-width:899px){
+  main{max-width:550px}
+  body{padding:14px 3.2vw max(16px,env(safe-area-inset-bottom))}
+  #back,.kicker,h1 span{display:none}
+  header{padding-bottom:11px;margin-bottom:11px;gap:6px}
+  h1{font-size:clamp(18px,5.4vw,24px)}
+  .tabs button{padding:7px 11px}
+  .switcher,.switcher .tabs{width:100%}
+  .switcher .tabs button{flex:1}
+  .switcher{margin-bottom:12px}
+  #raw{padding:8px 12px}
+  .tools{gap:6px}
+  [data-mode=single] #gallery{width:min(100%,max(320px,calc((100svh - 174px) * .6666667)))}
+  .stage{border-radius:16px}
+  footer{margin-top:14px}
+}
+@media(max-width:425px){
+  .tools,.tabs button,#raw{font-size:12px}
+  #outcomes button{padding:6px 8px}
+  #raw{padding:8px 9px}
+  .tools{gap:5px}
+}
+@media(max-width:354px){
+  h1{font-size:17px}
+  #outcomes button{padding:6px}
+  #raw{padding:7px}
+  .tools,.tabs button,#raw{font-size:11px}
+}
+</style>
+</head>
+<body data-mode="single" data-raw="false">
+<main>
+  <header>
+    <div><p class="kicker">ARENA UI &nbsp; / &nbsp; CAT CHESS</p><h1>猫咪棋室<span>对局界面</span></h1></div>
+    <div class="tools">
+      <div id="outcomes" class="tabs" role="group" aria-label="预览对局结果">
+        <button data-outcome="win" aria-pressed="true">胜利</button>
+        <button data-outcome="draw" aria-pressed="false">和棋</button>
+        <button data-outcome="loss" aria-pressed="false">惜败</button>
+      </div>
+      <button id="raw" aria-pressed="false">查看原画</button>
+    </div>
+  </header>
+  <nav class="switcher" aria-label="切换场景">
+    <button id="back">返回总览</button>
+    <div id="scenes" class="tabs">
+      <button data-scene="home">主界面</button>
+      <button data-scene="match">匹配</button>
+      <button data-scene="result">结算</button>
+    </div>
+  </nav>
+  <p id="error" role="alert" hidden>素材加载失败，请完整解压后打开页面。</p>
+  <div id="gallery">
+    <article id="home" class="active">
+      <div class="stage">
+        <img class="scene" alt="奶糖棋屋">
+        <div class="ui">
+          <h2 class="gameTitle"><span>猫</span><span>咪</span><span>棋</span><span>室</span></h2>
+          <div class="bottom">
+            <div class="mode" role="group" aria-label="选择每方用时">
+              <button data-min="3">3 分钟</button>
+              <button data-min="5">5 分钟</button>
+              <button data-min="10">10 分钟</button>
+            </div>
+            <button class="sprite action" id="start" data-skin="gold"><span>快速匹配</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="label"><span><span class="number">01</span>主界面</span><span class="enter">进入预览 ↗</span></div>
+      <button class="open" aria-label="进入主界面预览"></button>
+    </article>
+    <article id="match">
+      <div class="stage">
+        <img class="scene" alt="月光鱼池">
+        <div class="ui">
+          <h2 id="matchTitle" class="gameTitle" aria-live="polite">寻找棋友</h2>
+          <div class="matchInfo"><span id="duration"></span><span id="clock">00:00</span></div>
+          <div class="bottom">
+            <div class="rivals"><span>奶糖喵</span><small>对阵</small><span id="opponent">等待中…</span></div>
+            <button class="sprite action" id="matchAction" data-skin="teal"><span>取消匹配</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="label"><span><span class="number">02</span>匹配界面</span><span class="enter">进入预览 ↗</span></div>
+      <button class="open" aria-label="进入匹配预览"></button>
+    </article>
+    <article id="result">
+      <div class="stage">
+        <img class="scene" alt="">
+        <div class="dialog">
+          <img id="panel" alt="结算弹窗底图">
+          <div class="ui">
+            <h2 id="outcome" class="box" aria-live="polite"></h2>
+            <div class="box" id="details">
+              <div class="resultInfo"></div>
+              <div class="loot">
+                <div><i class="sprite" data-icon="coin"></i><b></b></div>
+                <div><i class="sprite" data-icon="star"></i><b></b></div>
+                <div><i class="sprite" data-icon="medal"></i><b></b></div>
+              </div>
+              <div class="resultActions">
+                <button class="sprite action" id="returnHome" data-skin="cream"><span>回到大厅</span></button>
+                <button class="sprite action" id="again" data-skin="gold"><span>再来一局</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="label"><span><span class="number">03</span>结算弹窗</span><span class="enter">进入预览 ↗</span></div>
+      <button class="open" aria-label="进入结算预览"></button>
+    </article>
+  </div>
+  <footer><span>离线演示 · 匹配与奖励均为示例</span><span id="deskHint">选择任一画面体验交互</span></footer>
+</main>
+<script>
+'use strict';
+const atlas = {"schemaVersion":1,"runId":"20261229-105510-chess-lobby","styleId":"chibi-fantasy","origin":"top-left","rectOrder":["x","y","width","height"],"sourceRoot":"relative to layout.json","boxUnits":"normalized to source image","frameUnits":"PNG pixels","buttons":{"gold":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[50,14,1101,320],"label":"蜂蜜金"},"teal":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[50,349,1102,321],"label":"天青"},"cream":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[50,683,1101,322],"label":"奶油白"}},"rewards":{"coin":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[1203,49,276,276],"label":"猫爪金币"},"star":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[1205,383,267,253],"label":"星星"},"medal":{"assetId":"chibi-chess-cat-action-rewards-v1","source":"library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4","frame":[1204,681,262,339],"label":"棋马奖章"}},"home":{"assetId":"chibi-chess-cat-sunroom-v1","source":"library/chibi-fantasy/chibi-chess-cat-sunroom-v1.png","size":[1024,1536],"sha256":"75acb637fedb45220fda1c682aa57e58d71d5d15cc22756d08ae6474f3434dbc","titleBox":[0.15,0.05,0.7,0.18],"actionBox":[0.12,0.708,0.76,0.255]},"match":{"assetId":"chibi-chess-cat-moon-search-v1","source":"library/chibi-fantasy/chibi-chess-cat-moon-search-v1.png","size":[1024,1536],"sha256":"2aa229c281803a7973256b38f6e79b73d1707ab379904a73bab25ab22796ef9a","titleBox":[0.15,0.05,0.7,0.18],"actionBox":[0.12,0.708,0.76,0.255]},"modal":{"assetId":"chibi-chess-cat-result-panel-v1","source":"library/chibi-fantasy/chibi-chess-cat-result-panel-v1.png","size":[1254,1254],"sha256":"788546177b1ee20b3b0ddeb91c90b5221e4fb4bef6bfd9c26f4dcdf8ca4b596c","titleBox":[0.21,0.19,0.58,0.086],"bodyBox":[0.115,0.338,0.77,0.555]}};
+const $=id=>document.getElementById(id);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const compact=matchMedia('(max-width:899px)');
+const body=document.body;
+const outcomes={
+  win:['胜利',120,3,18],
+  draw:['和棋',80,2,0],
+  loss:['惜败',40,1,-8]
+};
+let scene='home',outcome='win',minutes=5,found=false,timer=null,elapsed=0;
+function paint(el,item){
+  const [x,y,w,h]=item.frame,[W,H]=item.size;
+  if(el.dataset.icon) el.style.aspectRatio=w+' / '+h;
+  el.style.backgroundImage='url("'+item.source+'")';
+  el.style.backgroundSize=(100*W/w)+'% '+(100*H/h)+'%';
+  el.style.backgroundPosition=(100*x/(W-w||1))+'% '+(100*y/(H-h||1))+'%';
+}
+function box(el,[x,y,w,h]){
+  Object.assign(el.style,{left:x*100+'%',top:y*100+'%',width:w*100+'%',height:h*100+'%'});
+}
+function pressed(selector,key,id){
+  for(const b of all(selector))b.setAttribute('aria-pressed',String(b.dataset[key]===String(id)));
+}
+function result(){
+  const [title,gold,star,rank]=outcomes[outcome];
+  $('outcome').textContent=title;
+  document.querySelector('.resultInfo').textContent=minutes+' 分钟快棋 · 26 回合';
+  const labels=['金币 +'+gold,'星星 +'+star,'积分 '+(rank>0?'+':'')+rank];
+  all('.loot b').forEach((el,i)=>el.textContent=labels[i]);
+  pressed('[data-outcome]','outcome',outcome);
+}
+function match(){
+  $('matchTitle').textContent=found?'匹配成功':'寻找棋友';
+  $('clock').textContent='00:'+String(elapsed).padStart(2,'0');
+  $('duration').textContent=minutes+' 分钟快棋';
+  $('opponent').textContent=found?'可可喵':'等待中…';
+  $('matchAction').querySelector('span').textContent=found?'查看结算':'取消匹配';
+  $('matchAction').dataset.skin=found?'gold':'teal';
+  paint($('matchAction'),atlas.buttons[$('matchAction').dataset.skin]);
+}
+function stop(){clearInterval(timer);timer=null}
+function raw(value){
+  body.dataset.raw=String(value);
+  $('raw').textContent=value?'恢复界面':'查看原画';
+  $('raw').setAttribute('aria-pressed',String(value));
+}
+function show(id,overview=false){
+  stop();
+  found=false;elapsed=0;
+  const gallery=overview&&!compact.matches;
+  scene=gallery?'home':id;
+  body.dataset.mode=gallery?'gallery':'single';
+  for(const el of all('article')){
+    el.classList.toggle('active',el.id===scene);
+    el.querySelector('.stage').inert=gallery;
+  }
+  pressed('[data-scene]','scene',scene);
+  pressed('[data-min]','min',minutes);
+  match();result();
+  if(!gallery&&scene==='match'){
+    timer=setInterval(()=>{
+      if(body.dataset.raw==='true')return;
+      if(++elapsed===4){found=true;stop()}
+      match();
+    },1000);
+  }
+}
+for(const b of all('.open'))b.onclick=()=>show(b.closest('article').id);
+for(const b of all('[data-scene]'))b.onclick=()=>show(b.dataset.scene);
+for(const b of all('[data-min]'))b.onclick=()=>{
+  minutes=Number(b.dataset.min);
+  pressed('[data-min]','min',minutes);
+  match();result();
+};
+for(const b of all('[data-outcome]'))b.onclick=()=>{
+  raw(false);outcome=b.dataset.outcome;
+  if(body.dataset.mode==='single')show('result');
+  else result();
+};
+$('back').onclick=()=>show('home',true);
+$('raw').onclick=()=>raw(body.dataset.raw!=='true');
+$('matchAction').onclick=()=>show(found?'result':'home');
+$('start').onclick=$('again').onclick=()=>show('match');
+$('returnHome').onclick=()=>show('home');
+// 跨过布局断点时只收起总览，保留单屏中的计时、时长和结算选择。
+compact.addEventListener('change',()=>{
+  if(compact.matches && body.dataset.mode==='gallery') show('home');
+});
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(body.dataset.raw==='true')raw(false);
+    else show('home',true);
+  }
+});
+document.querySelector('#home .scene').src=atlas.home.source;
+document.querySelector('#match .scene').src=atlas.match.source;
+document.querySelector('#result .scene').src=atlas.home.source;
+$('panel').src=atlas.modal.source;
+box($('outcome'),atlas.modal.titleBox);
+box($('details'),atlas.modal.bodyBox);
+$('outcome').style.fontSize=Math.min(9.5,atlas.modal.titleBox[3]*76,atlas.modal.titleBox[2]*38)+'cqw';
+for(const b of all('[data-skin]'))paint(b,atlas.buttons[b.dataset.skin]);
+for(const i of all('[data-icon]'))paint(i,atlas.rewards[i.dataset.icon]);
+show('home',true);
+const files=new Set([atlas.home,atlas.match,atlas.modal,...Object.values(atlas.buttons),...Object.values(atlas.rewards)].map(v=>v.source));
+Promise.all([...files].map(src=>new Promise((ok,fail)=>{
+  const img=new Image();img.onload=ok;img.onerror=()=>fail(new Error(src));img.src=src;
+}))).then(()=>body.dataset.ready='true').catch(err=>{$('error').hidden=false;console.error(err)});
+</script>
+</body>
+</html>

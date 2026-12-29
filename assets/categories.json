@@ -256,6 +256,10 @@
     "chibi-chess-cat-milk-board-v1": "interface",
     "chibi-chess-cat-moon-board-v1": "interface",
     "chibi-chess-cat-duel-plates-v1": "interface",
-    "chibi-chess-cat-replay-keys-v1": "interface"
+    "chibi-chess-cat-replay-keys-v1": "interface",
+    "chibi-chess-cat-sunroom-v1": "interface",
+    "chibi-chess-cat-moon-search-v1": "interface",
+    "chibi-chess-cat-result-panel-v1": "feedback",
+    "chibi-chess-cat-action-rewards-v1": "interface"
   }
 }

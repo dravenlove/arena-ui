@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261229-105510-chess-lobby",
+  "styleId": "chibi-fantasy",
+  "origin": "top-left",
+  "rectOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "sourceRoot": "relative to layout.json",
+  "boxUnits": "normalized to source image",
+  "frameUnits": "PNG pixels",
+  "buttons": {
+    "gold": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        50,
+        14,
+        1101,
+        320
+      ],
+      "label": "蜂蜜金"
+    },
+    "teal": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        50,
+        349,
+        1102,
+        321
+      ],
+      "label": "天青"
+    },
+    "cream": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        50,
+        683,
+        1101,
+        322
+      ],
+      "label": "奶油白"
+    }
+  },
+  "rewards": {
+    "coin": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        1203,
+        49,
+        276,
+        276
+      ],
+      "label": "猫爪金币"
+    },
+    "star": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        1205,
+        383,
+        267,
+        253
+      ],
+      "label": "星星"
+    },
+    "medal": {
+      "assetId": "chibi-chess-cat-action-rewards-v1",
+      "source": "library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4",
+      "frame": [
+        1204,
+        681,
+        262,
+        339
+      ],
+      "label": "棋马奖章"
+    }
+  },
+  "home": {
+    "assetId": "chibi-chess-cat-sunroom-v1",
+    "source": "library/chibi-fantasy/chibi-chess-cat-sunroom-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "75acb637fedb45220fda1c682aa57e58d71d5d15cc22756d08ae6474f3434dbc",
+    "titleBox": [
+      0.15,
+      0.05,
+      0.7,
+      0.18
+    ],
+    "actionBox": [
+      0.12,
+      0.708,
+      0.76,
+      0.255
+    ]
+  },
+  "match": {
+    "assetId": "chibi-chess-cat-moon-search-v1",
+    "source": "library/chibi-fantasy/chibi-chess-cat-moon-search-v1.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "2aa229c281803a7973256b38f6e79b73d1707ab379904a73bab25ab22796ef9a",
+    "titleBox": [
+      0.15,
+      0.05,
+      0.7,
+      0.18
+    ],
+    "actionBox": [
+      0.12,
+      0.708,
+      0.76,
+      0.255
+    ]
+  },
+  "modal": {
+    "assetId": "chibi-chess-cat-result-panel-v1",
+    "source": "library/chibi-fantasy/chibi-chess-cat-result-panel-v1.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "788546177b1ee20b3b0ddeb91c90b5221e4fb4bef6bfd9c26f4dcdf8ca4b596c",
+    "titleBox": [
+      0.21,
+      0.19,
+      0.58,
+      0.086
+    ],
+    "bodyBox": [
+      0.115,
+      0.338,
+      0.77,
+      0.555
+    ]
+  }
+}
