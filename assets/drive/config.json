@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3667006
+      "size": 3740073
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 12273
+      "size": 12372
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 252898
+      "size": 258147
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,12 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-150715-chess-room",
-    "folderId": "1pWP8GQrpZTJPDhTWVwPuPOWjXmqeS6V2",
+    "runId": "20261230-043339",
+    "folderId": "1EcJjaZQV8cTp8pBZvEJiAv49td20LoE1",
     "styleFolders": {
-      "chibi-fantasy": "12O3wbTK6Rej_biA8zdTqxwksDScsowZ-"
+      "dark-metal": "1iv1qkr1s1BZS8t4ChjejasrkpziSMnxw",
+      "chibi-fantasy": "1jkjVxDCtmDzsiDOwVweR52p1orIJboz6"
     },
-    "manifestFileId": "1o9lRTXOTxtErW3n0YIwX9E7zffiSDcD4"
+    "manifestFileId": "1T2mh6_MPIOO7NtT2SOddOC7P-njNdcNL"
   }
 }

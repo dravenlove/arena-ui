@@ -1,0 +1,1937 @@
+{
+  "id": "20261230-043339",
+  "date": "2026-12-30",
+  "time": "04:33:39",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/30/20261230-043339/manifest.json",
+  "kind": "scheduled",
+  "status": "complete",
+  "assets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      },
+      "path": "assets/daily/2026/12/30/20261230-043339/benchmark/ui-kit-board.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1627923,
+      "sha256": "706ed834c05f439c14b80a30719a0720aa073e74cfe17b14512aaebe39b9fd60",
+      "recordedAt": "2026-12-30T04:36:37+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-30T04:34:14+08:00",
+        "resultObservedAt": "2026-12-30T04:35:01+08:00"
+      },
+      "sourceFile": "exec-e66a902c-4b44-42cc-9282-6dad2968f052.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "progressBarMeasurements": [
+          {
+            "label": "HP",
+            "scanY": 146,
+            "fillExtentX": [
+              938,
+              1331
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 100.0,
+            "labelPercent": 100
+          },
+          {
+            "label": "MP",
+            "scanY": 189,
+            "fillExtentX": [
+              938,
+              1237
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 76.1,
+            "labelPercent": 74
+          },
+          {
+            "label": "XP",
+            "scanY": 231,
+            "fillExtentX": [
+              938,
+              1213
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 70.1,
+            "labelPercent": 71.4
+          }
+        ],
+        "progressBarMethod": "Approximate colored run with |R-B| > 65 on one scanline in the inner track, inclusive x=938..1331.",
+        "inventoryCellCount": 8,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "actionButtonCount": 3,
+        "progressBarCount": 3,
+        "tabCount": 5,
+        "badgeCount": 5,
+        "switchCount": 2,
+        "modalActionCount": 2,
+        "requiredTextReadable": true,
+        "layoutOverlapObserved": false,
+        "visibleWatermarkObserved": false,
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-30T04:40:53+08:00"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      },
+      "path": "assets/daily/2026/12/30/20261230-043339/benchmark/equipment-atlas.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1462858,
+      "sha256": "39465293527fd0e9802425c76283a9e1b99012c8e0493c9433d0409d30777d98",
+      "recordedAt": "2026-12-30T04:36:38+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-30T04:35:01+08:00",
+        "resultObservedAt": "2026-12-30T04:35:28+08:00"
+      },
+      "sourceFile": "exec-012bcd66-f452-4ad9-8f3e-bd387e492cfd.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              22,
+              28,
+              34
+            ],
+            [
+              21,
+              29,
+              35
+            ],
+            [
+              22,
+              28,
+              36
+            ],
+            [
+              24,
+              30,
+              38
+            ],
+            [
+              19,
+              25,
+              32
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            57,
+            53,
+            352,
+            468
+          ],
+          [
+            432,
+            55,
+            719,
+            455
+          ],
+          [
+            832,
+            136,
+            1089,
+            386
+          ],
+          [
+            1219,
+            83,
+            1458,
+            428
+          ],
+          [
+            72,
+            556,
+            356,
+            950
+          ],
+          [
+            436,
+            559,
+            715,
+            938
+          ],
+          [
+            793,
+            599,
+            1124,
+            885
+          ],
+          [
+            1192,
+            582,
+            1470,
+            904
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            57,
+            53,
+            32,
+            44
+          ],
+          [
+            48,
+            55,
+            49,
+            57
+          ],
+          [
+            64,
+            136,
+            63,
+            126
+          ],
+          [
+            67,
+            83,
+            78,
+            84
+          ],
+          [
+            72,
+            44,
+            28,
+            74
+          ],
+          [
+            52,
+            47,
+            53,
+            86
+          ],
+          [
+            25,
+            87,
+            28,
+            139
+          ],
+          [
+            40,
+            70,
+            66,
+            120
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "长剑",
+          "盾牌",
+          "紫晶戒指",
+          "红药水",
+          "双刃斧",
+          "骑士头盔",
+          "羊皮卷轴",
+          "天青水晶"
+        ],
+        "sideBySideComparisonReviewed": true,
+        "reviewedAt": "2026-12-30T04:40:53+08:00"
+      }
+    },
+    {
+      "id": "chibi-cat-chess-modes-v1",
+      "label": "猫咪棋室玩法入口图集",
+      "sourceTemplateId": "mode-atlas",
+      "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+      "prompt": "Create one landscape 1536x1024 opaque PNG icon atlas for Arena UI's Cat Chess Room, an original chibi fantasy mobile game. EXACTLY 8 separate miniature objects in a precise invisible matrix, FOUR equal columns by TWO equal rows. Every cell is 384 wide by 512 tall. Center each object on its own cell center at x 192, 576, 960, 1344 and y 256 or 768. The icons are deliberately small: each entire silhouette fits within the middle 220x285 pixels of its cell. Leave at least 20 percent blank margin on all four sides inside each cell. One uniform plain flat warm cream #fff7e7 opaque background across the whole sheet. No gutters, lines between cells, UI frames or tiles. No text, letters, numbers, labels, glyphs, logos, watermarks, detached decorations, cast shadows or glow. No cutoffs or overlap.\nCozy Q-style miniature toy sculptures, chunky rounded silhouettes, continuous cocoa brown #654c3f outlines, warm ivory porcelain, honey maple and polished walnut, soft matte hand-painted 3D shading, broad clean highlights from the upper left. Near frontal view with a hint of top surface. Same optical weight, simplified for reading at 48 pixels. Small cat ears and paw details integrated into the shapes. For any character use a very big head on a tiny two-head-tall body. Honey gold #ffc857 only on actions and rewards, sky cyan #60c9e8 for selection and energy. No coral, mint or lavender; those are reserved for danger, healing and epic rarity. No realistic dark metal, no humans, no detailed setting.\nEight playable chess modes. TOP ROW, strictly left to right:\n1. Friendly duel: two plump cat-ear pawn figurines, ivory and cocoa, facing one another with their bases touching as a compact pair.\n2. Blitz: one rounded honey-gold twin chess clock with two ivory dials and two push buttons, lightning-shaped hands, no dial markings at all.\n3. Ranked play: one proud golden crowned chess queen figurine with tiny white wings attached directly to its shoulders.\n4. Knight puzzle: one chunky ivory jigsaw puzzle piece with a bold raised dark horse-head chess knight silhouette on its face.\nBOTTOM ROW, strictly left to right:\n5. Beginner lesson: a single open cocoa-bound storybook with a big raised wooden rook rising from its cream page, all pages otherwise blank.\n6. Pawn promotion: one small ivory cat pawn with a distinctly oversized golden crown sitting at a jaunty angle directly on its head.\n7. Blindfold chess: one sleeping cocoa cat-head mask with two pointy ears, a broad ivory cloth blindfold over both eyes and tiny whiskers, no body.\n8. King defense: one stout ivory castle battlement with a dark chess king wearing a cross finial peeking up from inside, with a single inset sky-cyan energy gem at the gate. Do not add a separate shield or banner.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "navigation",
+      "benchmarkId": null,
+      "promptVersion": "chibi-cat-chess-modes-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "def8277be7852cdbe61d2cccf0760fd200285459b925d1917f41e397d558d002",
+      "path": "assets/daily/2026/12/30/20261230-043339/library/chibi-fantasy/chibi-cat-chess-modes-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1442395,
+      "sha256": "cd534bffa55793552c3f08a1044911eea549f7fcaa5ada803c1155038c2e94f4",
+      "recordedAt": "2026-12-30T04:36:38+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-30T04:35:28+08:00",
+        "resultObservedAt": "2026-12-30T04:36:07+08:00"
+      },
+      "sourceFile": "exec-4b95e1a7-7a84-4f00-a934-6eaa78a65791.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              243,
+              224
+            ],
+            [
+              253,
+              243,
+              225
+            ],
+            [
+              252,
+              244,
+              229
+            ],
+            [
+              252,
+              242,
+              225
+            ],
+            [
+              254,
+              246,
+              233
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            44,
+            158,
+            341,
+            408
+          ],
+          [
+            414,
+            142,
+            737,
+            408
+          ],
+          [
+            821,
+            67,
+            1096,
+            452
+          ],
+          [
+            1180,
+            106,
+            1499,
+            434
+          ],
+          [
+            30,
+            655,
+            354,
+            912
+          ],
+          [
+            442,
+            581,
+            708,
+            943
+          ],
+          [
+            808,
+            663,
+            1116,
+            903
+          ],
+          [
+            1198,
+            576,
+            1488,
+            952
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            44,
+            158,
+            43,
+            104
+          ],
+          [
+            30,
+            142,
+            31,
+            104
+          ],
+          [
+            53,
+            67,
+            56,
+            60
+          ],
+          [
+            28,
+            106,
+            37,
+            78
+          ],
+          [
+            30,
+            143,
+            30,
+            112
+          ],
+          [
+            58,
+            69,
+            60,
+            81
+          ],
+          [
+            40,
+            151,
+            36,
+            121
+          ],
+          [
+            46,
+            64,
+            48,
+            72
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "好友对战",
+          "闪电战",
+          "排位赛",
+          "马步棋题",
+          "新手教程",
+          "小兵升变",
+          "盲棋",
+          "守卫国王"
+        ],
+        "requestedMaxObjectSizePx": [
+          220,
+          285
+        ],
+        "objectSizeLimitMet": false,
+        "reviewedAt": "2026-12-30T04:40:53+08:00"
+      }
+    },
+    {
+      "id": "chibi-cat-chess-room-tools-v1",
+      "label": "云朵茶会房间功能入口图集",
+      "sourceTemplateId": "utility-atlas",
+      "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+      "prompt": "Create one landscape 1536x1024 opaque PNG icon atlas for Arena UI's Cat Chess Room, an original chibi fantasy mobile game. EXACTLY 8 separate miniature objects in a precise invisible matrix, FOUR equal columns by TWO equal rows. Every cell is 384 wide by 512 tall. Center each object on its own cell center at x 192, 576, 960, 1344 and y 256 or 768. The icons are deliberately small: each entire silhouette fits within the middle 220x285 pixels of its cell. Leave at least 20 percent blank margin on all four sides inside each cell. One uniform plain flat warm cream #fff7e7 opaque background across the whole sheet. No gutters, lines between cells, UI frames or tiles. No text, letters, numbers, labels, glyphs, logos, watermarks, detached decorations, cast shadows or glow. No cutoffs or overlap.\nCozy Q-style miniature toy sculptures, chunky rounded silhouettes, continuous cocoa brown #654c3f outlines, warm ivory porcelain, honey maple and polished walnut, soft matte hand-painted 3D shading, broad clean highlights from the upper left. Near frontal view with a hint of top surface. Same optical weight, simplified for reading at 48 pixels. Small cat ears and paw details integrated into the shapes. For any character use a very big head on a tiny two-head-tall body. Honey gold #ffc857 only on actions and rewards, sky cyan #60c9e8 for selection and energy. No coral, mint or lavender; those are reserved for danger, healing and epic rarity. No realistic dark metal, no humans, no detailed setting.\nEight distinct tools for hosting and managing a private chess room. TOP ROW, strictly left to right:\n1. Create room: a tiny round ivory teapot cottage with a honey-gold roof lid, small arched wooden door in its belly, short spout and handle.\n2. Join room: a single diagonal golden skeleton key with a solid paw-shaped bow, dark paw pads and one clearly cut tooth, no padlock.\n3. Enter room code: one squat walnut keypad with cat ears and exactly six chunky blank ivory keys in three columns by two rows; one key selected in cyan. Absolutely no numbers.\n4. Invite a friend: a single sealed folded ivory letter with two tiny cat ears peeking out of its top edge and a golden paw-shaped wax seal at its center.\nBOTTOM ROW, strictly left to right:\n5. Choose side: a single thick round game counter split vertically into equal ivory and dark cocoa halves, a contrasting cat paw print across the split and a sky-cyan selection rim.\n6. Select time: one elegant cat-ear kitchen timer shaped like a round ivory kitten head, with a large honey-gold winding knob on top and one broad dark clock hand on a blank face. No numerals.\n7. Spectator seat: a single plump miniature honey-brown theater armchair, with a tall rounded cat-ear back, golden paw embroidery on the backrest and two chunky arms.\n8. Pack away pieces: one small open walnut chess case with a hinged lid, two fitted slots holding one ivory pawn and one cocoa rook upright, little gold clasp at front. No treasure or gems.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "navigation",
+      "benchmarkId": null,
+      "promptVersion": "chibi-cat-chess-room-tools-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "e070e1fc4e6ec9d97c722c77e95bf926b2338161f52b7916b79914d9c8d7828a",
+      "path": "assets/daily/2026/12/30/20261230-043339/library/chibi-fantasy/chibi-cat-chess-room-tools-v1.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1187620,
+      "sha256": "7f33e7b8f312dae535eddadb3f8c3e63a9bb06c043c235c6b93514c8cc1cf354",
+      "recordedAt": "2026-12-30T04:36:39+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-30T04:36:08+08:00",
+        "resultObservedAt": "2026-12-30T04:36:36+08:00"
+      },
+      "sourceFile": "exec-ec4e7753-1b03-4180-a457-b216bdc4e6d1.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGB",
+        "alphaRange": [
+          255,
+          255
+        ],
+        "transparentPixelRatio": 0.0,
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              242,
+              223
+            ],
+            [
+              253,
+              242,
+              222
+            ],
+            [
+              252,
+              242,
+              225
+            ],
+            [
+              252,
+              240,
+              218
+            ],
+            [
+              254,
+              245,
+              229
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            37,
+            132,
+            372,
+            421
+          ],
+          [
+            451,
+            128,
+            705,
+            415
+          ],
+          [
+            805,
+            131,
+            1112,
+            412
+          ],
+          [
+            1199,
+            140,
+            1483,
+            399
+          ],
+          [
+            54,
+            633,
+            338,
+            924
+          ],
+          [
+            428,
+            597,
+            723,
+            934
+          ],
+          [
+            796,
+            621,
+            1119,
+            937
+          ],
+          [
+            1186,
+            613,
+            1492,
+            936
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            37,
+            132,
+            12,
+            91
+          ],
+          [
+            67,
+            128,
+            63,
+            97
+          ],
+          [
+            37,
+            131,
+            40,
+            100
+          ],
+          [
+            47,
+            140,
+            53,
+            113
+          ],
+          [
+            54,
+            121,
+            46,
+            100
+          ],
+          [
+            44,
+            85,
+            45,
+            90
+          ],
+          [
+            28,
+            109,
+            33,
+            87
+          ],
+          [
+            34,
+            101,
+            44,
+            88
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "创建房间",
+          "加入房间",
+          "输入房号",
+          "邀请好友",
+          "选择阵营",
+          "设置时限",
+          "观战",
+          "收起棋子"
+        ],
+        "requestedMaxObjectSizePx": [
+          220,
+          285
+        ],
+        "objectSizeLimitMet": false,
+        "reviewedAt": "2026-12-30T04:40:53+08:00"
+      }
+    }
+  ],
+  "themeId": "navigation",
+  "startedAt": "2026-12-30T04:33:39+08:00",
+  "scheduledFor": "2026-12-30T04:30:00+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "ui-kit-board-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-30T04:34:14+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "resultObservedAt": "2026-12-30T04:35:01+08:00",
+      "outputPath": "assets/daily/2026/12/30/20261230-043339/benchmark/ui-kit-board.png",
+      "sourceFile": "exec-e66a902c-4b44-42cc-9282-6dad2968f052.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-30T04:36:37+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "equipment-atlas-v1",
+      "group": "benchmark",
+      "startedAt": "2026-12-30T04:35:01+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "resultObservedAt": "2026-12-30T04:35:28+08:00",
+      "outputPath": "assets/daily/2026/12/30/20261230-043339/benchmark/equipment-atlas.png",
+      "sourceFile": "exec-012bcd66-f452-4ad9-8f3e-bd387e492cfd.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-30T04:36:38+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-cat-chess-modes-v1",
+      "group": "library",
+      "startedAt": "2026-12-30T04:35:28+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "def8277be7852cdbe61d2cccf0760fd200285459b925d1917f41e397d558d002",
+      "resultObservedAt": "2026-12-30T04:36:07+08:00",
+      "outputPath": "assets/daily/2026/12/30/20261230-043339/library/chibi-fantasy/chibi-cat-chess-modes-v1.png",
+      "sourceFile": "exec-4b95e1a7-7a84-4f00-a934-6eaa78a65791.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-30T04:36:38+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-cat-chess-room-tools-v1",
+      "group": "library",
+      "startedAt": "2026-12-30T04:36:08+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "e070e1fc4e6ec9d97c722c77e95bf926b2338161f52b7916b79914d9c8d7828a",
+      "resultObservedAt": "2026-12-30T04:36:36+08:00",
+      "outputPath": "assets/daily/2026/12/30/20261230-043339/library/chibi-fantasy/chibi-cat-chess-room-tools-v1.png",
+      "sourceFile": "exec-ec4e7753-1b03-4180-a457-b216bdc4e6d1.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-30T04:36:39+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "ui-kit-board-v1",
+      "label": "组件视觉参考板",
+      "filename": "ui-kit-board.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: ui-mockup. Asset type: visual reference board for Arena UI, a premium dark fantasy game web component library. Generate a meticulously art-directed 1536x1024 landscape UI component specimen board on nearly black #0e1116. Modular neatly aligned grid with generous spacing, beautifully crafted thin metallic line work, warm gold #f2b632 primary action, cyan #3ec7e0 selection, blue-gray #171c24 surfaces, sharp 2px-radius corners. Top understated typography reads 'ARENA UI' and 'COMPONENT COLLECTION'. Include a top left group of gold, dark outlined secondary, and red outlined danger action buttons labeled 'BATTLE', 'EQUIP', 'DISMANTLE'; three HP red, MP cyan and XP gold progress bars with numerical labels; a tasteful dark character statistics panel; eight fantasy inventory cells with sword, shield, violet ring, red potion, axe, helmet, scroll and cyan crystal; a gold-accented modal with 'READY TO BATTLE?' and two action buttons; a tab navigation strip; a few small status badges and control switches. Flat front-facing interface layout, typography crisp and minimal, no perspective, no device, no desk, no watermarks. This is a visual exploration image, all important labels must look clean and restrained.",
+      "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "ui-kit-board-v1",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "previousComparable": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/ui-kit-board.png",
+        "promptSha256": "d5faf25ed08129d5c967c75825190a12f62f00ca1585b64e62a1cceffd519d08"
+      }
+    },
+    {
+      "id": "equipment-atlas-v1",
+      "label": "装备图集",
+      "filename": "equipment-atlas.png",
+      "promptVersion": "v1",
+      "prompt": "Use case: stylized-concept. Asset type: game inventory icon atlas. Generate one landscape 1536x1024 image with EXACTLY 4 columns and 2 rows of equal cells, no gutters, every object centered and fully contained with 20% margin in its own cell. Flat opaque uniform background #171c24 across whole sheet. Row1 left to right: elegant silver longsword with gold guard, reinforced silver and dark steel shield with cyan gemstone, delicate gold ring with violet gemstone, small round glass potion flask with red liquid. Row2 left to right: double headed dark iron battle axe, steel hornless knight helmet, rolled aged parchment scroll with gold seal, cluster of glowing cyan crystals. Hand painted 3D fantasy inventory assets, realistic metal highlights, sculptural depth, coherent top-left lighting and consistent scale. Rich detail clearly readable at small size. No UI frames, borders, labels, numbers, text, characters, watermarks. Every object isolated inside exactly its own 4-by-2 grid cell. Do not let objects overlap cells.",
+      "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "group": "benchmark",
+      "benchmarkId": "equipment-atlas-v1",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "previousComparable": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/equipment-atlas.png",
+        "promptSha256": "c0c8cd7fb54b24e104c27afd24c5f28c42e39a03fdbf28bc0d291ad5683edcd7"
+      }
+    },
+    {
+      "id": "chibi-cat-chess-modes-v1",
+      "label": "猫咪棋室玩法入口图集",
+      "filename": "chibi-cat-chess-modes-v1.png",
+      "sourceTemplateId": "mode-atlas",
+      "sourceTemplatePromptSha256": "fb648550e2b2cfa3b304c7f62652e2234fecd5e82a3942f662dadb094301587a",
+      "prompt": "Create one landscape 1536x1024 opaque PNG icon atlas for Arena UI's Cat Chess Room, an original chibi fantasy mobile game. EXACTLY 8 separate miniature objects in a precise invisible matrix, FOUR equal columns by TWO equal rows. Every cell is 384 wide by 512 tall. Center each object on its own cell center at x 192, 576, 960, 1344 and y 256 or 768. The icons are deliberately small: each entire silhouette fits within the middle 220x285 pixels of its cell. Leave at least 20 percent blank margin on all four sides inside each cell. One uniform plain flat warm cream #fff7e7 opaque background across the whole sheet. No gutters, lines between cells, UI frames or tiles. No text, letters, numbers, labels, glyphs, logos, watermarks, detached decorations, cast shadows or glow. No cutoffs or overlap.\nCozy Q-style miniature toy sculptures, chunky rounded silhouettes, continuous cocoa brown #654c3f outlines, warm ivory porcelain, honey maple and polished walnut, soft matte hand-painted 3D shading, broad clean highlights from the upper left. Near frontal view with a hint of top surface. Same optical weight, simplified for reading at 48 pixels. Small cat ears and paw details integrated into the shapes. For any character use a very big head on a tiny two-head-tall body. Honey gold #ffc857 only on actions and rewards, sky cyan #60c9e8 for selection and energy. No coral, mint or lavender; those are reserved for danger, healing and epic rarity. No realistic dark metal, no humans, no detailed setting.\nEight playable chess modes. TOP ROW, strictly left to right:\n1. Friendly duel: two plump cat-ear pawn figurines, ivory and cocoa, facing one another with their bases touching as a compact pair.\n2. Blitz: one rounded honey-gold twin chess clock with two ivory dials and two push buttons, lightning-shaped hands, no dial markings at all.\n3. Ranked play: one proud golden crowned chess queen figurine with tiny white wings attached directly to its shoulders.\n4. Knight puzzle: one chunky ivory jigsaw puzzle piece with a bold raised dark horse-head chess knight silhouette on its face.\nBOTTOM ROW, strictly left to right:\n5. Beginner lesson: a single open cocoa-bound storybook with a big raised wooden rook rising from its cream page, all pages otherwise blank.\n6. Pawn promotion: one small ivory cat pawn with a distinctly oversized golden crown sitting at a jaunty angle directly on its head.\n7. Blindfold chess: one sleeping cocoa cat-head mask with two pointy ears, a broad ivory cloth blindfold over both eyes and tiny whiskers, no body.\n8. King defense: one stout ivory castle battlement with a dark chess king wearing a cross finial peeking up from inside, with a single inset sky-cyan energy gem at the gate. Do not add a separate shield or banner.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "navigation",
+      "benchmarkId": null,
+      "promptVersion": "chibi-cat-chess-modes-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "def8277be7852cdbe61d2cccf0760fd200285459b925d1917f41e397d558d002"
+    },
+    {
+      "id": "chibi-cat-chess-room-tools-v1",
+      "label": "云朵茶会房间功能入口图集",
+      "filename": "chibi-cat-chess-room-tools-v1.png",
+      "sourceTemplateId": "utility-atlas",
+      "sourceTemplatePromptSha256": "b6148d144d6fb182353b60fbaf40fbac66e8e2ae2621938e0f91057c78b79827",
+      "prompt": "Create one landscape 1536x1024 opaque PNG icon atlas for Arena UI's Cat Chess Room, an original chibi fantasy mobile game. EXACTLY 8 separate miniature objects in a precise invisible matrix, FOUR equal columns by TWO equal rows. Every cell is 384 wide by 512 tall. Center each object on its own cell center at x 192, 576, 960, 1344 and y 256 or 768. The icons are deliberately small: each entire silhouette fits within the middle 220x285 pixels of its cell. Leave at least 20 percent blank margin on all four sides inside each cell. One uniform plain flat warm cream #fff7e7 opaque background across the whole sheet. No gutters, lines between cells, UI frames or tiles. No text, letters, numbers, labels, glyphs, logos, watermarks, detached decorations, cast shadows or glow. No cutoffs or overlap.\nCozy Q-style miniature toy sculptures, chunky rounded silhouettes, continuous cocoa brown #654c3f outlines, warm ivory porcelain, honey maple and polished walnut, soft matte hand-painted 3D shading, broad clean highlights from the upper left. Near frontal view with a hint of top surface. Same optical weight, simplified for reading at 48 pixels. Small cat ears and paw details integrated into the shapes. For any character use a very big head on a tiny two-head-tall body. Honey gold #ffc857 only on actions and rewards, sky cyan #60c9e8 for selection and energy. No coral, mint or lavender; those are reserved for danger, healing and epic rarity. No realistic dark metal, no humans, no detailed setting.\nEight distinct tools for hosting and managing a private chess room. TOP ROW, strictly left to right:\n1. Create room: a tiny round ivory teapot cottage with a honey-gold roof lid, small arched wooden door in its belly, short spout and handle.\n2. Join room: a single diagonal golden skeleton key with a solid paw-shaped bow, dark paw pads and one clearly cut tooth, no padlock.\n3. Enter room code: one squat walnut keypad with cat ears and exactly six chunky blank ivory keys in three columns by two rows; one key selected in cyan. Absolutely no numbers.\n4. Invite a friend: a single sealed folded ivory letter with two tiny cat ears peeking out of its top edge and a golden paw-shaped wax seal at its center.\nBOTTOM ROW, strictly left to right:\n5. Choose side: a single thick round game counter split vertically into equal ivory and dark cocoa halves, a contrasting cat paw print across the split and a sky-cyan selection rim.\n6. Select time: one elegant cat-ear kitchen timer shaped like a round ivory kitten head, with a large honey-gold winding knob on top and one broad dark clock hand on a blank face. No numerals.\n7. Spectator seat: a single plump miniature honey-brown theater armchair, with a tall rounded cat-ear back, golden paw embroidery on the backrest and two chunky arms.\n8. Pack away pieces: one small open walnut chess case with a hinged lid, two fitted slots holding one ivory pawn and one cocoa rook upright, little gold clasp at front. No treasure or gems.",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "navigation",
+      "benchmarkId": null,
+      "promptVersion": "chibi-cat-chess-room-tools-v1",
+      "requestedSize": [
+        1536,
+        1024
+      ],
+      "transparentBackground": false,
+      "promptSha256": "e070e1fc4e6ec9d97c722c77e95bf926b2338161f52b7916b79914d9c8d7828a"
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "ui-kit-board-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与 12 月 29 日同提示词样本并排查看，三个操作按钮新增图标，进度条挪到右上。属性由右侧两列六项变为左侧一列八项，背包移到中间，仍是 4 列 2 行。剑的高亮和物品数量角标消失，标签页从六个减至五个。",
+        "ARENA UI、BATTLE、EQUIP、DISMANTLE 及 READY TO BATTLE? 可辨。HP、MP、XP 的条长粗测约为 100%、76%、70%，标注数值对应 100%、74%、71.4%。",
+        "主观上更容易找到背包，但下方控件说明在小屏上偏小。单次布局差异可能来自随机采样，不能据此判断模型升级。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "progressBarMeasurements": [
+          {
+            "label": "HP",
+            "scanY": 146,
+            "fillExtentX": [
+              938,
+              1331
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 100.0,
+            "labelPercent": 100
+          },
+          {
+            "label": "MP",
+            "scanY": 189,
+            "fillExtentX": [
+              938,
+              1237
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 76.1,
+            "labelPercent": 74
+          },
+          {
+            "label": "XP",
+            "scanY": 231,
+            "fillExtentX": [
+              938,
+              1213
+            ],
+            "estimatedTrackX": [
+              938,
+              1331
+            ],
+            "approxFillPercent": 70.1,
+            "labelPercent": 71.4
+          }
+        ],
+        "progressBarMethod": "Approximate colored run with |R-B| > 65 on one scanline in the inner track, inclusive x=938..1331.",
+        "inventoryCellCount": 8,
+        "inventoryGrid": [
+          4,
+          2
+        ],
+        "actionButtonCount": 3,
+        "progressBarCount": 3,
+        "tabCount": 5,
+        "badgeCount": 5,
+        "switchCount": 2,
+        "modalActionCount": 2,
+        "requiredTextReadable": true,
+        "layoutOverlapObserved": false,
+        "visibleWatermarkObserved": false,
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/ui-kit-board.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "type": "benchmark-comparison",
+      "observations": [
+        "与 12 月 29 日同提示词样本并排查看，八件装备顺序一致。盾牌的天青宝石变得更细长，药水瓶颈更高，液面上方的空隙更大，卷轴更接近水平。",
+        "按 384×512 像素等分未见跨格。卷轴左侧估计只留 25 像素，八格都未达到四边各留 20% 的要求。底色不透明，取样值与 #171c24 有偏差。",
+        "主观上小尺寸的盾牌宝石更突出，戒托纹样仍难分辨。单次造型变化可能来自随机采样，不能用来推断模型能力变化。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              22,
+              28,
+              34
+            ],
+            [
+              21,
+              29,
+              35
+            ],
+            [
+              22,
+              28,
+              36
+            ],
+            [
+              24,
+              30,
+              38
+            ],
+            [
+              19,
+              25,
+              32
+            ]
+          ],
+          "expectedRGB": [
+            23,
+            28,
+            36
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            57,
+            53,
+            352,
+            468
+          ],
+          [
+            432,
+            55,
+            719,
+            455
+          ],
+          [
+            832,
+            136,
+            1089,
+            386
+          ],
+          [
+            1219,
+            83,
+            1458,
+            428
+          ],
+          [
+            72,
+            556,
+            356,
+            950
+          ],
+          [
+            436,
+            559,
+            715,
+            938
+          ],
+          [
+            793,
+            599,
+            1124,
+            885
+          ],
+          [
+            1192,
+            582,
+            1470,
+            904
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            57,
+            53,
+            32,
+            44
+          ],
+          [
+            48,
+            55,
+            49,
+            57
+          ],
+          [
+            64,
+            136,
+            63,
+            126
+          ],
+          [
+            67,
+            83,
+            78,
+            84
+          ],
+          [
+            72,
+            44,
+            28,
+            74
+          ],
+          [
+            52,
+            47,
+            53,
+            86
+          ],
+          [
+            25,
+            87,
+            28,
+            139
+          ],
+          [
+            40,
+            70,
+            66,
+            120
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "长剑",
+          "盾牌",
+          "紫晶戒指",
+          "红药水",
+          "双刃斧",
+          "骑士头盔",
+          "羊皮卷轴",
+          "天青水晶"
+        ],
+        "sideBySideComparisonReviewed": true
+      },
+      "comparedWith": {
+        "runId": "20261229-043607",
+        "date": "2026-12-29",
+        "path": "assets/daily/2026/12/29/20261229-043607/benchmark/equipment-atlas.png",
+        "samePromptHash": true
+      }
+    },
+    {
+      "assetId": "chibi-cat-chess-modes-v1",
+      "type": "library-review",
+      "observations": [
+        "双猫棋子、闪电双钟、飞翼王后、马头拼图、棋书、升变兵、蒙眼猫和王堡各占一格。没有文字或水印。",
+        "4×2 等分后未见切边或串格。前景超过原定的 220×285 像素范围，马头拼图左侧约留 28 像素。各格都未达到四边 20% 的留白。奶油底色不透明，取样有轻微色差。",
+        "48×64 预览中两枚金冠相似。建议用“排位”和“升变”标签辅助区分，并保留完整格宽。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              243,
+              224
+            ],
+            [
+              253,
+              243,
+              225
+            ],
+            [
+              252,
+              244,
+              229
+            ],
+            [
+              252,
+              242,
+              225
+            ],
+            [
+              254,
+              246,
+              233
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            44,
+            158,
+            341,
+            408
+          ],
+          [
+            414,
+            142,
+            737,
+            408
+          ],
+          [
+            821,
+            67,
+            1096,
+            452
+          ],
+          [
+            1180,
+            106,
+            1499,
+            434
+          ],
+          [
+            30,
+            655,
+            354,
+            912
+          ],
+          [
+            442,
+            581,
+            708,
+            943
+          ],
+          [
+            808,
+            663,
+            1116,
+            903
+          ],
+          [
+            1198,
+            576,
+            1488,
+            952
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            44,
+            158,
+            43,
+            104
+          ],
+          [
+            30,
+            142,
+            31,
+            104
+          ],
+          [
+            53,
+            67,
+            56,
+            60
+          ],
+          [
+            28,
+            106,
+            37,
+            78
+          ],
+          [
+            30,
+            143,
+            30,
+            112
+          ],
+          [
+            58,
+            69,
+            60,
+            81
+          ],
+          [
+            40,
+            151,
+            36,
+            121
+          ],
+          [
+            46,
+            64,
+            48,
+            72
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "好友对战",
+          "闪电战",
+          "排位赛",
+          "马步棋题",
+          "新手教程",
+          "小兵升变",
+          "盲棋",
+          "守卫国王"
+        ],
+        "requestedMaxObjectSizePx": [
+          220,
+          285
+        ],
+        "objectSizeLimitMet": false
+      }
+    },
+    {
+      "assetId": "chibi-cat-chess-room-tools-v1",
+      "type": "library-review",
+      "observations": [
+        "茶壶小屋、爪印钥匙、六键面板、封蜡信、选边棋子、猫耳计时器、观战椅和收棋盒各占一格。六颗空白键按 3×2 排列，下排中央为天青选中态。",
+        "4×2 等分无串格或切边，茶壶把手距右分割线约 12 像素。图标超过 220×285 像素范围，各格都未达到四边 20% 留白。奶油底色不透明，取样有轻微色差。",
+        "小尺寸下猫耳计时器与玩法图集的双钟轮廓可分。钥匙爪印有三个趾垫，信封上的有四个。建议为创建房间入口另留外边距，避免直接套用圆形裁切。"
+      ],
+      "visualValidation": {
+        "visuallyReviewed": true,
+        "alphaVerified": true,
+        "opaqueBackgroundVerified": true,
+        "canvasClippingObserved": false,
+        "requestedSizeMet": true,
+        "productionReady": false,
+        "qualityStatus": "retained-with-notes",
+        "styleVerified": true,
+        "categoryVerified": true,
+        "backgroundSamples": {
+          "coordinates": [
+            [
+              0,
+              0
+            ],
+            [
+              1535,
+              0
+            ],
+            [
+              0,
+              1023
+            ],
+            [
+              1535,
+              1023
+            ],
+            [
+              768,
+              512
+            ]
+          ],
+          "rgb": [
+            [
+              252,
+              242,
+              223
+            ],
+            [
+              253,
+              242,
+              222
+            ],
+            [
+              252,
+              242,
+              225
+            ],
+            [
+              252,
+              240,
+              218
+            ],
+            [
+              254,
+              245,
+              229
+            ]
+          ],
+          "expectedRGB": [
+            255,
+            247,
+            231
+          ]
+        },
+        "estimatedBoundsPx": [
+          [
+            37,
+            132,
+            372,
+            421
+          ],
+          [
+            451,
+            128,
+            705,
+            415
+          ],
+          [
+            805,
+            131,
+            1112,
+            412
+          ],
+          [
+            1199,
+            140,
+            1483,
+            399
+          ],
+          [
+            54,
+            633,
+            338,
+            924
+          ],
+          [
+            428,
+            597,
+            723,
+            934
+          ],
+          [
+            796,
+            621,
+            1119,
+            937
+          ],
+          [
+            1186,
+            613,
+            1492,
+            936
+          ]
+        ],
+        "estimatedCellMarginsLTRB": [
+          [
+            37,
+            132,
+            12,
+            91
+          ],
+          [
+            67,
+            128,
+            63,
+            97
+          ],
+          [
+            37,
+            131,
+            40,
+            100
+          ],
+          [
+            47,
+            140,
+            53,
+            113
+          ],
+          [
+            54,
+            121,
+            46,
+            100
+          ],
+          [
+            44,
+            85,
+            45,
+            90
+          ],
+          [
+            28,
+            109,
+            33,
+            87
+          ],
+          [
+            34,
+            101,
+            44,
+            88
+          ]
+        ],
+        "nominalSeamForegroundPixels": 0,
+        "suggestedCropBoundariesPx": {
+          "topRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "bottomRowX": [
+            0,
+            384,
+            768,
+            1152,
+            1536
+          ],
+          "y": [
+            0,
+            512,
+            1024
+          ]
+        },
+        "grid": [
+          4,
+          2
+        ],
+        "expectedCellCount": 8,
+        "observedCellCount": 8,
+        "requestedCellMarginMet": false,
+        "cellsMeeting20Percent": 0,
+        "uniformBackgroundMet": false,
+        "boundsMethod": "Approximate [left, top, right, bottom) in row-major order. Max absolute RGB difference from requested color >38, examining the two columns or rows along each internal seam.",
+        "itemOrderMatches": true,
+        "cellOverlapObserved": false,
+        "iconToIconOverlapObserved": false,
+        "textOrWatermarkObserved": false,
+        "individualCropsValidated": true,
+        "visualPreviewSizesPx": [
+          [
+            48,
+            64
+          ],
+          [
+            96,
+            128
+          ]
+        ],
+        "smallProgramIntegrationTested": false,
+        "itemLabelsRowMajor": [
+          "创建房间",
+          "加入房间",
+          "输入房号",
+          "邀请好友",
+          "选择阵营",
+          "设置时限",
+          "观战",
+          "收起棋子"
+        ],
+        "requestedMaxObjectSizePx": [
+          220,
+          285
+        ],
+        "objectSizeLimitMet": false
+      }
+    }
+  ],
+  "notes": [
+    "按北京时间 04:30 的定时任务执行。开始时索引和日期目录均无今日调用，仓库旧配置中的 09:00 保持原样。",
+    "两张固定对照逐字复用冻结提示词，不附加参考图。扩展提示词和 SHA-256 在调用前写入清单。",
+    "对照过往 12 张 Q 版导航图集，沿用猫咪棋室题材，分别设计棋类玩法和房间功能入口。各图为 1536×1024 的不透明 4 列 2 行图集。",
+    "两种风格逐图登记，固定对照归入 dark-metal，玩法与导航扩展归入 chibi-fantasy。",
+    "保留全部原图及可见偏差，未重抽、缩放或修图。",
+    "固定题目相同提示词下的差异只能描述为本次输出变化，不能证明训练或模型升级。"
+  ],
+  "completedAt": "2026-12-30T04:40:53+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "benchmarkAssets": 2,
+    "libraryAssets": 2,
+    "localDateTotalToolCalls": 4,
+    "attemptBudgetRespected": true,
+    "originalFilesPreserved": true,
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source; data-only change, browser regression not run",
+    "browserVisualVerification": false,
+    "separateStyleSectionsVerified": true,
+    "comparisonDate": "2026-12-29",
+    "reviewedAt": "2026-12-30T04:40:53+08:00"
+  }
+}
