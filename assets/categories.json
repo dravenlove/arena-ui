@@ -252,6 +252,10 @@
     "chibi-chess-cat-ivory-royal-v1": "interface",
     "chibi-chess-cat-ivory-guard-v1": "interface",
     "chibi-chess-cat-cocoa-royal-v1": "interface",
-    "chibi-chess-cat-cocoa-guard-v1": "interface"
+    "chibi-chess-cat-cocoa-guard-v1": "interface",
+    "chibi-chess-cat-milk-board-v1": "interface",
+    "chibi-chess-cat-moon-board-v1": "interface",
+    "chibi-chess-cat-duel-plates-v1": "interface",
+    "chibi-chess-cat-replay-keys-v1": "interface"
   }
 }

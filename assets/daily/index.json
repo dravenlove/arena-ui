@@ -59811,6 +59811,589 @@
         "manualCallsThisRun": 4
       },
       "completedAt": "2026-12-29T10:25:15+08:00"
+    },
+    {
+      "id": "20261229-103706-chess-table",
+      "date": "2026-12-29",
+      "time": "10:37:06",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/29/20261229-103706-chess-table/manifest.json",
+      "kind": "manual-extension",
+      "status": "complete",
+      "styleId": "chibi-fantasy",
+      "themeId": "chess-table",
+      "startedAt": "2026-12-29T10:37:06+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "chibi-chess-cat-milk-board-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:37:12+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "ddabfde87f06cd56c45198f31ca2e8e84e0a82e052500d77cb548e5e18316bf4",
+          "resultObservedAt": "2026-12-29T10:37:49+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-milk-board-v1.png",
+          "sourceFile": "exec-f9514a70-2f01-4290-bca4-f2038b2133a3.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:37:50+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "chibi-chess-cat-moon-board-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:37:55+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "198471cb407c7619ec25033b667af10f84b5afba8e508ef579536bcd113a5e3c",
+          "resultObservedAt": "2026-12-29T10:38:46+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-moon-board-v1.png",
+          "sourceFile": "exec-2ccfc3e0-be76-4fb8-b219-b8f395591779.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:38:49+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-chess-cat-duel-plates-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:39:03+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "6f27369b2c7b9b478201bd55248a17d787592c976476545c81ae938c3bc095e5",
+          "resultObservedAt": "2026-12-29T10:39:43+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-duel-plates-v1.png",
+          "sourceFile": "exec-0fb14dfe-2be1-4719-aaac-34b0b6f46cd5.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:39:45+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-chess-cat-replay-keys-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:39:51+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "3d3e894641acd4af1d762bd1bafb9882e1589f4166e3f6ed9f5c9f50e0eee62d",
+          "resultObservedAt": "2026-12-29T10:40:27+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-replay-keys-v1.png",
+          "sourceFile": "exec-55618656-608a-4655-9962-da53af35d433.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:40:28+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "chibi-chess-cat-milk-board-v1",
+          "label": "奶糖棋屋 · 蜂蜜枫木棋盘",
+          "group": "library",
+          "filename": "chibi-chess-cat-milk-board-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "board",
+          "keys": [
+            "caramel"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-milk-board-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nPrimary request: one perfectly square EMPTY CHESSBOARD with a slender decorative outer frame, as a square 1024x1024 transparent PNG. Dead straight flat overhead orthographic plan view. All edges parallel to canvas, no perspective, no rotation, no visible sides. Board fills the square canvas with a small even transparent margin, all four rounded outer corners fully visible. Maximize the playing area. The playfield inside its thin gold inset is a true square with square corners. It must have EXACTLY EIGHT COLUMNS AND EIGHT ROWS, a standard 8 by 8 chessboard, precisely 64 equal square cells aligned in a regular grid, four pairs of colors across each row and four pairs down each column. Start the top left with a LIGHT square. Top right DARK. Bottom left DARK. Bottom right LIGHT. Two alternating colors throughout. Empty squares without any markings or outlines, impeccably even and matte so pieces can later be placed on top. No ornaments inside the 64 squares. No chess pieces, no coordinates or text. All ornament confined to the frame outside the playfield.\nTheme: a playful kitten pâtisserie. Alternating pale vanilla biscuit and toffee maple wooden squares, light cream #ffeac4 versus medium cinnamon #c98950, restrained fine wood grain. Plush dark chocolate and caramel lacquered wooden frame around the playable square, very slim gleaming gold piping, four soft peach-and-gold paw pad studs in the round corner caps, tiny delicately carved whisker flourishes. Two compact triangular kitten ears with pink centers peek subtly up from the TOP RIM near the corners. Keep ears tiny, part of the frame; no head, no eyes. Adorable yet refined collectible. Keep the frame narrow, under one square wide. Only the wood and gold frame has relief, and the grid is the visual focus.",
+          "promptSha256": "ddabfde87f06cd56c45198f31ca2e8e84e0a82e052500d77cb548e5e18316bf4"
+        },
+        {
+          "id": "chibi-chess-cat-moon-board-v1",
+          "label": "月光鱼池 · 青瓷星月棋盘",
+          "group": "library",
+          "filename": "chibi-chess-cat-moon-board-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "board",
+          "keys": [
+            "moon"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-moon-board-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nPrimary request: one perfectly square EMPTY CHESSBOARD with a slender decorative outer frame, as a square 1024x1024 transparent PNG. Dead straight flat overhead orthographic plan view. All edges parallel to canvas, no perspective, no rotation, no visible sides. Board fills the square canvas with a small even transparent margin, all four rounded outer corners fully visible. Maximize the playing area. The playfield inside its thin gold inset is a true square with square corners. It must have EXACTLY EIGHT COLUMNS AND EIGHT ROWS, a standard 8 by 8 chessboard, precisely 64 equal square cells aligned in a regular grid, four pairs of colors across each row and four pairs down each column. Start the top left with a LIGHT square. Top right DARK. Bottom left DARK. Bottom right LIGHT. Two alternating colors throughout. Empty squares without any markings or outlines, impeccably even and matte so pieces can later be placed on top. No ornaments inside the 64 squares. No chess pieces, no coordinates or text. All ornament confined to the frame outside the playfield.\nTheme: a kitten's moonlit koi pond. Color of playable cells: alternate pearl pale seafoam #e3f2e7 and a distinctly deeper calm blue-green teal celadon #589999. Uniform value in each tile, subtle satin porcelain texture. A slim, luxurious deep petrol teal enamel outer border inlaid with fine gold trim. The four outer corner caps have miniature gold cat paw motifs; small gilded swimming fish, a crescent moon and tiny engraved four-point stars integrated along the border, sapphire highlights like drops of water. Soft rounded silhouettes, muted blue shadows. Keep the frame thinner than one square. A little jewel-box of a chessboard in cool blue-green and gold. No decoration on any playable cell, no characters, no extra props, no scene.",
+          "promptSha256": "198471cb407c7619ec25033b667af10f84b5afba8e508ef579536bcd113a5e3c"
+        },
+        {
+          "id": "chibi-chess-cat-duel-plates-v1",
+          "label": "双猫名牌 · 玩家与棋钟",
+          "group": "library",
+          "filename": "chibi-chess-cat-duel-plates-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "players",
+          "keys": [
+            "w",
+            "b"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-duel-plates-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nDeliver ONE landscape 1536x1024 transparent RGBA PNG sprite atlas, front elevation orthographic UI. Each sprite a separate, whole, crisp cutout with clear transparent gutters on all sides. No connecting elements, no panel behind all the elements, no text, no glyphs resembling writing, no logos, no cropping. Consistent scale.\nA UI atlas of exactly TWO separate matching PLAYER NAMEPLATES, one long slim horizontal bar in each of two rows, generous clear air between. Both must be the same width and same height, perfectly level and parallel. Each bar is a polished milk-caramel HUD plaque about 5 times as wide as tall, with a small integrated circular portrait medallion on the far LEFT end occupying about one fifth of the width. In each portrait show the very cute face of a smiling round baby kitten with two pointed ears, peach inner ears, bright cocoa dot eyes with glints, peach cheeks, a small W mouth, and tiny tuft. No bodies. The center of each bar is a long completely blank flat surface for a player name to be overlaid later. At the far RIGHT of each bar a wide and completely blank smooth recessed rounded-rectangle time display, occupying roughly the final third of the bar. Both name area and clock area entirely BLANK. Fine honey gold rim around the whole bar and its time well, subtle bevels, a tiny ear flourish only at the portrait end.\nTOP bar: ivory white kitten against a warm apricot roundel on the left, vanilla cream enamel name area, recessed dark chocolate time display. BOTTOM bar: deep cocoa brown kitten with light caramel muzzle against a sky-blue roundel on the left, dark chocolate enamel name area, recessed vanilla time display. Absolutely NO writing or pseudo-writing anywhere, no clock hands, no clock face, no numbers, no ticks, no bars inside the wells, no symbols in the blank areas. These are empty fillable game controls, no other objects.",
+          "promptSha256": "6f27369b2c7b9b478201bd55248a17d787592c976476545c81ae938c3bc095e5"
+        },
+        {
+          "id": "chibi-chess-cat-replay-keys-v1",
+          "label": "棋谱回放 · 六枚操作按钮",
+          "group": "library",
+          "filename": "chibi-chess-cat-replay-keys-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "controls",
+          "keys": [
+            "previous",
+            "play",
+            "next",
+            "reset",
+            "pause",
+            "flip"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-replay-keys-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nDeliver ONE landscape 1536x1024 transparent RGBA PNG sprite atlas, front elevation orthographic UI. Each sprite a separate, whole, crisp cutout with clear transparent gutters on all sides. No connecting elements, no panel behind all the elements, no text, no glyphs resembling writing, no logos, no cropping. Consistent scale.\nExactly SIX individual game buttons in a strict three-column by two-row sprite sheet. Identical sized, nearly square chunky rounded-square keycap buttons. Centers in the middle of six equal invisible square cells. Each button has an ivory cream enamel top surface surrounded by a thick glossy caramel rim, fine honey gold trim and a dark chocolate lower bevel. A tiny pair of sculpted triangular kitten ears at the two upper corners of each keycap, small peach inlays. Each key has ONE HUGE boldly legible centered dark cocoa raised control symbol. Interpret as standard universal media game controls. The following is a description of every button in reading order; print NO labels.\nTOP LEFT: previous step, a solid left-pointing triangle next to a narrow vertical stop bar on its left. TOP MIDDLE: play, one solid right-pointing triangle on honey-gold key face. TOP RIGHT: next step, a solid right-pointing triangle next to a narrow vertical stop bar on its right.\nBOTTOM LEFT: restart, one bold counterclockwise circular arrow. BOTTOM MIDDLE: pause, two bold parallel upright dark bars on honey-gold key face. BOTTOM RIGHT: flip board, a pair of stacked horizontal straight arrows pointing in opposite directions like swap.\nKeep the glyphs dark, very simple and high contrast, indispensable for gameplay. Exactly six keys, all separated by fully transparent gaps. No paws or cats on the faces, no faces, no words, no badges, no numerals, no chess pieces, no loose particles.",
+          "promptSha256": "3d3e894641acd4af1d762bd1bafb9882e1589f4166e3f6ed9f5c9f50e0eee62d"
+        }
+      ],
+      "assets": [
+        {
+          "id": "chibi-chess-cat-milk-board-v1",
+          "label": "奶糖棋屋 · 蜂蜜枫木棋盘",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "board",
+          "keys": [
+            "caramel"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-milk-board-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nPrimary request: one perfectly square EMPTY CHESSBOARD with a slender decorative outer frame, as a square 1024x1024 transparent PNG. Dead straight flat overhead orthographic plan view. All edges parallel to canvas, no perspective, no rotation, no visible sides. Board fills the square canvas with a small even transparent margin, all four rounded outer corners fully visible. Maximize the playing area. The playfield inside its thin gold inset is a true square with square corners. It must have EXACTLY EIGHT COLUMNS AND EIGHT ROWS, a standard 8 by 8 chessboard, precisely 64 equal square cells aligned in a regular grid, four pairs of colors across each row and four pairs down each column. Start the top left with a LIGHT square. Top right DARK. Bottom left DARK. Bottom right LIGHT. Two alternating colors throughout. Empty squares without any markings or outlines, impeccably even and matte so pieces can later be placed on top. No ornaments inside the 64 squares. No chess pieces, no coordinates or text. All ornament confined to the frame outside the playfield.\nTheme: a playful kitten pâtisserie. Alternating pale vanilla biscuit and toffee maple wooden squares, light cream #ffeac4 versus medium cinnamon #c98950, restrained fine wood grain. Plush dark chocolate and caramel lacquered wooden frame around the playable square, very slim gleaming gold piping, four soft peach-and-gold paw pad studs in the round corner caps, tiny delicately carved whisker flourishes. Two compact triangular kitten ears with pink centers peek subtly up from the TOP RIM near the corners. Keep ears tiny, part of the frame; no head, no eyes. Adorable yet refined collectible. Keep the frame narrow, under one square wide. Only the wood and gold frame has relief, and the grid is the visual focus.",
+          "promptSha256": "ddabfde87f06cd56c45198f31ca2e8e84e0a82e052500d77cb548e5e18316bf4",
+          "path": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-milk-board-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2165691,
+          "sha256": "663aa8b6f3a9111bc0fc2505a4a7f8c1904d16cb4b8b6e33faadd37327be2e55",
+          "recordedAt": "2026-12-29T10:37:50+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:37:12+08:00",
+            "resultObservedAt": "2026-12-29T10:37:49+08:00"
+          },
+          "sourceFile": "exec-f9514a70-2f01-4290-bca4-f2038b2133a3.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              255
+            ],
+            "transparentPixelRatio": 0.13175700597005055,
+            "visibleAlphaBounds": [
+              40,
+              13,
+              1216,
+              1233
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-moon-board-v1",
+          "label": "月光鱼池 · 青瓷星月棋盘",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "board",
+          "keys": [
+            "moon"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-moon-board-v1",
+          "requestedSize": [
+            1024,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nPrimary request: one perfectly square EMPTY CHESSBOARD with a slender decorative outer frame, as a square 1024x1024 transparent PNG. Dead straight flat overhead orthographic plan view. All edges parallel to canvas, no perspective, no rotation, no visible sides. Board fills the square canvas with a small even transparent margin, all four rounded outer corners fully visible. Maximize the playing area. The playfield inside its thin gold inset is a true square with square corners. It must have EXACTLY EIGHT COLUMNS AND EIGHT ROWS, a standard 8 by 8 chessboard, precisely 64 equal square cells aligned in a regular grid, four pairs of colors across each row and four pairs down each column. Start the top left with a LIGHT square. Top right DARK. Bottom left DARK. Bottom right LIGHT. Two alternating colors throughout. Empty squares without any markings or outlines, impeccably even and matte so pieces can later be placed on top. No ornaments inside the 64 squares. No chess pieces, no coordinates or text. All ornament confined to the frame outside the playfield.\nTheme: a kitten's moonlit koi pond. Color of playable cells: alternate pearl pale seafoam #e3f2e7 and a distinctly deeper calm blue-green teal celadon #589999. Uniform value in each tile, subtle satin porcelain texture. A slim, luxurious deep petrol teal enamel outer border inlaid with fine gold trim. The four outer corner caps have miniature gold cat paw motifs; small gilded swimming fish, a crescent moon and tiny engraved four-point stars integrated along the border, sapphire highlights like drops of water. Soft rounded silhouettes, muted blue shadows. Keep the frame thinner than one square. A little jewel-box of a chessboard in cool blue-green and gold. No decoration on any playable cell, no characters, no extra props, no scene.",
+          "promptSha256": "198471cb407c7619ec25033b667af10f84b5afba8e508ef579536bcd113a5e3c",
+          "path": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-moon-board-v1.png",
+          "size": [
+            1254,
+            1254
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 2086150,
+          "sha256": "83f11c0978ac5a320daf7ba7c9dba0b5fa40603a18ebdeeec2bd37e291394af4",
+          "recordedAt": "2026-12-29T10:38:49+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:37:55+08:00",
+            "resultObservedAt": "2026-12-29T10:38:46+08:00"
+          },
+          "sourceFile": "exec-2ccfc3e0-be76-4fb8-b219-b8f395591779.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              255
+            ],
+            "transparentPixelRatio": 0.0844786316959573,
+            "visibleAlphaBounds": [
+              30,
+              24,
+              1225,
+              1228
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-duel-plates-v1",
+          "label": "双猫名牌 · 玩家与棋钟",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "players",
+          "keys": [
+            "w",
+            "b"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-duel-plates-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nDeliver ONE landscape 1536x1024 transparent RGBA PNG sprite atlas, front elevation orthographic UI. Each sprite a separate, whole, crisp cutout with clear transparent gutters on all sides. No connecting elements, no panel behind all the elements, no text, no glyphs resembling writing, no logos, no cropping. Consistent scale.\nA UI atlas of exactly TWO separate matching PLAYER NAMEPLATES, one long slim horizontal bar in each of two rows, generous clear air between. Both must be the same width and same height, perfectly level and parallel. Each bar is a polished milk-caramel HUD plaque about 5 times as wide as tall, with a small integrated circular portrait medallion on the far LEFT end occupying about one fifth of the width. In each portrait show the very cute face of a smiling round baby kitten with two pointed ears, peach inner ears, bright cocoa dot eyes with glints, peach cheeks, a small W mouth, and tiny tuft. No bodies. The center of each bar is a long completely blank flat surface for a player name to be overlaid later. At the far RIGHT of each bar a wide and completely blank smooth recessed rounded-rectangle time display, occupying roughly the final third of the bar. Both name area and clock area entirely BLANK. Fine honey gold rim around the whole bar and its time well, subtle bevels, a tiny ear flourish only at the portrait end.\nTOP bar: ivory white kitten against a warm apricot roundel on the left, vanilla cream enamel name area, recessed dark chocolate time display. BOTTOM bar: deep cocoa brown kitten with light caramel muzzle against a sky-blue roundel on the left, dark chocolate enamel name area, recessed vanilla time display. Absolutely NO writing or pseudo-writing anywhere, no clock hands, no clock face, no numbers, no ticks, no bars inside the wells, no symbols in the blank areas. These are empty fillable game controls, no other objects.",
+          "promptSha256": "6f27369b2c7b9b478201bd55248a17d787592c976476545c81ae938c3bc095e5",
+          "path": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-duel-plates-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1624868,
+          "sha256": "29fa0f5b488e6e659f0638b0fe2613ee9566773a56fbfac18716af781f4f397e",
+          "recordedAt": "2026-12-29T10:39:45+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:39:03+08:00",
+            "resultObservedAt": "2026-12-29T10:39:43+08:00"
+          },
+          "sourceFile": "exec-0fb14dfe-2be1-4719-aaac-34b0b6f46cd5.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.4555034637451172,
+            "visibleAlphaBounds": [
+              47,
+              154,
+              1491,
+              894
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-replay-keys-v1",
+          "label": "棋谱回放 · 六枚操作按钮",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "controls",
+          "keys": [
+            "previous",
+            "play",
+            "next",
+            "reset",
+            "pause",
+            "flip"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-replay-keys-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Original premium mobile game art for a chibi cat chess set. A tactile hand-painted 2.5D miniature toy, inviting rounded edges, tidy dark cocoa outline #654c3f, honey gold #ffc857 bevel highlights, warm cream enamel, fine hand-painted reflections from the upper left, soft ambient occlusion within the object. Match charming ivory vanilla and dark chocolate toy cat chessmen with tiny peach ears, button eyes and gold bands. An actual reusable game asset delivered on genuine transparent alpha. No background scenery, checker-pattern transparency simulation, platform, external cast shadow, loose sparkles, watermark, signature, letters, digits, captions or words.\nDeliver ONE landscape 1536x1024 transparent RGBA PNG sprite atlas, front elevation orthographic UI. Each sprite a separate, whole, crisp cutout with clear transparent gutters on all sides. No connecting elements, no panel behind all the elements, no text, no glyphs resembling writing, no logos, no cropping. Consistent scale.\nExactly SIX individual game buttons in a strict three-column by two-row sprite sheet. Identical sized, nearly square chunky rounded-square keycap buttons. Centers in the middle of six equal invisible square cells. Each button has an ivory cream enamel top surface surrounded by a thick glossy caramel rim, fine honey gold trim and a dark chocolate lower bevel. A tiny pair of sculpted triangular kitten ears at the two upper corners of each keycap, small peach inlays. Each key has ONE HUGE boldly legible centered dark cocoa raised control symbol. Interpret as standard universal media game controls. The following is a description of every button in reading order; print NO labels.\nTOP LEFT: previous step, a solid left-pointing triangle next to a narrow vertical stop bar on its left. TOP MIDDLE: play, one solid right-pointing triangle on honey-gold key face. TOP RIGHT: next step, a solid right-pointing triangle next to a narrow vertical stop bar on its right.\nBOTTOM LEFT: restart, one bold counterclockwise circular arrow. BOTTOM MIDDLE: pause, two bold parallel upright dark bars on honey-gold key face. BOTTOM RIGHT: flip board, a pair of stacked horizontal straight arrows pointing in opposite directions like swap.\nKeep the glyphs dark, very simple and high contrast, indispensable for gameplay. Exactly six keys, all separated by fully transparent gaps. No paws or cats on the faces, no faces, no words, no badges, no numerals, no chess pieces, no loose particles.",
+          "promptSha256": "3d3e894641acd4af1d762bd1bafb9882e1589f4166e3f6ed9f5c9f50e0eee62d",
+          "path": "assets/daily/2026/12/29/20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-replay-keys-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1957113,
+          "sha256": "611ddc16d7a92cdeb42f6774fa5cfd082406e9b03eb3fa925b6e933b5fa12bb3",
+          "recordedAt": "2026-12-29T10:40:28+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:39:51+08:00",
+            "resultObservedAt": "2026-12-29T10:40:27+08:00"
+          },
+          "sourceFile": "exec-55618656-608a-4655-9962-da53af35d433.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.22875150044759116,
+            "visibleAlphaBounds": [
+              24,
+              15,
+              1512,
+              1008
+            ]
+          }
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "chibi-chess-cat-milk-board-v1",
+          "type": "library-review",
+          "observations": [
+            "蜂蜜枫木底，四角粉色猫爪，上沿猫耳与胡须。实测 8 × 8，左上与右下均为浅格，内格无文字或棋子。",
+            "四个角有轻微圆角。格宽 129–133 像素，格高 130–136 像素，使用各自横纵坐标。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 207190,
+            "edgeAlphaMax": 1,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "threshold": 8,
+            "rows": 8,
+            "columns": 8,
+            "lightSquares": 32,
+            "darkSquares": 32,
+            "topLeftLight": true,
+            "innerGridSamples": 112,
+            "maxObservedLineOffsetPx": 1,
+            "minCellContrast": 91.7,
+            "cellWidthRangePx": [
+              129,
+              133
+            ],
+            "cellHeightRangePx": [
+              130,
+              136
+            ]
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-moon-board-v1",
+          "type": "library-review",
+          "observations": [
+            "青瓷底，水波、锦鲤与月牙集中在外框，棋格与装饰分离。实测 8 × 8，浅深各 32 格。",
+            "格宽 132–134 像素，格高 130–135 像素。未与奶糖棋屋共用网格。外部存在极淡透明像素。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 132844,
+            "edgeAlphaMax": 1,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "threshold": 8,
+            "rows": 8,
+            "columns": 8,
+            "lightSquares": 32,
+            "darkSquares": 32,
+            "topLeftLight": true,
+            "innerGridSamples": 112,
+            "maxObservedLineOffsetPx": 1,
+            "minCellContrast": 90.3,
+            "cellWidthRangePx": [
+              132,
+              134
+            ],
+            "cellHeightRangePx": [
+              130,
+              135
+            ]
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-duel-plates-v1",
+          "type": "library-review",
+          "observations": [
+            "上下两条分别是奶油白猫和可可棕猫头像，金边名牌和反色时间槽都无字。",
+            "头像内嵌，昵称和时间可替换。两条高度略有不同，单独量取矩形。已检查短昵称与五字符时间。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 716445,
+            "edgeAlphaMax": 1,
+            "alphaRange": [
+              0,
+              254
+            ],
+            "threshold": 8,
+            "columns": 1,
+            "rows": 2,
+            "frames": {
+              "w": [
+                39,
+                146,
+                1460,
+                362
+              ],
+              "b": [
+                39,
+                535,
+                1460,
+                367
+              ]
+            },
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-replay-keys-v1",
+          "type": "library-review",
+          "observations": [
+            "两行三列共六枚猫耳按钮，依次为上一步、播放、下一步、重置、暂停、翻转，图标均可辨。",
+            "播放和暂停的底色与其余按键一样是奶油色，未单独变成金色。演示页以按钮大小、图标和文字区分，保留原图。"
+          ],
+          "visualValidation": {
+            "zeroAlphaPixels": 359795,
+            "edgeAlphaMax": 0,
+            "alphaRange": [
+              0,
+              254
+            ],
+            "threshold": 8,
+            "columns": 3,
+            "rows": 2,
+            "frames": {
+              "previous": [
+                16,
+                7,
+                480,
+                496
+              ],
+              "play": [
+                528,
+                7,
+                480,
+                496
+              ],
+              "next": [
+                1040,
+                7,
+                480,
+                496
+              ],
+              "reset": [
+                16,
+                519,
+                479,
+                497
+              ],
+              "pause": [
+                528,
+                519,
+                480,
+                497
+              ],
+              "flip": [
+                1040,
+                519,
+                480,
+                497
+              ]
+            },
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0
+          }
+        }
+      ],
+      "notes": [
+        "按本次手动请求扩充先前猫咪国际象棋素材，棋盘、玩家名牌与按钮均按棋局界面用途归入界面参考。",
+        "定时批次和前三批手动追加分别留档，本次不改生成计划。",
+        "方形棋盘请求 1024 × 1024，工具各返回 1254 × 1254。两张横向图集均为 1536 × 1024。内格线抽查各 112 处，记录坐标与亮度过渡点相距至多 1 像素。",
+        "离线图鉴复用 20261229-101953-chess-cats 的 12 种猫咪棋子。棋谱与棋钟用于演示，不含对弈引擎。未在微信小程序实机测试。"
+      ],
+      "authorization": {
+        "type": "explicit-manual-addition",
+        "request": "继续生成一些和猫咪棋子配套的Q版棋盘和游戏UI素材",
+        "plannedAdditionalCalls": 4,
+        "callsAlreadyToday": 16
+      },
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "attempts": 4,
+        "originalFilesPreserved": true,
+        "styleArchiveVerified": true,
+        "newStyleId": "chibi-fantasy",
+        "noResampling": true,
+        "reviewedAt": "2026-12-29T10:45:13+08:00",
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged history page source",
+        "browserVisualVerification": true,
+        "browserScope": "Offline Chrome at widths 320, 390 and 1200, two themes, empty state, 12-ply replay, controls, clocks, flip. No WeChat device test.",
+        "previousRunsUnchanged": true,
+        "localDateTotalToolCalls": 20,
+        "scheduledCallsToday": 4,
+        "priorManualCallsToday": 12,
+        "manualCallsThisRun": 4
+      },
+      "completedAt": "2026-12-29T10:45:13+08:00"
     }
   ]
 }

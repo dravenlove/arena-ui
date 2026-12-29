@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3337542
+      "size": 3378568
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 10575
+      "size": 10781
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 198322
+      "size": 205137
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-101953-chess-cats",
-    "folderId": "1Q5N-vSf0q9PYLO5Yb-AbKQGFLLe0zlOp",
+    "runId": "20261229-103706-chess-table",
+    "folderId": "1nuutVioYIzMXDHd9SylS-NYy5kO_22By",
     "styleFolders": {
-      "chibi-fantasy": "1-D5V9unCwVViYdrwI93wpqDKtHuMDJLr"
+      "chibi-fantasy": "1lPLluUVI_3teZ_o881dBfO_igye7ZfRP"
     },
-    "manifestFileId": "1c5PWIlwYBviSRUQoH-ywdSXodPB5eJNw"
+    "manifestFileId": "1PQIsT-_LJpAj2R3qo6dlRMWHD0ukvl4J"
   }
 }
