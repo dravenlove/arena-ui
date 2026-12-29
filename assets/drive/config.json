@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3544191
+      "size": 3585458
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 11627
+      "size": 11848
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 232423
+      "size": 239257
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-115350-chess-wardrobe",
-    "folderId": "1JjFM_Viaw-P9LkURHc88KYjnZrbM_X1C",
+    "runId": "20261229-142250-chess-season",
+    "folderId": "1s_Gpl8UC5dK1c1LcBQWo-ES2shGp-w0f",
     "styleFolders": {
-      "chibi-fantasy": "1xuTa28jmzqIFQZL6HS9bO-Nscgy68-uS"
+      "chibi-fantasy": "16fshDjNd3OaeeL_3TW6NQPd2NM3r1tSJ"
     },
-    "manifestFileId": "1GHEDY2sONYkQ0KIVFjwjvHr2nIkIOszk"
+    "manifestFileId": "1plPk5HIfw_eyWSeXpVDc_PahqMcL7c_r"
   }
 }

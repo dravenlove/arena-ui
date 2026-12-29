@@ -272,6 +272,10 @@
     "chibi-chess-cat-wardrobe-bag-v1": "interface",
     "chibi-chess-cat-wardrobe-outfit-v1": "interface",
     "chibi-chess-cat-wardrobe-board-v1": "interface",
-    "chibi-chess-cat-wardrobe-awards-v1": "interface"
+    "chibi-chess-cat-wardrobe-awards-v1": "interface",
+    "chibi-chess-cat-season-ranked-v1": "interface",
+    "chibi-chess-cat-season-promotion-v1": "interface",
+    "chibi-chess-cat-season-rewards-v1": "interface",
+    "chibi-chess-cat-season-records-v1": "interface"
   }
 }

@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>猫咪棋室 · 星冠赛季</title>
+<style>
+:root{
+  font:15px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:#4a291a;background:#f9eddc;color-scheme:light;
+  --line:#9e5c232f;--muted:#7c5841;--paper:#fffcf2
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+  margin:0;min-height:100svh;padding:clamp(16px,4svh,54px) 3vw max(16px,env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse at 14% 0%,#fffdf4,transparent 60%),linear-gradient(120deg,#fcf0dc,#f0dabc)
+}
+h1,h2,p{margin:0}
+button{
+  appearance:none;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;
+  touch-action:manipulation;white-space:nowrap;-webkit-tap-highlight-color:transparent
+}
+button:hover:not(:disabled){filter:brightness(1.045)}
+button:focus-visible{outline:3px solid #008eac;outline-offset:2px}
+button:disabled{cursor:default}
+main{max-width:1700px;margin:auto}
+header,.tools,.toolbar,.tabs,footer,.caption,.row,.title,.toast{
+  display:flex;align-items:center
+}
+header,footer,.caption,.row{justify-content:space-between}
+header{gap:14px;flex-wrap:wrap;padding-bottom:clamp(14px,2.6svh,28px);margin-bottom:clamp(18px,3.2svh,34px);border-bottom:1px solid var(--line)}
+.eyebrow{font:750 11px/1.4 system-ui;letter-spacing:.195em;color:#a34e17;margin-bottom:4px}
+h1{font-size:clamp(23px,2vw,32px);letter-spacing:.04em;line-height:1.2}
+h1 span{font-size:.51em;font-weight:550;letter-spacing:.03em;color:var(--muted);margin-left:12px;vertical-align:middle}
+.toolbar{gap:12px}
+.tools,.tabs{gap:8px;font-size:13px;font-weight:650}
+.tools button{padding:9px 15px;border-radius:24px;border:1px solid #9655114d;background:#fff9e9be}
+.tools button[aria-pressed=true]{background:#693619;color:#fff6de}
+.tabs{background:#67371111;padding:4px;gap:3px;border-radius:40px}
+.tabs button{border-radius:40px;padding:8px 16px;color:#805a40;line-height:1.5}
+.tabs button[aria-pressed=true]{color:#843a0b;background:var(--paper);box-shadow:0 2px 6px #562d0b24,0 0 0 1px #93501a12}
+#gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,1.48vw,28px)}
+article{min-width:0;position:relative}
+.stage{
+  position:relative;isolation:isolate;container-type:inline-size;width:100%;aspect-ratio:2/3;
+  border-radius:clamp(14px,1.55vw,24px);overflow:hidden;background:#fae3bc;
+  box-shadow:0 13px 28px -11px #48280b4e,0 2px 4px #67351b21,0 0 0 1px #a3652929
+}
+.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;pointer-events:none}
+.caption{width:100%;text-align:left;font-size:15px;font-weight:750;margin-top:16px;padding:0 3px;cursor:zoom-in}
+.caption em{font:750 12px/1.4 system-ui;color:#af621d;letter-spacing:.05em;margin-right:9px}
+.caption small,footer{font-size:12px;color:var(--muted);font-weight:500}
+footer{gap:10px;flex-wrap:wrap;margin-top:24px}
+#error{padding:10px 12px;border:1px solid var(--line);background:#fff9e9;border-radius:12px;margin-bottom:14px}
+[data-mode=single] #gallery{display:block;width:min(100%,max(360px,calc((100svh - 184px)*.6666667)),580px);margin:auto}
+[data-mode=single] article:not(.active),[data-mode=single] .caption,[data-mode=single] #hint{display:none}
+[data-mode=single] footer{justify-content:center}
+[data-raw=true] .overlay{visibility:hidden}
+#ranked{--accent:#ad4c1b;--stroke:#6e2e13;--light:#fff3bf}
+#promotion{--accent:#87439a;--stroke:#462464;--light:#fff4be}
+#rewardsPage{--accent:#145e85;--stroke:#143b5b;--light:#fff2bc}
+#records{--accent:#25716e;--stroke:#244144;--light:#fff0bd}
+.overlay,.title,.panel{position:absolute}
+.overlay{inset:0}
+.title{
+  justify-content:center;container-type:size;line-height:1.18;
+  font-family:"Arial Rounded MT Bold","PingFang SC","Microsoft YaHei",sans-serif;
+  font-weight:1000;color:var(--light);white-space:nowrap;pointer-events:none
+}
+.title span{
+  display:inline-block;font-size:min(22.3cqw,69cqh);letter-spacing:.03em;
+  -webkit-text-stroke:.105em var(--stroke);paint-order:stroke fill;
+  text-shadow:0 .045em #ffbc48,0 .105em var(--stroke),0 .165em var(--stroke),0 .215em .18em #482b1994
+}
+.title span:first-child{transform:rotate(-6deg)}
+.title span:nth-child(2){transform:translateY(-.062em) rotate(3deg)}
+.title span:nth-child(3){transform:translateY(-.062em) rotate(-3deg)}
+.title span:last-child{transform:rotate(6deg)}
+.panel{
+  container-type:size;display:grid;font-variant-numeric:tabular-nums;font-weight:800;line-height:1.22;
+  color:#562c19;text-shadow:0 .025em #fff8dcba
+}
+.panel>*{min-width:0;min-height:0}
+.panel .row{font-size:min(5.15cqw,5.35cqh);line-height:1.15}
+.row small{font-weight:700;font-size:.78em;color:var(--muted)}
+.sprite{background-repeat:no-repeat;display:block;flex:none}
+.icon{height:100%;max-width:90%}
+.skin{
+  display:flex;align-items:center;justify-content:center;gap:1cqw;
+  color:#57270a;font-weight:850;line-height:1;text-shadow:0 .07em .12em #fff9c5;
+  filter:drop-shadow(0 .48cqw .5cqw #6b3c1126);border-radius:9cqw
+}
+.skin:hover:not(:disabled){filter:brightness(1.045) drop-shadow(0 .5cqw .7cqw #65360831)}
+.skin:active:not(:disabled){transform:translateY(.4cqh) scale(.98)}
+.skin>*{transform:translateY(4%)}
+.skin.teal{color:#123b4c;text-shadow:0 .07em #ffffff8c}
+.skin:disabled{filter:saturate(.62)}
+.well{border:1px solid #d9ab7059;box-shadow:0 .45cqh #99580f12,inset 0 .4cqh #fffefa8c;background:linear-gradient(180deg,#fffef9ec,#fce7bec2);border-radius:4.5cqw}
+.panel{font-size:4.5cqw;align-content:space-between}
+.skin{position:relative;font-size:4.55cqw}
+.panel>*,.panel button{min-width:0;min-height:0}
+.panel button{position:relative}
+.panel .icon{filter:drop-shadow(0 .55cqw .4cqw #77450f38)}
+.panel .row b{font-size:5.3cqw}
+.panel button:focus-visible{outline:2px solid #147d8d;outline-offset:1px}
+.segment{display:flex;align-items:stretch;padding:.8cqw;border-radius:12cqw;background:#67320919;box-shadow:inset 0 .36cqh .72cqh #67320922}
+.segment button{flex:1;border-radius:12cqw;font-size:4.25cqw;line-height:1;color:#76492a}
+.segment [aria-pressed=true]{background:linear-gradient(#fffdf1,#ffcf5e);box-shadow:inset 0 0 0 .35cqw #eaa053,0 .47cqw .64cqw #7b30002e;color:#733310}
+.wallet{display:flex;align-items:center;color:#fff9da;font-size:4.6cqw;line-height:1;padding:.85cqw 3.6cqw .85cqw .95cqw;gap:1.8cqw;background:#754124;border-radius:10cqw;box-shadow:inset 0 0 0 .5cqw #c68744;text-shadow:0 1px #67300a}
+.wallet .icon{height:6cqw}
+.tag{display:inline-flex;align-items:center;gap:1.1cqw;padding:.82cqw 2.6cqw;color:#834417;background:#fff9df;border:.35cqw solid #cf985d78;border-radius:9cqw;font-size:4.1cqw;white-space:nowrap}
+.tag .icon{height:5.3cqw}
+.primary{font-size:5.4cqw;width:68%;justify-self:center}
+#ranked .panel{grid-template-rows:9% 48% 13.6% 17.5%}
+.rank-card{position:relative;background:radial-gradient(circle at 21% 48%,#fffded 0%,#ffe8a0 37%,transparent 55%),linear-gradient(125deg,#fae1bc,#fff5d9);border-color:#e2a54d;display:grid;align-items:center;grid-template-columns:42% 54%;gap:1%;border-radius:5.4cqw}
+.rank-card.promoted{background:radial-gradient(circle at 21% 48%,#fffded,#bdedf3 39%,transparent 55%),linear-gradient(125deg,#f0edff,#f7feff);border-color:#67b9bd}
+.rank-card .icon{width:92%;height:auto;justify-self:center;filter:drop-shadow(0 1.1cqw .95cqw #8c4d1c46)}
+.rank-data{display:flex;flex-direction:column;gap:2.2cqh}
+.rank-data>strong{font-size:7cqw;font-weight:950;line-height:1.12;color:#9e491d;letter-spacing:.04em}
+.promoted .rank-data>strong{color:#127986}
+.score{font-size:4.05cqw;color:#7a5134}
+#rating{font-size:5.9cqw;color:#572b16}
+.rank-data small{color:#87542b;font-size:3.92cqw}
+.rank-data .track{height:3.4cqh;border-radius:9cqw;background:#774a202b;box-shadow:inset 0 .46cqh .57cqh #774a201f}
+.rank-data .track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(#f9e835,#ff970c);box-shadow:inset 0 0 0 .36cqw #cf6d1a91}
+.promoted .track i{background:linear-gradient(#b8ffff,#28c3be);box-shadow:inset 0 0 0 .36cqw #05738569}
+#ranked .segment button{font-size:4.75cqw;display:flex;align-items:center;justify-content:center}
+#ranked .segment [aria-pressed=true]{background:linear-gradient(#effffc,#8be9e8);color:#155754;box-shadow:inset 0 0 0 .35cqw #42bfc8,0 .43cqw .58cqw #13595b32}
+.search{display:flex;gap:2.6cqw;align-items:center;justify-content:center;color:#156466;background:#d6f6ec;border:1px solid #82c6ba;border-radius:9cqw}
+.search .icon{height:70%}
+#promotion .panel{grid-template-rows:9% 43% 20.5% 17.5%}
+#promotionState{font-size:4.2cqw;color:#753c82;background:#f3e4f8;border-color:#cca4da}
+#promotionState[data-state=promoted]{background:#d4f8dd;color:#156a56;border-color:#77c2aa}
+.sun{display:flex;position:relative;isolation:isolate;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#fffdc4 22%,#ffd37e7a 48%,transparent 72%)}
+.sun::before{content:"";position:absolute;inset:-6% 0 -9%;z-index:-1;background:repeating-conic-gradient(from -6deg,#fffef2aa 0deg 7deg,transparent 8deg 20deg);mask-image:radial-gradient(ellipse,#000 0%,#000 40%,transparent 74%)}
+.sun>.icon{height:98%;width:auto;filter:drop-shadow(0 1.3cqw 1cqw #8d4c144a)}
+.glint{position:absolute;height:16%;transform:rotate(var(--rotate))}
+.glint .icon{max-width:none}
+.glint.left{left:18%;top:24%;--rotate:-18deg}
+.glint.right{right:18%;top:24%;--rotate:18deg}
+.glint.low{top:64%;height:10%;opacity:.81}
+.ascend{display:grid;grid-template-columns:40% 20% 40%;align-items:center;text-align:center;background:linear-gradient(112deg,#fff1cf 0%,#fffaea 45%,#cefcfc);border:1px solid #dbaf766b}
+.ascend b,.ascend small{display:block}
+.ascend b{font-size:5.8cqw;letter-spacing:.05em;color:#96441c}
+.ascend div:last-child b{color:#126e73}
+.ascend small{font-size:3.85cqw;margin-top:.9cqw;color:#764930}
+.leap{font-size:4.4cqw;line-height:1.02;color:#237365}
+.leap i{display:block;font:900 7cqw/1 system-ui}
+#rewardsPage .panel{grid-template-rows:9.2% repeat(3,21.5%) 14%}
+.gift{display:grid;align-items:center;grid-template-columns:22% 42% 32%;gap:2%;padding:0 2.5cqw;background:linear-gradient(125deg,#fffded,#ffdf8b);border-color:#e6a73f}
+.gift.taken{background:linear-gradient(120deg,#fffdf6,#e3f4d7);border-color:#b7ce9a}
+.gift.locked{background:linear-gradient(118deg,#fffbf3,#ebdcff);border-color:#d4b9e3}
+.gift>.icon{height:auto;width:91%;max-width:none;justify-self:center}
+.gift b{font-size:4.96cqw}
+.gift small{display:flex;align-items:center;gap:1.1cqw;font-size:4.05cqw;color:#80502d;margin-top:1.2cqh}
+.gift small .icon{height:5.6cqw}
+.gift .skin{height:58%;font-size:4.3cqw}
+#toRecords,#backRecords{font-size:4.8cqw;width:56%;justify-self:center}
+#records .panel{grid-template-rows:9% 12% 73%}
+#records .panel:has(#gameDetail){grid-template-rows:10% 67% 15%}
+#records .segment button{font-size:4.34cqw}
+.matches{display:grid;grid-auto-rows:18.1%;align-content:start;gap:2.35%}
+.matches.four{grid-auto-rows:23.2%}
+.match{display:grid;grid-template-columns:16% 34% 22% 20% 8%;align-items:center;text-align:left;padding:0 1cqw 0 1.55cqw;border-radius:3.5cqw;background:linear-gradient(118deg,#fffefa,#fff2d6 60%,var(--tint))}
+.win{--tint:#d6f2d6;--text:#166951}
+.draw{--tint:#e0ebff;--text:#2f5473}
+.loss{--tint:#ffe0d5;--text:#a23a25}
+.avatar{height:84%;aspect-ratio:1;max-width:95%;display:grid;place-items:center;background:linear-gradient(145deg,#fffbee,#ffdfb9);border-radius:50%;border:.45cqw solid #da9650;justify-self:start}
+.avatar.white{background:linear-gradient(145deg,#f3fffc,#97e7db);border-color:#54b8b7}
+.avatar .icon{height:88%;max-width:none}
+.match b{font-size:4.18cqw}
+.match small{display:block;font-size:3.68cqw;color:#8b5e3b;margin-top:.3cqh}
+.match strong{font-size:4.42cqw;color:var(--text);text-align:center}
+.match .delta{font-size:4.7cqw;text-align:right}
+.match em{color:#895b2d;font:800 6cqw/1 system-ui;text-align:center}
+#gameDetail{display:grid;grid-template-columns:63% 35%;align-items:center;gap:2%}
+#finalBoard{position:relative;width:100%;aspect-ratio:1;filter:drop-shadow(0 1cqw .64cqw #7546154a)}
+#finalBoard .icon{position:absolute;transform:translate(-50%,-100%);max-width:none}
+.outcome{padding:3cqw .5cqw;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:2cqw;font-size:4cqw;background:linear-gradient(#fffef8,var(--tint))}
+.outcome strong{font-size:6cqw;color:var(--text)}
+.outcome small{font-size:3.88cqw}
+.outcome b{font-size:4.65cqw}
+.outcome .gain{color:var(--text);font-size:5cqw}
+.rank-card,.gift,.match,.avatar,.ascend,#gameDetail{grid-template-rows:100%}
+#ranked .panel>.skin,#promotion .panel>.skin{width:68%;font-size:5.4cqw;justify-self:center}
+#records .match .avatar{max-width:none;justify-self:center;height:min(12cqw,88%)}
+@media(max-width:790px){
+  .panel button:not(.match)::before{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,36px);transform:translateY(-50%)}
+}
+.toast{
+  position:absolute;z-index:3;top:24%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;
+  padding:2.1cqw 4cqw;color:#fffdee;background:#442412ef;border-radius:12cqw;font-size:4.2cqw;font-weight:700;
+  pointer-events:none;box-shadow:0 1cqw 3cqw #4b251733
+}
+@media(min-width:791px) and (max-width:1139px){
+  [data-mode=gallery] main{max-width:920px}
+  #gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .toolbar{flex-wrap:wrap}.tabs button{padding:7px 12px}
+}
+@media(max-width:790px){
+  body{padding:14px 3.2vw max(16px,env(safe-area-inset-bottom))}
+  main{max-width:560px}
+  header{gap:11px;margin-bottom:12px;padding-bottom:0;border:0;display:grid;grid-template-columns:1fr auto}
+  h1{font-size:clamp(18px,5.1vw,24px)}
+  .eyebrow,h1 span,#overview{display:none}
+  .toolbar{display:contents}
+  .tabs{grid-column:1/-1;grid-row:2}
+  .tabs button{padding:7px 0;flex:1;font-size:13px}
+  .tools{gap:6px}
+  .tools button{font-size:12px;padding:7px 11px}
+  [data-mode=single] #gallery{width:min(100%,max(320px,calc((100svh - 165px)*.6666667)))}
+  .stage{border-radius:16px}
+  .caption{display:none}
+  footer{margin-top:14px}
+}
+</style>
+</head>
+<body data-mode="gallery" data-raw="false" data-ready="false">
+<main>
+  <header>
+    <div>
+      <p class="eyebrow">ARENA UI &nbsp; / &nbsp; CAT CHESS</p>
+      <h1>猫咪棋室<span>星冠赛季</span></h1>
+    </div>
+    <div class="toolbar">
+      <nav class="tabs" aria-label="选择界面">
+        <button id="overview">总览</button>
+        <button data-scene="ranked">排位</button>
+        <button data-scene="promotion">晋升</button>
+        <button data-scene="rewardsPage">奖励</button>
+        <button data-scene="records">战绩</button>
+      </nav>
+      <div class="tools">
+        <button id="raw" aria-pressed="false">只看原画</button>
+        <button id="reset">重置</button>
+      </div>
+    </div>
+  </header>
+  <p id="error" role="alert" hidden>部分素材未能载入，请检查原画和图集路径。</p>
+  <div id="gallery"></div>
+  <footer><span>离线演示 · 本页模拟匹配、胜局和奖励，刷新后重置</span><span id="hint">点击屏幕下方标题可展开单屏</span></footer>
+</main>
+<script>
+'use strict';
+const atlas = {"schemaVersion":1,"runId":"20261229-142250-chess-season","styleId":"chibi-fantasy","origin":"top-left","rectOrder":["x","y","width","height"],"sourceRoot":"relative to layout.json","boxUnits":"normalized to source image","frameUnits":"PNG pixels","ranked":{"label":"排位对战 · 双猫竞技场","source":"library/chibi-fantasy/chibi-chess-cat-season-ranked-v1.png","size":[1024,1536],"titleBox":[0.02,0.019,0.335,0.155],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-season-ranked-v1","sha256":"ef4841abfa86765527a8b7ec51fe47ef16a32e3043a09da9d7f6edba81c64b37"},"promotion":{"label":"段位晋升 · 云顶星冠","source":"library/chibi-fantasy/chibi-chess-cat-season-promotion-v1.png","size":[1024,1536],"titleBox":[0.032,0.029,0.387,0.16],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-season-promotion-v1","sha256":"fe0b8cd6f72ff8a473d7fb6de7ebd3f7726ab0b996523b0f6803125c39c2b66c"},"rewardsPage":{"label":"赛季奖励 · 极光宝库","source":"library/chibi-fantasy/chibi-chess-cat-season-rewards-v1.png","size":[1024,1536],"titleBox":[0.03,0.028,0.385,0.16],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-season-rewards-v1","sha256":"dad46d89ec4af45fa149a590e4e1ffd45cb60cace974d53432ecbef1ac6c3cef"},"records":{"label":"对战记录 · 松木棋谱室","source":"library/chibi-fantasy/chibi-chess-cat-season-records-v1.png","size":[1024,1536],"titleBox":[0.04,0.022,0.36,0.155],"bodyBox":[0.078,0.369,0.844,0.565],"assetId":"chibi-chess-cat-season-records-v1","sha256":"da34c132c7253cce3dd1304f2d00b2675f3f4fd80d0a2e7212ffa6fdea7a5a4e"},"buttons":{"gold":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,14,1101,320],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"teal":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,349,1102,321],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"cream":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[50,683,1101,322],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"}},"rewards":{"coin":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1203,49,276,276],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"star":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1205,383,267,253],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"},"medal":{"source":"../20261229-105510-chess-lobby/library/chibi-fantasy/chibi-chess-cat-action-rewards-v1.png","frame":[1204,681,262,339],"size":[1536,1024],"sha256":"d046d60fb8657ceb4b7c9b3b6e617df6beab70e98c7c92db3ecb3340de5a41a4"}},"pieces":{"wK":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[36,8,440,1009],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wQ":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[545,182,451,835],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wB":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png","frame":[1065,195,419,822],"size":[1536,1024],"sha256":"a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"},"wN":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[45,80,499,869],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"wR":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[587,245,426,704],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"wP":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png","frame":[1091,417,376,532],"size":[1536,1024],"sha256":"7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"},"bK":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[34,7,444,1009],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bQ":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[545,179,451,837],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bB":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png","frame":[1065,192,419,824],"size":[1536,1024],"sha256":"dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"},"bN":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[45,80,501,870],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"},"bR":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[587,245,426,704],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"},"bP":{"source":"../20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png","frame":[1089,417,379,532],"size":[1536,1024],"sha256":"8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"}},"boards":{"caramel":{"source":"../20261229-103706-chess-table/library/chibi-fantasy/chibi-chess-cat-milk-board-v1.png","frame":[0,0,1254,1254],"size":[1254,1254],"sha256":"663aa8b6f3a9111bc0fc2505a4a7f8c1904d16cb4b8b6e33faadd37327be2e55","gridX":[105,237,367,496,627,757,887,1017,1150],"gridY":[111,247,381,514,646,779,912,1042,1172]}},"prizes":{"knight":{"source":"../20261229-043607/library/chibi-fantasy/chibi-knight-victory-trophy-v1.png","frame":[176,233,901,874],"size":[1254,1254],"sha256":"08cbe1c381e7da025bf8590b1dab1f07394171f1657f4f722f6d6ef00e87f83f"},"chest":{"source":"../../../10/29/20261029-152631-chibi-items/library/chibi-fantasy/chibi-reward-chest.png","frame":[121,129,1053,1032],"size":[1254,1254],"sha256":"c7ca30e338edd563503050b457c0e89410dbd0e2a7427ae7d7f90682cc7a3b8e"},"wing":{"source":"../../01/20261201-043605/library/chibi-fantasy/chibi-winged-star-trophy-v1.png","frame":[173,226,907,823],"size":[1254,1254],"sha256":"fb9c7e4cce2ccaece9747f1100f61347bb2c12ac8615c05c67ccf8dd6f7652f0"}}};
+const $ = id => document.getElementById(id);
+const narrow = matchMedia('(max-width:790px)');
+function box([x,y,w,h]) {
+  return `left:${x*100}%;top:${y*100}%;width:${w*100}%;height:${h*100}%`;
+}
+function frame({size:[W,H],frame:[x,y,w,h],source}) {
+  return `background-image:url('${source}');background-size:${W/w*100}% ${H/h*100}%;background-position:${x/(W-w||1)*100}% ${y/(H-h||1)*100}%`;
+}
+function icon(item) {
+  return `<i class="sprite icon" aria-hidden="true" style="aspect-ratio:${item.frame[2]}/${item.frame[3]};${frame(item)}"></i>`;
+}
+function action(color,label,attrs) {
+  return `<button class="sprite skin ${color}" ${attrs} style="${frame(atlas.buttons[color])}"><span>${label}</span></button>`;
+}
+function scene(key,index) {
+  const art = atlas[key], name = screens[key];
+  return `<article id="${key}" aria-label="${name}">
+    <div class="stage" style="aspect-ratio:${art.size[0]}/${art.size[1]}">
+      <img class="scene" src="${art.source}" alt="${name}原画">
+      <div class="overlay">
+        <h2 class="title" style="${box(art.titleBox)}">${Array.from(name,c=>`<span>${c}</span>`).join('')}</h2>
+        <div class="panel" style="${box(art.bodyBox)}"></div>
+        <div class="toast" role="status" hidden></div>
+      </div>
+    </div>
+    <button class="caption" data-open="${key}"><span><em>0${index+1}</em>${name}</span><small>展开 ↗</small></button>
+  </article>`;
+}
+function toast(key,label) {
+  const target = $(key).querySelector('.toast');
+  clearTimeout(timers[key]);
+  target.textContent = label;
+  target.hidden = false;
+  timers[key] = setTimeout(()=>target.hidden=true,1650);
+}
+const screens={ranked:'排位对战',promotion:'段位晋升',rewardsPage:'赛季奖励',records:'对战记录'};
+const labels={win:'胜利',loss:'败北',draw:'和棋'};
+const filters={all:'全部',...labels};
+const awards=[
+  {need:1600,name:'白银补给',amount:60,art:atlas.rewards.medal},
+  {need:1700,name:'黄金礼盒',amount:100,art:atlas.prizes.chest},
+  {need:1800,name:'铂金荣耀',amount:200,art:atlas.prizes.wing}
+];
+function fresh(){
+  return {
+    time:5,matching:false,coins:860,claimed:new Set([1600]),filter:'all',game:null,
+    games:[
+      {id:4,name:'可可喵',avatar:'bN',time:5,turns:31,result:'win',delta:18,score:1780,end:'将死',position:{h8:'bK',g7:'wQ',f6:'wK',b3:'wP',c5:'bP'}},
+      {id:3,name:'小鱼干',avatar:'wN',time:3,turns:26,result:'loss',delta:-16,score:1762,end:'将死',position:{g1:'wK',f2:'wP',g2:'wP',h2:'wP',e1:'bR',c6:'bK',b5:'bP'}},
+      {id:2,name:'小布丁',avatar:'wB',time:10,turns:54,result:'draw',delta:0,score:1778,end:'子力不足',position:{c7:'bK',e1:'wB',g3:'wK'}},
+      {id:1,name:'乌龙茶',avatar:'bK',time:5,turns:41,result:'win',delta:18,score:1778,end:'将死',position:{a8:'bK',a7:'bP',b7:'bP',f8:'wR',d4:'wK',g5:'wP'}}
+    ]
+  };
+}
+let state=fresh(),active='ranked',overview=!narrow.matches,matchTimer;
+const timers={};
+const rating=()=>state.games[0].score;
+const promoted=()=>rating()>=1800;
+const signed=n=>n===0?'±0':n>0?'+'+n:'−'+Math.abs(n);
+function ranked(){
+  const up=promoted(),points=rating(),target=up?1900:1800;
+  const wins=state.games.filter(g=>g.result==='win').length;
+  const modes=`<div class="segment" role="group" aria-label="每方用时">
+    ${[3,5,10].map(t=>`<button data-time="${t}" ${up?'disabled':''} aria-pressed="${t===state.time}">${t} 分钟</button>`).join('')}
+  </div>`;
+  const cta=state.matching?action('cream','取消匹配','id="cancelMatch"'):up?action('teal','查看晋升','id="showPromotion"'):action('gold','开始匹配','id="startMatch"');
+  return `<div class="row"><b>星冠赛季</b><span class="tag">${icon(atlas.rewards.star)}${wins} 胜 · ${state.games.length} 场</span></div>
+    <div class="well rank-card ${up?'promoted':''}">
+      ${icon(up?atlas.prizes.wing:atlas.prizes.knight)}
+      <div class="rank-data">
+        <strong>${up?'铂金 III':'黄金 I'}</strong>
+        <span class="score"><b id="rating">${points}</b> / ${target} 分</span>
+        <div class="track" role="progressbar" aria-label="当前段位积分" aria-valuemin="${target-100}" aria-valuenow="${points}" aria-valuemax="${target}"><i style="width:${points-target+100}%"></i></div>
+        <small>${up?'晋升成功 · 赛季新高':'还差 20 分晋升铂金'}</small>
+      </div>
+    </div>
+    ${state.matching?`<div class="search" role="status">${icon(atlas.pieces.bN)}正在匹配 · ${state.time} 分钟</div>`:modes}
+    ${cta}`;
+}
+function promotion(){
+  const up=promoted();
+  return `<div class="row"><b>星冠赛季</b><span class="tag" id="promotionState" data-state="${up?'promoted':'preview'}">${up?'晋升成功':'晋升预览'}</span></div>
+    <div class="sun">
+      ${['left','right','left low','right low'].map(pos=>`<i class="glint ${pos}">${icon(atlas.rewards.star)}</i>`).join('')}
+      ${icon(atlas.prizes.wing)}
+    </div>
+    <div class="well ascend">
+      <div><b>黄金 I</b><small>1780 分</small></div>
+      <div class="leap">+20<i>→</i></div>
+      <div><b>铂金 III</b><small>1800 分</small></div>
+    </div>
+    ${action('gold',up?'去领奖':'查看奖励','id="toRewards"')}`;
+}
+function rewardsPage(){
+  return `<div class="row"><b>赛季积分 ${rating()}</b><span class="wallet">${icon(atlas.rewards.coin)}<span id="balance">${state.coins}</span></span></div>
+    ${awards.map(({need,name,amount,art})=>{
+      const paid=state.claimed.has(need),locked=rating()<need;
+      return `<div class="well gift ${paid?'taken':locked?'locked':''}">
+        ${icon(art)}
+        <div><b>${name}</b><small>${icon(atlas.rewards.coin)}×${amount} · ${need} 分</small></div>
+        ${action(paid?'cream':locked?'teal':'gold',paid?'已领取':locked?'待解锁':'领取',`data-claim="${need}" aria-label="${name}，${amount}金币" ${paid||locked?'disabled':''}`)}
+      </div>`;
+    }).join('')}
+    ${action('teal','对战记录','id="toRecords"')}`;
+}
+function position(game){
+  const art=atlas.boards.caramel,{gridX,gridY,frame:[ox,oy,w,h]}=art;
+  return `<div id="finalBoard" class="sprite" style="${frame(art)}" role="img" aria-label="终局示意图，执白方">
+    ${Object.entries(game.position).map(([sq,token])=>{
+      const c=sq.charCodeAt(0)-97,r=8-Number(sq[1]),item=atlas.pieces[token];
+      const x=((gridX[c]+gridX[c+1])*.5-ox)/w*100;
+      const y=(gridY[r+1]-oy)/h*100;
+      const size=(gridY[r+1]-gridY[r])/h*(token.endsWith('P')?78:99);
+      return `<i data-cell="${sq}" class="sprite icon" aria-hidden="true" style="left:${x}%;top:${y}%;height:${size}%;aspect-ratio:${item.frame[2]}/${item.frame[3]};${frame(item)}"></i>`;
+    }).join('')}
+    </div>`;
+}
+function recordDetail(g){
+  return `<div class="row"><b>第 ${g.id} 局 · ${g.name}</b><span class="tag">终局示意</span></div>
+    <div id="gameDetail">${position(g)}
+      <div class="well outcome ${g.result}"><strong>${labels[g.result]}</strong>
+        <b>${g.end}</b>
+        <small>我方执白</small><small>${g.time} 分钟 · ${g.turns} 回合</small>
+        <span class="gain">${signed(g.delta)} 分</span><small>积分 ${g.score}</small>
+      </div>
+    </div>
+    ${action('teal','返回记录','id="backRecords"')}`;
+}
+function records(){
+  if(state.game!==null)return recordDetail(state.games.find(g=>g.id===state.game));
+  const games=state.games.filter(g=>state.filter==='all'||state.filter===g.result);
+  return `<div class="row"><b>星冠赛季</b><span class="tag">共 ${games.length} 场</span></div>
+    <div class="segment" role="group" aria-label="战绩筛选">
+      ${Object.entries(filters).map(([key,label])=>`<button data-filter="${key}" aria-pressed="${state.filter===key}">${label}</button>`).join('')}
+    </div>
+    <div class="matches ${games.length<=4?'four':''}">
+      ${games.map(g=>`<button class="well match ${g.result}" data-game="${g.id}">
+        <i class="avatar ${g.avatar[0]==='w'?'white':''}">${icon(atlas.pieces[g.avatar])}</i>
+        <span><b>${g.name}</b><small>${g.time} 分钟 · ${g.turns} 回合</small></span>
+        <strong>${labels[g.result]}</strong><strong class="delta">${signed(g.delta)}</strong><em aria-hidden="true">›</em>
+      </button>`).join('')}
+    </div>`;
+}
+function render(){
+  const focus=document.activeElement;
+  const prev=focus.closest('.panel')?(focus.id?'#'+focus.id:Object.entries(focus.dataset).map(([k,v])=>`[data-${k}="${v}"]`).join('')):'';
+  for(const [key,draw] of Object.entries({ranked,promotion,rewardsPage,records})){
+    $(key).querySelector('.panel').innerHTML=draw();
+  }
+  if(prev)document.querySelector(prev)?.focus({preventScroll:true});
+}
+function show(key){
+  overview=!key&&!narrow.matches;
+  if(key)active=key;
+  document.body.dataset.mode=overview?'gallery':'single';
+  $('overview').setAttribute('aria-pressed',overview);
+  document.querySelectorAll('[data-scene]').forEach(tab=>tab.setAttribute('aria-pressed',!overview&&tab.dataset.scene===active));
+  for(const id of Object.keys(screens))$(id).classList.toggle('active',id===active);
+  window.scrollTo(0,0);
+}
+function raw(value){
+  document.body.dataset.raw=value;
+  $('raw').setAttribute('aria-pressed',value);
+  $('raw').textContent=value?'显示界面':'只看原画';
+}
+function endSearch(){
+  clearTimeout(matchTimer);
+  state.matching=false;
+}
+function start(){
+  if(state.matching||promoted())return;
+  state.matching=true;
+  render();
+  matchTimer=setTimeout(()=>{
+    if(!state.matching)return;
+    state.matching=false;
+    state.games.unshift({
+      id:5,name:'栗子酥',avatar:'bQ',time:state.time,turns:29,result:'win',delta:20,
+      score:rating()+20,end:'将死',position:{h8:'bK',h7:'bP',g7:'bP',c8:'wR',d5:'wP',e3:'wK',a4:'bP'}
+    });
+    state.game=null;
+    state.filter='all';
+    render();
+    if((overview||active==='ranked')&&document.body.dataset.raw!=='true')show('promotion');
+  },4000);
+}
+function claim(need){
+  const award=awards.find(x=>x.need===need);
+  if(!award||state.claimed.has(need)||rating()<need)return;
+  state.claimed.add(need);
+  state.coins+=award.amount;
+  render();
+  toast('rewardsPage',`获得 ${award.amount} 枚金币`);
+}
+$('gallery').innerHTML=Object.keys(screens).map(scene).join('');
+document.querySelector('main').addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if(!button||button.disabled)return;
+  const {scene,open,time,claim:need,filter,game}=button.dataset;
+  if(scene||open)return show(scene||open);
+  if(button.id==='overview')return show();
+  if(button.id==='raw')return raw(document.body.dataset.raw!=='true');
+  if(button.id==='reset'){
+    endSearch();
+    state=fresh();
+    raw(false);
+    document.querySelectorAll('.toast').forEach(t=>t.hidden=true);
+    render();
+    return toast(overview?'ranked':active,'已重置');
+  }
+  if(time&&!state.matching&&!promoted())state.time=Number(time);
+  if(button.id==='startMatch')return start();
+  if(button.id==='cancelMatch')endSearch();
+  if(button.id==='showPromotion')return show('promotion');
+  if(button.id==='toRewards')return show('rewardsPage');
+  if(button.id==='toRecords'){
+    state.game=null;
+    state.filter='all';
+    render();
+    return show('records');
+  }
+  if(need)return claim(Number(need));
+  if(filter)state.filter=filter;
+  if(game)state.game=Number(game);
+  if(button.id==='backRecords')state.game=null;
+  render();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!narrow.matches)show();
+});
+narrow.addEventListener('change',()=>show(overview&&!narrow.matches?undefined:active));
+render();
+show(overview?undefined:active);
+const resources=[...Object.keys(screens).map(key=>atlas[key]),...[atlas.buttons,atlas.rewards,atlas.pieces,atlas.boards,atlas.prizes].flatMap(group=>Object.values(group))];
+Promise.all([...new Set(resources.map(item=>item.source))].map(source=>{
+  const image=new Image();
+  image.src=source;
+  return image.decode();
+})).then(()=>document.body.dataset.ready='true').catch(()=>{
+  document.body.dataset.ready='error';
+  $('error').hidden=false;
+});
+</script>
+</body>
+</html>
