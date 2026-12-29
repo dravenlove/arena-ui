@@ -276,6 +276,10 @@
     "chibi-chess-cat-season-ranked-v1": "interface",
     "chibi-chess-cat-season-promotion-v1": "interface",
     "chibi-chess-cat-season-rewards-v1": "interface",
-    "chibi-chess-cat-season-records-v1": "interface"
+    "chibi-chess-cat-season-records-v1": "interface",
+    "chibi-chess-cat-academy-tutorial-v1": "interface",
+    "chibi-chess-cat-academy-endgame-v1": "interface",
+    "chibi-chess-cat-academy-daily-v1": "interface",
+    "chibi-chess-cat-academy-replay-v1": "interface"
   }
 }

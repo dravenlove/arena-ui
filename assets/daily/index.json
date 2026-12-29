@@ -62933,6 +62933,539 @@
         "manualCallsThisRun": 4
       },
       "completedAt": "2026-12-29T14:32:49+08:00"
+    },
+    {
+      "id": "20261229-145128-chess-academy",
+      "date": "2026-12-29",
+      "time": "14:51:28",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/29/20261229-145128-chess-academy/manifest.json",
+      "kind": "manual-extension",
+      "status": "complete",
+      "styleId": "chibi-fantasy",
+      "themeId": "chess-academy",
+      "startedAt": "2026-12-29T14:51:28+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "chibi-chess-cat-academy-tutorial-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T14:52:03+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "1a3f0d26dc10803b3badb78052168cc569d469c8954709a0fbadec405e010be6",
+          "resultObservedAt": "2026-12-29T14:54:13+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-tutorial-v1.png",
+          "sourceFile": "exec-60fd2bd3-d56f-4de6-85e3-d8337e098587.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T14:55:48+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "chibi-chess-cat-academy-endgame-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T14:52:10+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "5316ba32b21cde43328a18135e97cd8b9a28f4f760099b4fa6e8cf587744e896",
+          "resultObservedAt": "2026-12-29T14:54:22+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-endgame-v1.png",
+          "sourceFile": "exec-8f366149-aa50-4d6b-b95b-b4c22036f555.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T14:55:52+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-chess-cat-academy-daily-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T14:53:15+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "3e4b495a6c5c7123220741b8b9f5b1ab8cd985672883adb8b627edaf0822ce1e",
+          "resultObservedAt": "2026-12-29T14:55:09+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-daily-v1.png",
+          "sourceFile": "exec-d84ef43f-4e88-4aca-a676-b07413a843fc.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T14:55:55+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-chess-cat-academy-replay-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T14:55:10+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "10861e9910c255c74cf1602b0d9079fed4a058d9912c5f6e7e4a1ffe0fcc63bd",
+          "resultObservedAt": "2026-12-29T14:55:46+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-replay-v1.png",
+          "sourceFile": "exec-8db1b660-e503-4512-993a-86c9457adae4.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T14:56:00+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "chibi-chess-cat-academy-tutorial-v1",
+          "label": "新手教程 · 晨光教室",
+          "group": "library",
+          "filename": "chibi-chess-cat-academy-tutorial-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "tutorial",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-tutorial-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: A playful first lesson about how a knight leaps. Inside a sunlit pistachio green schoolhouse with high arched windows and a hint of distant spring trees, the familiar ivory kitten on the right is a cheerful tiny chess teacher with round gold spectacles and a teal school bow. It holds a narrow wooden pointer tipped with a gold star and points to a large polished caramel horse-head chess knight perched atop two closed schoolbooks in the middle. Its other paw rests on the table. A little red apple with one green leaf beside the books. Soft blurred green chalkboard behind the knight, entirely blank and free of marks. Upper left reserved for light mint window glow. Honey pine ledge, mint enamel border and apricot paw studs. Warm and welcoming. No writing on books, no board grid, no lettering.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "1a3f0d26dc10803b3badb78052168cc569d469c8954709a0fbadec405e010be6"
+        },
+        {
+          "id": "chibi-chess-cat-academy-endgame-v1",
+          "label": "残局挑战 · 紫晶王城",
+          "group": "library",
+          "filename": "chibi-chess-cat-academy-endgame-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "endgame",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-endgame-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: The last move at the Amethyst Citadel. On the right a bold little COCOA-BROWN kitten with a pale caramel muzzle, signature curled tuft, two bright amber-brown eyes, warm blush, a determined smile, and a short plum duellist cape clasped with a tiny golden star. It leans forward, resting one paw on top of a large pearl-white QUEEN chess piece in the middle foreground. Clearly crown-shaped queen with elegant tapered waist and five round-tipped points. A smaller upright ebony king chess piece with a cross finial a little to its left. Both stand on the ledge. A distant fairytale castle on a violet crag to the right, soft lilac sunset with a few golden fireflies, sunbeams catching the queen, dramatic warm rim light. Keep the upper left a broad quiet expanse of smooth lavender dusk. Amethyst enamel frame with polished gold trim and pink paw studs. No battle gear, no playing grid or chessboard, no letters.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "5316ba32b21cde43328a18135e97cd8b9a28f4f760099b4fa6e8cf587744e896"
+        },
+        {
+          "id": "chibi-chess-cat-academy-daily-v1",
+          "label": "每日棋题 · 晴空邮局",
+          "group": "library",
+          "filename": "chibi-chess-cat-academy-daily-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "daily",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-daily-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: Fresh daily puzzle delivery. On the right the familiar ivory kitten in a small duck-egg blue postman's cap with a little gold wing pin between its ears, lemon-yellow neckerchief, bright wink and laughing mouth. It presents a single sealed cream envelope with a prominent round coral-red wax paw seal between its two tiny paws at center right, a folded sky-blue ribbon tucked under the seal. Beside it on the ledge stands one beautifully legible chunky ivory chess ROOK with deep golden crenellations. Behind it a sunny seaside village, a few soft sunflowers at the far right, glowing morning light and a small distant hot-air balloon towards centre. Clean pale aqua sky on the far left. Make the mail and the white rook unmistakable. Butter-yellow enamel frame with polished gold rim and turquoise paw studs. No letters, no postmarks, no writing on the envelope, no grid.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "3e4b495a6c5c7123220741b8b9f5b1ab8cd985672883adb8b627edaf0822ce1e"
+        },
+        {
+          "id": "chibi-chess-cat-academy-replay-v1",
+          "label": "棋局复盘 · 时光放映室",
+          "group": "library",
+          "filename": "chibi-chess-cat-academy-replay-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "replay",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-replay-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: A magical midnight cinema for looking back at a chess game. On the right an inquisitive cocoa-brown kitten with a lighter caramel muzzle, signature curled tuft, round glossy eyes, wearing a tiny burgundy waistcoat and an ice-blue bow tie, gently turns the crank of a small antique brass movie projector on the ledge, positioned just to the left of the kitten. The projector has two complete round film reels above it, a gleaming teal lens pointing left and a single soft blue cone of light illuminating a small translucent turquoise rook chess piece floating just above the ledge. A few bright dust motes in the light beam, deep navy blue starry velvet cinema interior, russet curtain gathered on the extreme right, warm rim lighting, quiet dark blue negative space in the upper left. Midnight teal enamel frame with slim gold trim, pastel blue paw studs. No letters, playback icons, grids or filmstrip across the panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "10861e9910c255c74cf1602b0d9079fed4a058d9912c5f6e7e4a1ffe0fcc63bd"
+        }
+      ],
+      "assets": [
+        {
+          "id": "chibi-chess-cat-academy-tutorial-v1",
+          "label": "新手教程 · 晨光教室",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "tutorial",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-tutorial-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: A playful first lesson about how a knight leaps. Inside a sunlit pistachio green schoolhouse with high arched windows and a hint of distant spring trees, the familiar ivory kitten on the right is a cheerful tiny chess teacher with round gold spectacles and a teal school bow. It holds a narrow wooden pointer tipped with a gold star and points to a large polished caramel horse-head chess knight perched atop two closed schoolbooks in the middle. Its other paw rests on the table. A little red apple with one green leaf beside the books. Soft blurred green chalkboard behind the knight, entirely blank and free of marks. Upper left reserved for light mint window glow. Honey pine ledge, mint enamel border and apricot paw studs. Warm and welcoming. No writing on books, no board grid, no lettering.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "1a3f0d26dc10803b3badb78052168cc569d469c8954709a0fbadec405e010be6",
+          "path": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-tutorial-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1899892,
+          "sha256": "9250f16428a4e524495ac15daa6b90a24fcf968eaeb834fbf1050fa5b944812b",
+          "recordedAt": "2026-12-29T14:55:48+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T14:52:03+08:00",
+            "resultObservedAt": "2026-12-29T14:54:13+08:00"
+          },
+          "sourceFile": "exec-60fd2bd3-d56f-4de6-85e3-d8337e098587.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760",
+          "editReferenceRunId": "20261229-111751-chess-club"
+        },
+        {
+          "id": "chibi-chess-cat-academy-endgame-v1",
+          "label": "残局挑战 · 紫晶王城",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "endgame",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-endgame-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: The last move at the Amethyst Citadel. On the right a bold little COCOA-BROWN kitten with a pale caramel muzzle, signature curled tuft, two bright amber-brown eyes, warm blush, a determined smile, and a short plum duellist cape clasped with a tiny golden star. It leans forward, resting one paw on top of a large pearl-white QUEEN chess piece in the middle foreground. Clearly crown-shaped queen with elegant tapered waist and five round-tipped points. A smaller upright ebony king chess piece with a cross finial a little to its left. Both stand on the ledge. A distant fairytale castle on a violet crag to the right, soft lilac sunset with a few golden fireflies, sunbeams catching the queen, dramatic warm rim light. Keep the upper left a broad quiet expanse of smooth lavender dusk. Amethyst enamel frame with polished gold trim and pink paw studs. No battle gear, no playing grid or chessboard, no letters.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "5316ba32b21cde43328a18135e97cd8b9a28f4f760099b4fa6e8cf587744e896",
+          "path": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-endgame-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1854034,
+          "sha256": "a2846a2cd674903aa625d90b6d97e652d45660760ec284fcc9a54ab0853f3b7e",
+          "recordedAt": "2026-12-29T14:55:52+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T14:52:10+08:00",
+            "resultObservedAt": "2026-12-29T14:54:22+08:00"
+          },
+          "sourceFile": "exec-8f366149-aa50-4d6b-b95b-b4c22036f555.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760",
+          "editReferenceRunId": "20261229-111751-chess-club"
+        },
+        {
+          "id": "chibi-chess-cat-academy-daily-v1",
+          "label": "每日棋题 · 晴空邮局",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "daily",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-daily-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: Fresh daily puzzle delivery. On the right the familiar ivory kitten in a small duck-egg blue postman's cap with a little gold wing pin between its ears, lemon-yellow neckerchief, bright wink and laughing mouth. It presents a single sealed cream envelope with a prominent round coral-red wax paw seal between its two tiny paws at center right, a folded sky-blue ribbon tucked under the seal. Beside it on the ledge stands one beautifully legible chunky ivory chess ROOK with deep golden crenellations. Behind it a sunny seaside village, a few soft sunflowers at the far right, glowing morning light and a small distant hot-air balloon towards centre. Clean pale aqua sky on the far left. Make the mail and the white rook unmistakable. Butter-yellow enamel frame with polished gold rim and turquoise paw studs. No letters, no postmarks, no writing on the envelope, no grid.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "3e4b495a6c5c7123220741b8b9f5b1ab8cd985672883adb8b627edaf0822ce1e",
+          "path": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-daily-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1767751,
+          "sha256": "8fb13a744f6081957a25c7de2520c0325a9ec9dd92af96ce960ef8d4a5141fbf",
+          "recordedAt": "2026-12-29T14:55:55+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T14:53:15+08:00",
+            "resultObservedAt": "2026-12-29T14:55:09+08:00"
+          },
+          "sourceFile": "exec-d84ef43f-4e88-4aca-a676-b07413a843fc.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760",
+          "editReferenceRunId": "20261229-111751-chess-club"
+        },
+        {
+          "id": "chibi-chess-cat-academy-replay-v1",
+          "label": "棋局复盘 · 时光放映室",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "component": "replay",
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-academy-replay-v1",
+          "requestedSize": [
+            1024,
+            1536
+          ],
+          "transparentBackground": false,
+          "prompt": "Edit the attached Cat Chess Room shop UI art into a DIFFERENT screen of that same original cozy chibi mobile chess game. Use the attached image as the edit target. Preserve its exact layout and portrait 2:3 aspect ratio. Single full bleed 1024x1536 opaque PNG. Replace the entire shop scene in the top third. Remove awning, shop shelves, packaged goods, jar and shop costume. Match the sample's meticulously painted 2.5D picture-book kitten design, velvety short fur, tiny limbs, single curled forelock, peach inner ears, round glossy brown eyes with twin catchlights, warm rim light, restrained golden filigree, tactile rounded edges and polished enamel details. Compose a fresh, charming, readable silhouette. Keep the LEFT 40 percent of the top third very quiet and softly lit for a large dynamic title. Put the scene's focal point to the RIGHT, ears and props fully inside the canvas. Keep all action entirely ABOVE the panel, on or behind the top ledge.\nDo not change the geometry of the single empty panel covering the lower two thirds, beginning about 33% down, with its slender dimensional gold border flush to the edges and little paw corners. Adapt just the trim colours to the new theme. Keep the entire interior one large empty, plain, warm pale vanilla parchment field, softly shaded like the source, uninterrupted from top to bottom. No baked-in UI elements anywhere: NO text, glyphs, letters, numbers, logos, signs, speech bubbles, watermarks, buttons, icons, grids, rows, tabs, badges or separators inside the panel. No device, no mockup collage, no extra frame.\nTheme for the header: A magical midnight cinema for looking back at a chess game. On the right an inquisitive cocoa-brown kitten with a lighter caramel muzzle, signature curled tuft, round glossy eyes, wearing a tiny burgundy waistcoat and an ice-blue bow tie, gently turns the crank of a small antique brass movie projector on the ledge, positioned just to the left of the kitten. The projector has two complete round film reels above it, a gleaming teal lens pointing left and a single soft blue cone of light illuminating a small translucent turquoise rook chess piece floating just above the ledge. A few bright dust motes in the light beam, deep navy blue starry velvet cinema interior, russet curtain gathered on the extreme right, warm rim lighting, quiet dark blue negative space in the upper left. Midnight teal enamel frame with slim gold trim, pastel blue paw studs. No letters, playback icons, grids or filmstrip across the panel.",
+          "editTargetId": "chibi-chess-cat-club-shop-v1",
+          "promptSha256": "10861e9910c255c74cf1602b0d9079fed4a058d9912c5f6e7e4a1ffe0fcc63bd",
+          "path": "assets/daily/2026/12/29/20261229-145128-chess-academy/library/chibi-fantasy/chibi-chess-cat-academy-replay-v1.png",
+          "size": [
+            1024,
+            1536
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1906008,
+          "sha256": "6561a64f3b4e2b328f8d1c7b7e5c2a9da9a7a3050edf45aa59ed5331382b3e0c",
+          "recordedAt": "2026-12-29T14:56:00+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T14:55:10+08:00",
+            "resultObservedAt": "2026-12-29T14:55:46+08:00"
+          },
+          "sourceFile": "exec-8db1b660-e503-4512-993a-86c9457adae4.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGB",
+            "alphaRange": [
+              255,
+              255
+            ],
+            "transparentPixelRatio": 0.0
+          },
+          "editReferenceSha256": "547ff56e42d4b11e4cd94f1f1ee5ddc28b05bb04e2de72b627a87391be589760",
+          "editReferenceRunId": "20261229-111751-chess-club"
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "chibi-chess-cat-academy-tutorial-v1",
+          "type": "library-review",
+          "observations": [
+            "奶糖喵在绿板旁用星形教鞭指向书上的金色棋马。苹果、书本和教鞭都留在面板上方。",
+            "右耳贴近画幅边缘，建议保持整幅比例。棋盘叠加白马可跳的七个空格和黑兵所在格。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.02,
+              0.012,
+              0.337,
+              0.153
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              253.3,
+              233.0,
+              197.2
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "按 2∶3 显示整幅图，保留面板四角。标题区与面板区见 layout.json。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-academy-endgame-v1",
+          "type": "library-review",
+          "observations": [
+            "可可喵在紫晶王城前落下白后，白后冠尖、黑王十字顶和披风轮廓清楚。",
+            "上方城堡尖塔接近画面顶边。下方交互题中另有保护白后的白王。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.038,
+              0.028,
+              0.389,
+              0.159
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              252.0,
+              229.3,
+              198.7
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "按 2∶3 显示整幅图，保留面板四角。标题区与面板区见 layout.json。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-academy-daily-v1",
+          "type": "library-review",
+          "observations": [
+            "奶糖喵在海边递出猫爪封蜡信封，旁边是白车。上方有热气球和向日葵。",
+            "帽檐与白车完整，左上天空留给标题，提示与白车目标格对应。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.035,
+              0.026,
+              0.371,
+              0.16
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              251.8,
+              232.8,
+              202.1
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "按 2∶3 显示整幅图，保留面板四角。标题区与面板区见 layout.json。"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-academy-replay-v1",
+          "type": "library-review",
+          "observations": [
+            "可可喵操作双卷盘放映机，蓝色光束投出一枚白车。背景有星光与红色幕布。",
+            "投影集中在标题下方，面板保留完整棋盘、逐步解说和回放控制区。"
+          ],
+          "visualValidation": {
+            "alphaRange": [
+              255,
+              255
+            ],
+            "titleBox": [
+              0.035,
+              0.02,
+              0.37,
+              0.153
+            ],
+            "bodyBox": [
+              0.078,
+              0.369,
+              0.844,
+              0.565
+            ],
+            "panelAverageRgb": [
+              253.5,
+              232.5,
+              196.6
+            ],
+            "screenCount": 1,
+            "embeddedText": false,
+            "cropGuidance": "按 2∶3 显示整幅图，保留面板四角。标题区与面板区见 layout.json。"
+          }
+        }
+      ],
+      "notes": [
+        "猫咪棋室手动追加新手教程、残局挑战、每日棋题和棋局复盘，均归入 Q 版奇幻的界面参考。",
+        "以此前棋室商城原图作为四张界面的改绘来源，按实际结果分别保存原始 PNG。此前批次与自动化计划不变。",
+        "四张原画分别保留为无字、不透明的竖版 PNG。布局坐标和依赖图集见 layout.json。",
+        "独立离线包另附八张浏览器渲染的界面效果图，含四个默认界面和四个交互状态。",
+        "每日题为固定离线示例。复盘第 2 步和第 3 步分别对应每日题的起始和解题局面。"
+      ],
+      "authorization": {
+        "type": "explicit-manual-addition",
+        "request": "继续生成一些猫咪棋室的Q版新手教程、残局挑战、每日棋题和棋局复盘界面素材",
+        "plannedAdditionalCalls": 4,
+        "callsAlreadyToday": 40
+      },
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "attempts": 4,
+        "originalFilesPreserved": true,
+        "styleArchiveVerified": true,
+        "newStyleId": "chibi-fantasy",
+        "noResampling": true,
+        "reviewedAt": "2026-12-29T14:59:09+08:00",
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged history page source",
+        "browserVisualVerification": true,
+        "browserScope": "Offline Chrome at 320, 390 and 1500 px. Three exercises, wrong moves, retry, hints, solved states, four replay positions, play and pause, raw artwork and reset. No WeChat device test.",
+        "previousRunsUnchanged": true,
+        "localDateTotalToolCalls": 44,
+        "scheduledCallsToday": 4,
+        "priorManualCallsToday": 36,
+        "manualCallsThisRun": 4,
+        "chessExamples": {
+          "tutorialKnightMoves": 8,
+          "uniqueMateInOne": {
+            "endgame": "Qg7#",
+            "daily": "Rc8#"
+          },
+          "legalMovesChecked": {
+            "endgame": 23,
+            "daily": 23
+          },
+          "replay": [
+            "Rc2",
+            "a4",
+            "Rc8#"
+          ],
+          "samePuzzleAtReplayStep": 2
+        }
+      },
+      "completedAt": "2026-12-29T14:59:09+08:00"
     }
   ]
 }

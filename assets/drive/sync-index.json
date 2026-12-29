@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-29T14:37:04+08:00",
+  "lastSyncedAt": "2026-12-29T15:00:50+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1381,6 +1381,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "f00cf2fb4d645ac965817643299c4b9783b4f70a54df7b1c11230d9b870be310",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261229-145128-chess-academy",
+      "date": "2026-12-29",
+      "assetCount": 4,
+      "sourceManifestSha256": "20c60a4ca8cd9928c78969f5d8fda38887f448d7fa4c509e43b7ead2400762aa",
+      "fileName": "2026-12-29__20261229-145128-chess-academy__manual-extension.zip",
+      "bytes": 6641450,
+      "sha256": "4ceb7ddea06cbacbe332f90d2ac62d6e69724263ce51f9d83e740aba138797a1",
+      "md5": "4c5494782aacda487bafd7eb36023e07",
+      "driveFileId": "1EUkahB5P4zdfkvAf0GbilszsUEBWiVBP",
+      "driveUrl": "https://drive.google.com/file/d/1EUkahB5P4zdfkvAf0GbilszsUEBWiVBP/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-29T07:00:07.194Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "4ceb7ddea06cbacbe332f90d2ac62d6e69724263ce51f9d83e740aba138797a1",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -3965,6 +3984,74 @@
       "remoteChecksum": "da34c132c7253cce3dd1304f2d00b2675f3f4fd80d0a2e7212ffa6fdea7a5a4e",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-academy-tutorial-v1",
+      "runId": "20261229-145128-chess-academy",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "9250f16428a4e524495ac15daa6b90a24fcf968eaeb834fbf1050fa5b944812b",
+      "driveFileId": "1QXcBy_NlBAPnwifeng8fj0uMn_IWYJ-e",
+      "driveUrl": "https://drive.google.com/file/d/1QXcBy_NlBAPnwifeng8fj0uMn_IWYJ-e/view?usp=drivesdk",
+      "bytes": 1899892,
+      "parentFolderId": "1_9kW3DPUlmRE9ZyHveoxP7oBp42bt3Zw",
+      "uploadedAt": "2026-12-29T06:59:40.689Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "9250f16428a4e524495ac15daa6b90a24fcf968eaeb834fbf1050fa5b944812b",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-academy-endgame-v1",
+      "runId": "20261229-145128-chess-academy",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "a2846a2cd674903aa625d90b6d97e652d45660760ec284fcc9a54ab0853f3b7e",
+      "driveFileId": "1qVTjoOzLgYkmaD1qoRjlW72R14HtOxP_",
+      "driveUrl": "https://drive.google.com/file/d/1qVTjoOzLgYkmaD1qoRjlW72R14HtOxP_/view?usp=drivesdk",
+      "bytes": 1854034,
+      "parentFolderId": "1_9kW3DPUlmRE9ZyHveoxP7oBp42bt3Zw",
+      "uploadedAt": "2026-12-29T06:59:36.518Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "a2846a2cd674903aa625d90b6d97e652d45660760ec284fcc9a54ab0853f3b7e",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-academy-daily-v1",
+      "runId": "20261229-145128-chess-academy",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "8fb13a744f6081957a25c7de2520c0325a9ec9dd92af96ce960ef8d4a5141fbf",
+      "driveFileId": "1y5jpDJlMXwGIgCpEfnjbpxsjLHrCf6AX",
+      "driveUrl": "https://drive.google.com/file/d/1y5jpDJlMXwGIgCpEfnjbpxsjLHrCf6AX/view?usp=drivesdk",
+      "bytes": 1767751,
+      "parentFolderId": "1_9kW3DPUlmRE9ZyHveoxP7oBp42bt3Zw",
+      "uploadedAt": "2026-12-29T07:00:16.119Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "8fb13a744f6081957a25c7de2520c0325a9ec9dd92af96ce960ef8d4a5141fbf",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-chess-cat-academy-replay-v1",
+      "runId": "20261229-145128-chess-academy",
+      "styleId": "chibi-fantasy",
+      "categoryId": "interface",
+      "sha256": "6561a64f3b4e2b328f8d1c7b7e5c2a9da9a7a3050edf45aa59ed5331382b3e0c",
+      "driveFileId": "1ZBSs_z7m9WBM_GRDl0TFDEX09pAOxMDJ",
+      "driveUrl": "https://drive.google.com/file/d/1ZBSs_z7m9WBM_GRDl0TFDEX09pAOxMDJ/view?usp=drivesdk",
+      "bytes": 1906008,
+      "parentFolderId": "1_9kW3DPUlmRE9ZyHveoxP7oBp42bt3Zw",
+      "uploadedAt": "2026-12-29T07:00:23.216Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "6561a64f3b4e2b328f8d1c7b7e5c2a9da9a7a3050edf45aa59ed5331382b3e0c",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -5122,6 +5209,58 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "576db45e6198bc4cc7af1b1782e80fff3dc2b364d4deebb2206f39319f1c4030",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261229-145128-chess-academy",
+      "folderId": "1q-AwVM-ydlY39CIpCQyV7vGZI3Jz5tdt",
+      "folderUrl": "https://drive.google.com/drive/folders/1q-AwVM-ydlY39CIpCQyV7vGZI3Jz5tdt",
+      "styleFolders": {
+        "chibi-fantasy": "1_9kW3DPUlmRE9ZyHveoxP7oBp42bt3Zw"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "20c60a4ca8cd9928c78969f5d8fda38887f448d7fa4c509e43b7ead2400762aa",
+          "driveFileId": "1z_M782htf2BlYIW0X92Hk4hAbyxeEHdV",
+          "driveUrl": "https://drive.google.com/file/d/1z_M782htf2BlYIW0X92Hk4hAbyxeEHdV/view?usp=drivesdk",
+          "bytes": 38505,
+          "parentFolderId": "1q-AwVM-ydlY39CIpCQyV7vGZI3Jz5tdt",
+          "uploadedAt": "2026-12-29T07:00:19.190Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "20c60a4ca8cd9928c78969f5d8fda38887f448d7fa4c509e43b7ead2400762aa",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "layout.json",
+          "sha256": "f52b049a301cf00da79773c2afc3eb4be5a6e9ee1839f09f9b97f08e6f32505f",
+          "driveFileId": "1Lcao3wqejaNrsrPZvglSGSR-TDMRDRkg",
+          "driveUrl": "https://drive.google.com/file/d/1Lcao3wqejaNrsrPZvglSGSR-TDMRDRkg/view?usp=drivesdk",
+          "bytes": 9389,
+          "parentFolderId": "1q-AwVM-ydlY39CIpCQyV7vGZI3Jz5tdt",
+          "uploadedAt": "2026-12-29T07:00:11.608Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "f52b049a301cf00da79773c2afc3eb4be5a6e9ee1839f09f9b97f08e6f32505f",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        },
+        {
+          "name": "Arena-UI-Cat-Chess-Academy-2026-12-29.zip",
+          "sha256": "bc0cfaca2d60c24fe74edf5df72b4335be6a8764fcf2b0d11abda18871557e4f",
+          "driveFileId": "1mglb9HW3Qv7GQePuqma6Z0chheCY4NmM",
+          "driveUrl": "https://drive.google.com/file/d/1mglb9HW3Qv7GQePuqma6Z0chheCY4NmM/view?usp=drivesdk",
+          "bytes": 32568878,
+          "parentFolderId": "1q-AwVM-ydlY39CIpCQyV7vGZI3Jz5tdt",
+          "uploadedAt": "2026-12-29T06:59:59.673Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "bc0cfaca2d60c24fe74edf5df72b4335be6a8764fcf2b0d11abda18871557e4f",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }
