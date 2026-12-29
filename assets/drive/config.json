@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3247963
+      "size": 3296517
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 10174
+      "size": 10367
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 185496
+      "size": 191521
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,11 +83,11 @@
     }
   ],
   "todayFolders": {
-    "runId": "20261229-093020-chess-feedback",
-    "folderId": "11XFsxWmbf1YTCsfL3Zsm38iCNvzT1rAM",
+    "runId": "20261229-095959-chess-play",
+    "folderId": "1SDLX-H2qQGOhRbTybiu1LEONI19oC1dd",
     "styleFolders": {
-      "chibi-fantasy": "1ChW1RZMWKrPWG5GgTNGLThm51v0nL2U_"
+      "chibi-fantasy": "1n-kNMPgKmpYRoNCihTrfmGpJqN-GImWv"
     },
-    "manifestFileId": "1Ze24qofp_mAF2fb5cSG62H897kwdQgFC"
+    "manifestFileId": "1TDeaNnQf2qYAGaWSgNOt6G14gBXHEVF_"
   }
 }

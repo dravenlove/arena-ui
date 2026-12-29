@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "styleId": "chibi-fantasy",
+  "categoryId": "feedback",
+  "framePx": [
+    96,
+    96
+  ],
+  "coordinates": "Place each full square PNG at (x, y) from the frame top left, at width and height of side. Scale all values by frame width / 96. Clip only outside the frame.",
+  "items": {
+    "matchStart": {
+      "assetId": "chibi-chess-opening-knights-v1",
+      "label": "对局开始 · 双马相逢",
+      "source": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-opening-knights-v1.png",
+      "x": 2,
+      "y": 2,
+      "side": 91,
+      "sha256": "8703bab57a1f6dc2652df58870c8eec551274b26a794f91f169de61d2ad8be7a"
+    },
+    "yourTurn": {
+      "assetId": "chibi-chess-turn-bishop-v1",
+      "label": "轮到你 · 执子提示",
+      "source": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-turn-bishop-v1.png",
+      "x": 13,
+      "y": 12,
+      "side": 71,
+      "sha256": "3f990d577e0043eebd92e452359526fe077ab5f17cca8c62b9e57d5fbde86a95"
+    },
+    "check": {
+      "assetId": "chibi-chess-check-king-v1",
+      "label": "将军警报 · 受威胁的王棋",
+      "source": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-check-king-v1.png",
+      "x": 11,
+      "y": 10,
+      "side": 74,
+      "sha256": "85949caf4f92fbaa2f90e83e9375f6ea9c8c78167e7c5d4095856aee5004dd55"
+    },
+    "timeout": {
+      "assetId": "chibi-chess-timeout-clock-v1",
+      "label": "超时 · 落旗棋钟",
+      "source": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-timeout-clock-v1.png",
+      "x": 3,
+      "y": 4,
+      "side": 91,
+      "sha256": "24c3b6ae53b694d8b62ceacbd24a6f99714c77e19fb3b1a93bfa6cdd9dc9e9b1"
+    },
+    "matching": {
+      "assetId": "chibi-chess-search-pawn-v1",
+      "label": "匹配中 · 寻棋放大镜",
+      "source": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-search-pawn-v1.png",
+      "x": 9,
+      "y": 6,
+      "side": 80,
+      "sha256": "0588c9d0b9ad1912bf661436c9c0f50b90e464d92de62732699af2b6ed87716d"
+    },
+    "draw": {
+      "assetId": "chibi-chess-draw-balance-v1",
+      "label": "和局 · 双兵天平",
+      "source": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-draw-balance-v1.png",
+      "x": 2,
+      "y": -1,
+      "side": 92,
+      "sha256": "4b5555c6e9189ecddd47f17dea9a75cde85b4ccea60079d67ac6471c977e1de2"
+    },
+    "defeat": {
+      "assetId": "chibi-chess-fallen-king-v1",
+      "label": "战败 · 倾倒的王棋",
+      "source": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-fallen-king-v1.png",
+      "x": 6,
+      "y": 6,
+      "side": 85,
+      "sha256": "edae52aba5917f36547267882ecbc4a1df85ebb8e60d3a79e3f566134137bdb1"
+    },
+    "promotion": {
+      "assetId": "chibi-chess-promotion-crown-v1",
+      "label": "晋级 · 加冕金兵",
+      "source": "assets/daily/2026/12/29/20261229-093020-chess-feedback/library/chibi-fantasy/chibi-chess-promotion-crown-v1.png",
+      "x": 12,
+      "y": 10,
+      "side": 73,
+      "sha256": "256b5eb5077c8dd03b08fbe204491f1e94a7360189d842540e9ad71627abb65e"
+    },
+    "empty": {
+      "assetId": "chibi-empty-rook-reliquary-v1",
+      "label": "城垛空宝匣",
+      "source": "assets/daily/2026/12/29/20261229-043607/library/chibi-fantasy/chibi-empty-rook-reliquary-v1.png",
+      "x": 8,
+      "y": 6,
+      "side": 81,
+      "sha256": "043c8c2394efd94c92ef0e5664c5fc5655ac090deac58c3290ceb7f7ed2cb28f"
+    },
+    "victory": {
+      "assetId": "chibi-knight-victory-trophy-v1",
+      "label": "棋马徽章胜利杯",
+      "source": "assets/daily/2026/12/29/20261229-043607/library/chibi-fantasy/chibi-knight-victory-trophy-v1.png",
+      "x": 1,
+      "y": -2,
+      "side": 94,
+      "sha256": "08cbe1c381e7da025bf8590b1dab1f07394171f1657f4f722f6d6ef00e87f83f"
+    }
+  }
+}

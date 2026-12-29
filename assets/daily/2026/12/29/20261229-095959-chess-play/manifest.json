@@ -1,0 +1,898 @@
+{
+  "id": "20261229-095959-chess-play",
+  "date": "2026-12-29",
+  "time": "09:59:59",
+  "timezone": "Asia/Shanghai",
+  "manifest": "assets/daily/2026/12/29/20261229-095959-chess-play/manifest.json",
+  "kind": "manual-extension",
+  "status": "complete",
+  "styleId": "chibi-fantasy",
+  "themeId": "chess-play",
+  "startedAt": "2026-12-29T09:59:59+08:00",
+  "generationMode": "built-in-imagegen",
+  "model": "unreported",
+  "randomSeed": null,
+  "attemptCount": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "slotId": "chibi-chess-opening-knights-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T10:00:22+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "ae2bac24e4df3a30982bec17f39dde1c8eba19e700ff56c83c98d52df9f63081",
+      "resultObservedAt": "2026-12-29T10:01:10+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-opening-knights-v1.png",
+      "sourceFile": "exec-325205cc-cd4d-4b7a-8801-42a2e3be9e93.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T10:01:28+08:00"
+    },
+    {
+      "number": 2,
+      "slotId": "chibi-chess-turn-bishop-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T10:01:48+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "7b03204675d3deab25d2c113de4caec9fc53b43780737d00f52a8126a7618429",
+      "resultObservedAt": "2026-12-29T10:02:31+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-turn-bishop-v1.png",
+      "sourceFile": "exec-2a717c4c-ff68-4cc3-8fc0-f53d18d17a4e.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T10:02:34+08:00"
+    },
+    {
+      "number": 3,
+      "slotId": "chibi-chess-check-king-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T10:03:01+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "4596ea44b7ed92fb6801aaffc95ad448b1322fcd0262ec72add6bd410877ffe8",
+      "resultObservedAt": "2026-12-29T10:03:46+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-check-king-v1.png",
+      "sourceFile": "exec-33c56eca-840f-4ea9-ad2c-045363ebc31e.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T10:03:49+08:00"
+    },
+    {
+      "number": 4,
+      "slotId": "chibi-chess-timeout-clock-v1",
+      "group": "library",
+      "startedAt": "2026-12-29T10:04:01+08:00",
+      "status": "succeeded",
+      "tool": "built-in-imagegen",
+      "promptSha256": "e1c8cf1a6967a51c2b8bbc3e9f357ac35bd170f8f175b0b7c3f6bf34cd219b0f",
+      "resultObservedAt": "2026-12-29T10:05:00+08:00",
+      "outputPath": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-timeout-clock-v1.png",
+      "sourceFile": "exec-6bdb5915-8a63-403a-9be8-4303a1d5e994.png",
+      "decodeVerified": true,
+      "validationCompletedAt": "2026-12-29T10:05:07+08:00"
+    }
+  ],
+  "plannedAssets": [
+    {
+      "id": "chibi-chess-opening-knights-v1",
+      "label": "对局开始 · 双马相逢",
+      "group": "library",
+      "filename": "chibi-chess-opening-knights-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "matchStart",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-opening-knights-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: match start. A compact, almost square, symmetrical confrontation between TWO classic carved knight chess pieces facing EACH OTHER in profile, as if about to play. One ivory knight on the LEFT facing RIGHT, one rich chocolate-brown knight on the RIGHT facing LEFT. Both have arched necks, sculpted geometric manes cut in two or three clear steps, rounded ear points and their own stepped disk feet. The two snouts stop just short of one another at the center, leaving a narrow but unmistakable transparent air gap. A single small chunky four-point honey-gold start spark floats in the gap ABOVE the snouts. Both knights are the same size and equally important. Strong silhouettes, nearly front elevation, a glimpse of the tops of the round bases. Ivory piece has a slim dark base band, cocoa piece a slim ivory base band. Keep the two feet separate but close. No text, VS mark, weapon, game board, shield, clock, people or other pieces. No blue or red.",
+      "promptSha256": "ae2bac24e4df3a30982bec17f39dde1c8eba19e700ff56c83c98d52df9f63081"
+    },
+    {
+      "id": "chibi-chess-turn-bishop-v1",
+      "label": "轮到你 · 执子提示",
+      "group": "library",
+      "filename": "chibi-chess-turn-bishop-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "yourTurn",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-turn-bishop-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: it is your move. One plump vanilla-ivory chess BISHOP standing upright on a very small single rounded square sky-cyan enamel tile in shallow three-quarter view. The bishop has a distinct teardrop mitre with ONE bold dark diagonal notch cut from its right edge towards its center, a tiny ball finial, flared collar, a narrow turned neck and a round stepped foot with one dark cocoa stripe. Directly ABOVE its tip floats ONE bold sky-cyan downward arrow, with a broad triangular arrowhead, a short thick stem, soft bevel and cocoa outline. Leave a narrow transparent gap so the pointer is separate from the chess piece. The arrow must point straight DOWN at the selected bishop. It's a turn indicator, not a promotion. The piece occupies most of the height and the single cyan square is just wide enough for its base. No additional tile or board, no human hand, no crown or other pieces, no gold, no red.",
+      "promptSha256": "7b03204675d3deab25d2c113de4caec9fc53b43780737d00f52a8126a7618429"
+    },
+    {
+      "id": "chibi-chess-check-king-v1",
+      "label": "将军警报 · 受威胁的王棋",
+      "group": "library",
+      "filename": "chibi-chess-check-king-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "check",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-check-king-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: check, king in immediate danger. A SINGLE UPRIGHT, perfectly intact ivory chess king seen from the front, with a broad dark cocoa stepped disk base and thin warm vanilla trim, a tapered neck, a vivid coral-red enamel collar and an unmistakable small chunky ivory plus-shaped finial on top. A pair of short, bold, jagged red-orange lightning bolts flanks the white king at shoulder height. Both bolts are tilted inward and point toward the king, one at the left and one at the right, clearly separated from the silhouette by small transparent gaps. Each bolt has a dark brown outline and one simple highlight. Symmetrical triangular composition. The king remains standing straight. No cracks, no falling, no circle or shield behind it, no punctuation, no dots or extra marks, no gold or blue. Use a bold coral accent distinct against the cream king.",
+      "promptSha256": "4596ea44b7ed92fb6801aaffc95ad448b1322fcd0262ec72add6bd410877ffe8"
+    },
+    {
+      "id": "chibi-chess-timeout-clock-v1",
+      "label": "超时 · 落旗棋钟",
+      "group": "library",
+      "filename": "chibi-chess-timeout-clock-v1.png",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "timeout",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-timeout-clock-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: time expired in a chess game. One chunky analog double tournament CHESS CLOCK, viewed almost straight on and slightly from above. A cozy dark cocoa rounded rectangular wooden case containing two equally large circular cream dials side by side, slim raised vanilla rims. On top, exactly TWO matching round ivory push buttons, the left raised higher than the right. Each dial has two simple thick dark cocoa hands, a central pin and just four very short rim ticks, absolutely no digits. Left dial shows time is up with a short coral-red fallen flag indicator hanging down near twelve o'clock, red rim, and hands pointing straight up together. Right dial has a neutral rim with two dark hands spread at about ten past ten. A very shallow plinth is part of the same body. Keep the whole form sturdy and compact, avoid a skinny wide clock, both dials must read as clocks even at miniature size. No feet sticking out the sides, no bells, no words, no screens, no other objects, no gold or cyan.",
+      "promptSha256": "e1c8cf1a6967a51c2b8bbc3e9f357ac35bd170f8f175b0b7c3f6bf34cd219b0f"
+    }
+  ],
+  "assets": [
+    {
+      "id": "chibi-chess-opening-knights-v1",
+      "label": "对局开始 · 双马相逢",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "matchStart",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-opening-knights-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: match start. A compact, almost square, symmetrical confrontation between TWO classic carved knight chess pieces facing EACH OTHER in profile, as if about to play. One ivory knight on the LEFT facing RIGHT, one rich chocolate-brown knight on the RIGHT facing LEFT. Both have arched necks, sculpted geometric manes cut in two or three clear steps, rounded ear points and their own stepped disk feet. The two snouts stop just short of one another at the center, leaving a narrow but unmistakable transparent air gap. A single small chunky four-point honey-gold start spark floats in the gap ABOVE the snouts. Both knights are the same size and equally important. Strong silhouettes, nearly front elevation, a glimpse of the tops of the round bases. Ivory piece has a slim dark base band, cocoa piece a slim ivory base band. Keep the two feet separate but close. No text, VS mark, weapon, game board, shield, clock, people or other pieces. No blue or red.",
+      "promptSha256": "ae2bac24e4df3a30982bec17f39dde1c8eba19e700ff56c83c98d52df9f63081",
+      "path": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-opening-knights-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1176943,
+      "sha256": "8703bab57a1f6dc2652df58870c8eec551274b26a794f91f169de61d2ad8be7a",
+      "recordedAt": "2026-12-29T10:01:28+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T10:00:22+08:00",
+        "resultObservedAt": "2026-12-29T10:01:10+08:00"
+      },
+      "sourceFile": "exec-325205cc-cd4d-4b7a-8801-42a2e3be9e93.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.5848404722114116,
+        "visibleAlphaBounds": [
+          108,
+          189,
+          1146,
+          1071
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1236,
+          1254
+        ],
+        "visibleMarginsPx": [
+          108,
+          189,
+          108,
+          183
+        ],
+        "visibleWidthHeightPercent": [
+          82.8,
+          70.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 919671,
+        "veryLowAlphaPixelCount1To8": 27890,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 2,
+          "imageTop": 2,
+          "side": 91,
+          "visibleBounds": [
+            9.84,
+            15.72,
+            85.16,
+            79.72
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-turn-bishop-v1",
+      "label": "轮到你 · 执子提示",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "yourTurn",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-turn-bishop-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: it is your move. One plump vanilla-ivory chess BISHOP standing upright on a very small single rounded square sky-cyan enamel tile in shallow three-quarter view. The bishop has a distinct teardrop mitre with ONE bold dark diagonal notch cut from its right edge towards its center, a tiny ball finial, flared collar, a narrow turned neck and a round stepped foot with one dark cocoa stripe. Directly ABOVE its tip floats ONE bold sky-cyan downward arrow, with a broad triangular arrowhead, a short thick stem, soft bevel and cocoa outline. Leave a narrow transparent gap so the pointer is separate from the chess piece. The arrow must point straight DOWN at the selected bishop. It's a turn indicator, not a promotion. The piece occupies most of the height and the single cyan square is just wide enough for its base. No additional tile or board, no human hand, no crown or other pieces, no gold, no red.",
+      "promptSha256": "7b03204675d3deab25d2c113de4caec9fc53b43780737d00f52a8126a7618429",
+      "path": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-turn-bishop-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 533985,
+      "sha256": "3f990d577e0043eebd92e452359526fe077ab5f17cca8c62b9e57d5fbde86a95",
+      "recordedAt": "2026-12-29T10:02:34+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T10:01:48+08:00",
+        "resultObservedAt": "2026-12-29T10:02:31+08:00"
+      },
+      "sourceFile": "exec-2a717c4c-ff68-4cc3-8fc0-f53d18d17a4e.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.8104025650613412,
+        "visibleAlphaBounds": [
+          385,
+          65,
+          866,
+          1203
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          51,
+          1234,
+          1208
+        ],
+        "visibleMarginsPx": [
+          385,
+          65,
+          388,
+          51
+        ],
+        "visibleWidthHeightPercent": [
+          38.4,
+          90.7
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1274371,
+        "veryLowAlphaPixelCount1To8": 10895,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 13,
+          "imageTop": 12,
+          "side": 71,
+          "visibleBounds": [
+            34.8,
+            15.68,
+            62.03,
+            80.11
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-check-king-v1",
+      "label": "将军警报 · 受威胁的王棋",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "check",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-check-king-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: check, king in immediate danger. A SINGLE UPRIGHT, perfectly intact ivory chess king seen from the front, with a broad dark cocoa stepped disk base and thin warm vanilla trim, a tapered neck, a vivid coral-red enamel collar and an unmistakable small chunky ivory plus-shaped finial on top. A pair of short, bold, jagged red-orange lightning bolts flanks the white king at shoulder height. Both bolts are tilted inward and point toward the king, one at the left and one at the right, clearly separated from the silhouette by small transparent gaps. Each bolt has a dark brown outline and one simple highlight. Symmetrical triangular composition. The king remains standing straight. No cracks, no falling, no circle or shield behind it, no punctuation, no dots or extra marks, no gold or blue. Use a bold coral accent distinct against the cream king.",
+      "promptSha256": "4596ea44b7ed92fb6801aaffc95ad448b1322fcd0262ec72add6bd410877ffe8",
+      "path": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-check-king-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 752186,
+      "sha256": "85949caf4f92fbaa2f90e83e9375f6ea9c8c78167e7c5d4095856aee5004dd55",
+      "recordedAt": "2026-12-29T10:03:49+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T10:03:01+08:00",
+        "resultObservedAt": "2026-12-29T10:03:46+08:00"
+      },
+      "sourceFile": "exec-33c56eca-840f-4ea9-ad2c-045363ebc31e.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.7166992259538217,
+        "visibleAlphaBounds": [
+          133,
+          102,
+          1118,
+          1182
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1232,
+          1254
+        ],
+        "visibleMarginsPx": [
+          133,
+          102,
+          136,
+          72
+        ],
+        "visibleWidthHeightPercent": [
+          78.5,
+          86.1
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1127021,
+        "veryLowAlphaPixelCount1To8": 10268,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 11,
+          "imageTop": 10,
+          "side": 74,
+          "visibleBounds": [
+            18.85,
+            16.02,
+            76.97,
+            79.75
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "id": "chibi-chess-timeout-clock-v1",
+      "label": "超时 · 落旗棋钟",
+      "group": "library",
+      "styleId": "chibi-fantasy",
+      "categoryId": "feedback",
+      "gameState": "timeout",
+      "benchmarkId": null,
+      "promptVersion": "chibi-chess-timeout-clock-v1",
+      "requestedSize": [
+        1024,
+        1024
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: stylized-concept. One finished, original GAME UI spot illustration for a chibi chess tournament in Arena UI, a mobile fantasy RPG. Deliver one square 1024x1024 RGBA PNG with a genuinely TRANSPARENT background. One isolated emblem-like object, no scene. Generous breathing room around the object on all four sides: center the complete silhouette in the middle two thirds of the square, including every protruding part. Keep fully transparent blank padding. No outside ground shadows or glows. Do not draw a badge outline, frame, backing plate, checkerboard, backdrop or surface. A premium miniature toy carved from warm vanilla ivory #fff7e7 and satin dark chocolate wood, thick rounded edges, neatly painted cocoa #654c3f contour lines, delicate brushwork on the large surfaces, broad soft highlight bands from the upper left, warm bounce light. Very clear and compact geometry, legible at 48px. Honey-gold #ffc857 denotes action or reward, sky cyan #60c9e8 denotes active search or selection, coral #ed777b denotes danger or loss. Use only the accent specified below. No characters, no faces, no eyes, no photorealism or gritty steel. No writing anywhere, no letters, numbers, logo, particle effects, loose debris, scenery or watermark. Subject: time expired in a chess game. One chunky analog double tournament CHESS CLOCK, viewed almost straight on and slightly from above. A cozy dark cocoa rounded rectangular wooden case containing two equally large circular cream dials side by side, slim raised vanilla rims. On top, exactly TWO matching round ivory push buttons, the left raised higher than the right. Each dial has two simple thick dark cocoa hands, a central pin and just four very short rim ticks, absolutely no digits. Left dial shows time is up with a short coral-red fallen flag indicator hanging down near twelve o'clock, red rim, and hands pointing straight up together. Right dial has a neutral rim with two dark hands spread at about ten past ten. A very shallow plinth is part of the same body. Keep the whole form sturdy and compact, avoid a skinny wide clock, both dials must read as clocks even at miniature size. No feet sticking out the sides, no bells, no words, no screens, no other objects, no gold or cyan.",
+      "promptSha256": "e1c8cf1a6967a51c2b8bbc3e9f357ac35bd170f8f175b0b7c3f6bf34cd219b0f",
+      "path": "assets/daily/2026/12/29/20261229-095959-chess-play/library/chibi-fantasy/chibi-chess-timeout-clock-v1.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "model": "unreported",
+      "randomSeed": null,
+      "bytes": 1236477,
+      "sha256": "24c3b6ae53b694d8b62ceacbd24a6f99714c77e19fb3b1a93bfa6cdd9dc9e9b1",
+      "recordedAt": "2026-12-29T10:05:07+08:00",
+      "generationWindow": {
+        "startedAt": "2026-12-29T10:04:01+08:00",
+        "resultObservedAt": "2026-12-29T10:05:00+08:00"
+      },
+      "sourceFile": "exec-6bdb5915-8a63-403a-9be8-4303a1d5e994.png",
+      "validation": {
+        "decoded": true,
+        "sizeVerified": true,
+        "fileHashVerified": true,
+        "promptHashVerified": true,
+        "originalBytesPreserved": true,
+        "pngMode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixelRatio": 0.5234598566882627,
+        "visibleAlphaBounds": [
+          97,
+          242,
+          1149,
+          1046
+        ],
+        "nonzeroAlphaBounds": [
+          0,
+          19,
+          1246,
+          1254
+        ],
+        "visibleMarginsPx": [
+          97,
+          242,
+          105,
+          208
+        ],
+        "visibleWidthHeightPercent": [
+          83.9,
+          64.1
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 823149,
+        "veryLowAlphaPixelCount1To8": 28721,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 3,
+          "imageTop": 4,
+          "side": 91,
+          "visibleBounds": [
+            10.04,
+            21.56,
+            86.38,
+            79.91
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "assetId": "chibi-chess-opening-knights-v1",
+      "type": "library-review",
+      "observations": [
+        "一浅一深两枚棋马相向站立，底座分开，额前上方的单枚金星完整。48 像素时两侧吻部之间的间隙较窄，仍能分辨两枚棋子。",
+        "按 alpha 大于 8 统计，整组横向占画面约 82.8%。计算边界时需包含独立金星。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1236,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          108,
+          189,
+          1146,
+          1071
+        ],
+        "visibleMarginsPx": [
+          108,
+          189,
+          108,
+          183
+        ],
+        "visibleWidthHeightPercent": [
+          82.8,
+          70.3
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 919671,
+        "veryLowAlphaPixelCount1To8": 27890,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 2,
+          "imageTop": 2,
+          "side": 91,
+          "visibleBounds": [
+            9.84,
+            15.72,
+            85.16,
+            79.72
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-turn-bishop-v1",
+      "type": "library-review",
+      "observations": [
+        "天青色向下箭头与底部同色棋格突出当前回合，主教棋子的斜槽完整。小尺寸下箭尖几乎贴住棋子顶端，建议保留整体轮廓。",
+        "纵向占画面约 90.7%，底部仅余约 51 像素。在 96 像素框中建议按整图 71 像素显示，不需要裁掉上下部分。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          51,
+          1234,
+          1208
+        ],
+        "visibleAlphaBounds": [
+          385,
+          65,
+          866,
+          1203
+        ],
+        "visibleMarginsPx": [
+          385,
+          65,
+          388,
+          51
+        ],
+        "visibleWidthHeightPercent": [
+          38.4,
+          90.7
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1274371,
+        "veryLowAlphaPixelCount1To8": 10895,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 13,
+          "imageTop": 12,
+          "side": 71,
+          "visibleBounds": [
+            34.8,
+            15.68,
+            62.03,
+            80.11
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-check-king-v1",
+      "type": "library-review",
+      "observations": [
+        "直立王棋的珊瑚红颈环与左右闪电均完整，和战败状态的倒伏王棋可区分。",
+        "左右警示符独立于王棋。按整图等比缩放能同时保留两道闪电，切图时只取最大连通块会导致它们丢失。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          23,
+          1232,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          133,
+          102,
+          1118,
+          1182
+        ],
+        "visibleMarginsPx": [
+          133,
+          102,
+          136,
+          72
+        ],
+        "visibleWidthHeightPercent": [
+          78.5,
+          86.1
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 1127021,
+        "veryLowAlphaPixelCount1To8": 10268,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 11,
+          "imageTop": 10,
+          "side": 74,
+          "visibleBounds": [
+            18.85,
+            16.02,
+            76.97,
+            79.75
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    },
+    {
+      "assetId": "chibi-chess-timeout-clock-v1",
+      "type": "library-review",
+      "observations": [
+        "双表盘和两个高低不同的按钮完整。左盘的红环和红旗标示超时，右盘为普通计时状态。左盘指针重合，缩小后看起来像单针。",
+        "宽度约占画布 83.9%，适合在 96 像素框中显示为 91 像素宽。48 像素时小旗细节较弱，建议配上超时文字。"
+      ],
+      "visualValidation": {
+        "nonzeroAlphaBounds": [
+          0,
+          19,
+          1246,
+          1254
+        ],
+        "visibleAlphaBounds": [
+          97,
+          242,
+          1149,
+          1046
+        ],
+        "visibleMarginsPx": [
+          97,
+          242,
+          105,
+          208
+        ],
+        "visibleWidthHeightPercent": [
+          83.9,
+          64.1
+        ],
+        "centralTwoThirdsMet": false,
+        "fullyTransparentPixels": 823149,
+        "veryLowAlphaPixelCount1To8": 28721,
+        "mostCommonAlphaAbove8": 253,
+        "maxCanvasEdgeAlpha": 1,
+        "suggestedPlacementPx": {
+          "frame": [
+            96,
+            96
+          ],
+          "imageLeft": 3,
+          "imageTop": 4,
+          "side": 91,
+          "visibleBounds": [
+            10.04,
+            21.56,
+            86.38,
+            79.91
+          ]
+        },
+        "alphaVerified": true,
+        "transparentBackgroundVerified": true,
+        "visibleSubjectClipped": false,
+        "visuallyReviewed": true,
+        "styleVerified": true,
+        "categoryVerified": true,
+        "previewBackgrounds": [
+          "#171c24",
+          "#fff7e7"
+        ],
+        "visualPreviewSizesPx": [
+          48,
+          64
+        ],
+        "placementPreviewed": true,
+        "smallProgramIntegrationTested": false,
+        "requestedSizeMet": false,
+        "textOrWatermarkObserved": false,
+        "qualityStatus": "retained-with-notes",
+        "reviewedAt": "2026-12-29T10:07:24+08:00"
+      }
+    }
+  ],
+  "notes": [
+    "本次响应用户在首批棋赛反馈图完成后的“继续生成”，为对局开始、轮到你、将军和超时各新增一张透明插画。",
+    "当日已有定时 4 次、手动 4 次，保留之前的调用记录。用独立手动批次记录本次新增，不改定时任务、历史清单和固定对照。",
+    "四张原图请求 1024×1024，实际均为 1254×1254，保留原始字节。可见边界按 alpha > 8 统计，坐标为左上包含、右下不包含。原图边缘有极淡的 alpha=1 像素。",
+    "深色与奶油色底均检查 48、64 像素缩略图及 96 像素摆放。未做小程序实机测试。工具未报告实际模型版本或种子。"
+  ],
+  "authorization": {
+    "type": "explicit-manual-addition",
+    "request": "继续生成",
+    "plannedAdditionalCalls": 4,
+    "callsAlreadyToday": 8
+  },
+  "completedAt": "2026-12-29T10:07:24+08:00",
+  "validation": {
+    "successfulDecodedAssets": 4,
+    "attempts": 4,
+    "originalFilesPreserved": true,
+    "styleArchiveVerified": true,
+    "newStyleId": "chibi-fantasy",
+    "noResampling": true,
+    "reviewedAt": "2026-12-29T10:07:24+08:00",
+    "historyPageVerified": true,
+    "historyVerificationMethod": "HTTP data and unchanged page source",
+    "browserVisualVerification": false,
+    "previousRunsUnchanged": true,
+    "localDateTotalToolCalls": 12,
+    "scheduledCallsToday": 4,
+    "priorManualCallsToday": 4,
+    "manualCallsThisRun": 4
+  }
+}
