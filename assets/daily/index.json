@@ -59145,6 +59145,672 @@
         "priorManualCallsToday": 4,
         "manualCallsThisRun": 4
       }
+    },
+    {
+      "id": "20261229-101953-chess-cats",
+      "date": "2026-12-29",
+      "time": "10:19:53",
+      "timezone": "Asia/Shanghai",
+      "manifest": "assets/daily/2026/12/29/20261229-101953-chess-cats/manifest.json",
+      "kind": "manual-extension",
+      "status": "complete",
+      "styleId": "chibi-fantasy",
+      "themeId": "chess-cats",
+      "startedAt": "2026-12-29T10:19:53+08:00",
+      "generationMode": "built-in-imagegen",
+      "model": "unreported",
+      "randomSeed": null,
+      "attemptCount": 4,
+      "attempts": [
+        {
+          "number": 1,
+          "slotId": "chibi-chess-cat-ivory-royal-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:20:01+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "fc4132e4c227b13af5ad29b88141914dbe63158e5e4687fd630e85a37a9ef6a2",
+          "resultObservedAt": "2026-12-29T10:20:26+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+          "sourceFile": "exec-499c9cf8-2dba-491e-a9d5-dca115462ffe.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:20:27+08:00"
+        },
+        {
+          "number": 2,
+          "slotId": "chibi-chess-cat-ivory-guard-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:20:32+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "baa9c986d8a9b086e6498a1ff2a9f694e8791d02490a30678068651f63f05975",
+          "resultObservedAt": "2026-12-29T10:21:02+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+          "sourceFile": "exec-1627ea1a-819b-425c-9161-7eb03b04cb98.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:21:03+08:00"
+        },
+        {
+          "number": 3,
+          "slotId": "chibi-chess-cat-cocoa-royal-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:21:22+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "5e0337cd0650e147c2e7812d4de49f3bd1aa640f0846aee6b7bc9f4be6592ba4",
+          "resultObservedAt": "2026-12-29T10:22:01+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+          "sourceFile": "exec-7d07f136-e89d-47d4-bbea-91485a5a117d.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:22:02+08:00"
+        },
+        {
+          "number": 4,
+          "slotId": "chibi-chess-cat-cocoa-guard-v1",
+          "group": "library",
+          "startedAt": "2026-12-29T10:22:07+08:00",
+          "status": "succeeded",
+          "tool": "built-in-imagegen",
+          "promptSha256": "d0f7257590aa0a27702dcdef27104b25952c41dcd9313c304e670e65118a0799",
+          "resultObservedAt": "2026-12-29T10:22:36+08:00",
+          "outputPath": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+          "sourceFile": "exec-3c57e69c-755c-4bb3-9f24-c8179d68f3ba.png",
+          "decodeVerified": true,
+          "validationCompletedAt": "2026-12-29T10:22:37+08:00"
+        }
+      ],
+      "plannedAssets": [
+        {
+          "id": "chibi-chess-cat-ivory-royal-v1",
+          "label": "猫咪国际象棋 · 奶油白方王、后、象",
+          "group": "library",
+          "filename": "chibi-chess-cat-ivory-royal-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "wK",
+            "wQ",
+            "wB"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-ivory-royal-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Actual game sprite sheet for an original chibi CAT CHESS set for a mobile game. One horizontal 1536x1024 transparent RGBA PNG containing EXACTLY THREE different standalone WHITE-side chess figurines, facing the viewer in a SINGLE straight row, one per column. They are game pieces to be placed individually on a chessboard. Background is entirely transparent, also between pieces. No ground, no cast shadow, no haze, no framing, no sticker border, no checker pattern, no grid, no labeling or writing. Precisely three equal invisible columns. Center their bases at x = 1/6, 1/2, 5/6 across the canvas with all feet ending on the same horizontal line. Keep generous transparent space above and below, make each piece fairly broad but absolutely no touching. Show the entire base and tips of every piece. A clear transparent gutter on both sides of each column. \n\nArt direction: a matching collection of designer vinyl cat chess toys in a premium hand-painted 2.5D casual fantasy game. Each is a single, compact, rounded chessman, with a huge adorable kitten head seamlessly sculpted into the chess form, two small triangular ears with peach interiors, round dark cocoa eyes with white glints, a tiny smiling cat mouth, little apricot cheeks. No limbs, no realistic fur. Classic turned chess pedestal under the face, short flared stem and broad double-ring elliptical disk foot, identical across the set. Warm milky vanilla ivory enamel for the entire piece including face, a narrow honey-gold band around the base, a fine cocoa contour and warm caramel shadows with broad glossy cream highlights from upper left. Slight glimpse of the tops of the bases. Graphic, uncluttered and exceptionally legible at 40 pixels. No jewels other than those requested. Distinct recognizable classic chess silhouettes are the priority.\n\nOrder LEFT to RIGHT. Left: the KING, tallest. A high solid ivory rounded royal cap with a single large upright chunky GOLD CROSS on the very top, visible against empty sky. Calm, dignified kitty. Middle: the QUEEN, almost as tall, wears a wide flared gold chess coronet with five rounded points, each ending in a little ball, a single sky-blue oval gem on the front and NO cross. Sweet, bright-eyed kitty. Right: the BISHOP, slightly shorter, with a tall smooth tapered ivory teardrop bishop hat that has one deep unmistakable diagonal cocoa slit across its upper part, small gold ball tip, no crown. Gentle, serene kitty. Make these three headpieces very distinct at thumbnail size.",
+          "promptSha256": "fc4132e4c227b13af5ad29b88141914dbe63158e5e4687fd630e85a37a9ef6a2"
+        },
+        {
+          "id": "chibi-chess-cat-ivory-guard-v1",
+          "label": "猫咪国际象棋 · 奶油白方马、车、兵",
+          "group": "library",
+          "filename": "chibi-chess-cat-ivory-guard-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "wN",
+            "wR",
+            "wP"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-ivory-guard-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Actual game sprite sheet for an original chibi CAT CHESS set for a mobile game. One horizontal 1536x1024 transparent RGBA PNG containing EXACTLY THREE different standalone WHITE-side chess figurines, facing the viewer in a SINGLE straight row, one per column. They are game pieces to be placed individually on a chessboard. Background is entirely transparent, also between pieces. No ground, no cast shadow, no haze, no framing, no sticker border, no checker pattern, no grid, no labeling or writing. Precisely three equal invisible columns. Center their bases at x = 1/6, 1/2, 5/6 across the canvas with all feet ending on the same horizontal line. Keep generous transparent space above and below, make each piece fairly broad but absolutely no touching. Show the entire base and tips of every piece. A clear transparent gutter on both sides of each column. \n\nArt direction: a matching collection of designer vinyl cat chess toys in a premium hand-painted 2.5D casual fantasy game. Each is a single, compact, rounded chessman, with a huge adorable kitten head seamlessly sculpted into the chess form, two small triangular ears with peach interiors, round dark cocoa eyes with white glints, a tiny smiling cat mouth, little apricot cheeks. No limbs, no realistic fur. Classic turned chess pedestal under the face, short flared stem and broad double-ring elliptical disk foot, identical across the set. Warm milky vanilla ivory enamel for the entire piece including face, a narrow honey-gold band around the base, a fine cocoa contour and warm caramel shadows with broad glossy cream highlights from upper left. Slight glimpse of the tops of the bases. Graphic, uncluttered and exceptionally legible at 40 pixels. No jewels other than those requested. Distinct recognizable classic chess silhouettes are the priority.\n\nOrder LEFT to RIGHT. Left: the KNIGHT, tallest, a classic upright chess horse head looking LEFT with an arched neck, pronounced horse muzzle, cocoa-edged scalloped golden mane, two ears and bridle. A cute kitten's face peeks out of the side opening of this horse-shaped hood. Its outer silhouette must be an unmistakable chess knight, one unified figurine on its own foot. Middle: the ROOK, stout, wears an unmistakable wide castle turret on its head, stout cylindrical ivory tower with three large square battlements and two deep rectangular notches. The little cat ears emerge just beneath its wide rim. Right: a stout little PAWN, shortest and simplest, a plain round smiling kitten head with two pointed ears and a single tiny curved forelock, directly mounted on its short turned chess base. Nothing on top of its head. No helmet or jewelry on the pawn. No crown or cross on any of these.",
+          "promptSha256": "baa9c986d8a9b086e6498a1ff2a9f694e8791d02490a30678068651f63f05975"
+        },
+        {
+          "id": "chibi-chess-cat-cocoa-royal-v1",
+          "label": "猫咪国际象棋 · 可可棕方王、后、象",
+          "group": "library",
+          "filename": "chibi-chess-cat-cocoa-royal-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "bK",
+            "bQ",
+            "bB"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-cocoa-royal-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: style-transfer. Image 1 is the exact edit target and design master of these three original cat chessmen. Make ONLY a team colorway change, giving the opposing dark team of this mobile chess game. Return a single 1536x1024 wide TRANSPARENT RGBA PNG sprite sheet. Keep exactly the same three figurines in the SAME ORDER, sizes, pose, layout, horizontal spacing, eye shapes, engraved lines, headgear silhouettes, ear shapes, facial expressions, pedestals, shading style, and base alignment as the reference. No redesign. Preserve the entire silhouette of each piece and the empty transparent air between all three figures. \n\nRepaint ALL the vanilla ivory surfaces of all three figurines, including cat fur, hats, pedestals and base disks, in rich deep roasted cocoa brown with visible warm chestnut highlights and espresso edge shadows. The dark side should look clearly dark brown from a distance yet still adorable. Keep small peach cheek blushes, pink inner ears, dark eyes with clear white catchlights, a small light caramel muzzle and thin gold bands on the bases. Retain all honey-gold decoration as gold and any small existing colored gem unchanged. A restrained warm rim highlight makes the dark shapes read against a wood board. Keep the hand-painted toy depth and crisp clean contours. The cross-topped KING, coronet QUEEN and diagonally slotted BISHOP must all remain distinct. Background fully transparent. No flat fill background, board, checker pattern, ground, cast shadow, glow, halo, lettering, logo, numbers, grid, additional pieces or props.",
+          "editTargetId": "chibi-chess-cat-ivory-royal-v1",
+          "promptSha256": "5e0337cd0650e147c2e7812d4de49f3bd1aa640f0846aee6b7bc9f4be6592ba4"
+        },
+        {
+          "id": "chibi-chess-cat-cocoa-guard-v1",
+          "label": "猫咪国际象棋 · 可可棕方马、车、兵",
+          "group": "library",
+          "filename": "chibi-chess-cat-cocoa-guard-v1.png",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "bN",
+            "bR",
+            "bP"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-cocoa-guard-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: style-transfer. Image 1 is the exact edit target and design master of these three original cat chessmen. Make ONLY a team colorway change, giving the opposing dark team of this mobile chess game. Return a single 1536x1024 wide TRANSPARENT RGBA PNG sprite sheet. Keep exactly the same three figurines in the SAME ORDER, sizes, pose, layout, horizontal spacing, eye shapes, engraved lines, headgear silhouettes, ear shapes, facial expressions, pedestals, shading style, and base alignment as the reference. No redesign. Preserve the entire silhouette of each piece and the empty transparent air between all three figures. \n\nRepaint ALL the vanilla ivory surfaces of all three figurines, including cat fur, hats, pedestals and base disks, in rich deep roasted cocoa brown with visible warm chestnut highlights and espresso edge shadows. The dark side should look clearly dark brown from a distance yet still adorable. Keep small peach cheek blushes, pink inner ears, dark eyes with clear white catchlights, a small light caramel muzzle and thin gold bands on the bases. Retain all honey-gold decoration as gold and any small existing colored gem unchanged. A restrained warm rim highlight makes the dark shapes read against a wood board. Keep the hand-painted toy depth and crisp clean contours. The horse-shaped KNIGHT, castle ROOK and bare-headed PAWN must all remain distinct. Background fully transparent. No flat fill background, board, checker pattern, ground, cast shadow, glow, halo, lettering, logo, numbers, grid, additional pieces or props.",
+          "editTargetId": "chibi-chess-cat-ivory-guard-v1",
+          "promptSha256": "d0f7257590aa0a27702dcdef27104b25952c41dcd9313c304e670e65118a0799"
+        }
+      ],
+      "assets": [
+        {
+          "id": "chibi-chess-cat-ivory-royal-v1",
+          "label": "猫咪国际象棋 · 奶油白方王、后、象",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "wK",
+            "wQ",
+            "wB"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-ivory-royal-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Actual game sprite sheet for an original chibi CAT CHESS set for a mobile game. One horizontal 1536x1024 transparent RGBA PNG containing EXACTLY THREE different standalone WHITE-side chess figurines, facing the viewer in a SINGLE straight row, one per column. They are game pieces to be placed individually on a chessboard. Background is entirely transparent, also between pieces. No ground, no cast shadow, no haze, no framing, no sticker border, no checker pattern, no grid, no labeling or writing. Precisely three equal invisible columns. Center their bases at x = 1/6, 1/2, 5/6 across the canvas with all feet ending on the same horizontal line. Keep generous transparent space above and below, make each piece fairly broad but absolutely no touching. Show the entire base and tips of every piece. A clear transparent gutter on both sides of each column. \n\nArt direction: a matching collection of designer vinyl cat chess toys in a premium hand-painted 2.5D casual fantasy game. Each is a single, compact, rounded chessman, with a huge adorable kitten head seamlessly sculpted into the chess form, two small triangular ears with peach interiors, round dark cocoa eyes with white glints, a tiny smiling cat mouth, little apricot cheeks. No limbs, no realistic fur. Classic turned chess pedestal under the face, short flared stem and broad double-ring elliptical disk foot, identical across the set. Warm milky vanilla ivory enamel for the entire piece including face, a narrow honey-gold band around the base, a fine cocoa contour and warm caramel shadows with broad glossy cream highlights from upper left. Slight glimpse of the tops of the bases. Graphic, uncluttered and exceptionally legible at 40 pixels. No jewels other than those requested. Distinct recognizable classic chess silhouettes are the priority.\n\nOrder LEFT to RIGHT. Left: the KING, tallest. A high solid ivory rounded royal cap with a single large upright chunky GOLD CROSS on the very top, visible against empty sky. Calm, dignified kitty. Middle: the QUEEN, almost as tall, wears a wide flared gold chess coronet with five rounded points, each ending in a little ball, a single sky-blue oval gem on the front and NO cross. Sweet, bright-eyed kitty. Right: the BISHOP, slightly shorter, with a tall smooth tapered ivory teardrop bishop hat that has one deep unmistakable diagonal cocoa slit across its upper part, small gold ball tip, no crown. Gentle, serene kitty. Make these three headpieces very distinct at thumbnail size.",
+          "promptSha256": "fc4132e4c227b13af5ad29b88141914dbe63158e5e4687fd630e85a37a9ef6a2",
+          "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1785157,
+          "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb",
+          "recordedAt": "2026-12-29T10:20:27+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:20:01+08:00",
+            "resultObservedAt": "2026-12-29T10:20:26+08:00"
+          },
+          "sourceFile": "exec-499c9cf8-2dba-491e-a9d5-dca115462ffe.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.4832725524902344,
+            "visibleAlphaBounds": [
+              44,
+              16,
+              1476,
+              1009
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-ivory-guard-v1",
+          "label": "猫咪国际象棋 · 奶油白方马、车、兵",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "wN",
+            "wR",
+            "wP"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-ivory-guard-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: stylized-concept. Actual game sprite sheet for an original chibi CAT CHESS set for a mobile game. One horizontal 1536x1024 transparent RGBA PNG containing EXACTLY THREE different standalone WHITE-side chess figurines, facing the viewer in a SINGLE straight row, one per column. They are game pieces to be placed individually on a chessboard. Background is entirely transparent, also between pieces. No ground, no cast shadow, no haze, no framing, no sticker border, no checker pattern, no grid, no labeling or writing. Precisely three equal invisible columns. Center their bases at x = 1/6, 1/2, 5/6 across the canvas with all feet ending on the same horizontal line. Keep generous transparent space above and below, make each piece fairly broad but absolutely no touching. Show the entire base and tips of every piece. A clear transparent gutter on both sides of each column. \n\nArt direction: a matching collection of designer vinyl cat chess toys in a premium hand-painted 2.5D casual fantasy game. Each is a single, compact, rounded chessman, with a huge adorable kitten head seamlessly sculpted into the chess form, two small triangular ears with peach interiors, round dark cocoa eyes with white glints, a tiny smiling cat mouth, little apricot cheeks. No limbs, no realistic fur. Classic turned chess pedestal under the face, short flared stem and broad double-ring elliptical disk foot, identical across the set. Warm milky vanilla ivory enamel for the entire piece including face, a narrow honey-gold band around the base, a fine cocoa contour and warm caramel shadows with broad glossy cream highlights from upper left. Slight glimpse of the tops of the bases. Graphic, uncluttered and exceptionally legible at 40 pixels. No jewels other than those requested. Distinct recognizable classic chess silhouettes are the priority.\n\nOrder LEFT to RIGHT. Left: the KNIGHT, tallest, a classic upright chess horse head looking LEFT with an arched neck, pronounced horse muzzle, cocoa-edged scalloped golden mane, two ears and bridle. A cute kitten's face peeks out of the side opening of this horse-shaped hood. Its outer silhouette must be an unmistakable chess knight, one unified figurine on its own foot. Middle: the ROOK, stout, wears an unmistakable wide castle turret on its head, stout cylindrical ivory tower with three large square battlements and two deep rectangular notches. The little cat ears emerge just beneath its wide rim. Right: a stout little PAWN, shortest and simplest, a plain round smiling kitten head with two pointed ears and a single tiny curved forelock, directly mounted on its short turned chess base. Nothing on top of its head. No helmet or jewelry on the pawn. No crown or cross on any of these.",
+          "promptSha256": "baa9c986d8a9b086e6498a1ff2a9f694e8791d02490a30678068651f63f05975",
+          "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1681869,
+          "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f",
+          "recordedAt": "2026-12-29T10:21:03+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:20:32+08:00",
+            "resultObservedAt": "2026-12-29T10:21:02+08:00"
+          },
+          "sourceFile": "exec-1627ea1a-819b-425c-9161-7eb03b04cb98.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.5796496073404948,
+            "visibleAlphaBounds": [
+              53,
+              88,
+              1459,
+              941
+            ]
+          }
+        },
+        {
+          "id": "chibi-chess-cat-cocoa-royal-v1",
+          "label": "猫咪国际象棋 · 可可棕方王、后、象",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "bK",
+            "bQ",
+            "bB"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-cocoa-royal-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: style-transfer. Image 1 is the exact edit target and design master of these three original cat chessmen. Make ONLY a team colorway change, giving the opposing dark team of this mobile chess game. Return a single 1536x1024 wide TRANSPARENT RGBA PNG sprite sheet. Keep exactly the same three figurines in the SAME ORDER, sizes, pose, layout, horizontal spacing, eye shapes, engraved lines, headgear silhouettes, ear shapes, facial expressions, pedestals, shading style, and base alignment as the reference. No redesign. Preserve the entire silhouette of each piece and the empty transparent air between all three figures. \n\nRepaint ALL the vanilla ivory surfaces of all three figurines, including cat fur, hats, pedestals and base disks, in rich deep roasted cocoa brown with visible warm chestnut highlights and espresso edge shadows. The dark side should look clearly dark brown from a distance yet still adorable. Keep small peach cheek blushes, pink inner ears, dark eyes with clear white catchlights, a small light caramel muzzle and thin gold bands on the bases. Retain all honey-gold decoration as gold and any small existing colored gem unchanged. A restrained warm rim highlight makes the dark shapes read against a wood board. Keep the hand-painted toy depth and crisp clean contours. The cross-topped KING, coronet QUEEN and diagonally slotted BISHOP must all remain distinct. Background fully transparent. No flat fill background, board, checker pattern, ground, cast shadow, glow, halo, lettering, logo, numbers, grid, additional pieces or props.",
+          "editTargetId": "chibi-chess-cat-ivory-royal-v1",
+          "promptSha256": "5e0337cd0650e147c2e7812d4de49f3bd1aa640f0846aee6b7bc9f4be6592ba4",
+          "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1917248,
+          "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1",
+          "recordedAt": "2026-12-29T10:22:02+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:21:22+08:00",
+            "resultObservedAt": "2026-12-29T10:22:01+08:00"
+          },
+          "sourceFile": "exec-7d07f136-e89d-47d4-bbea-91485a5a117d.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.47595469156901044,
+            "visibleAlphaBounds": [
+              42,
+              15,
+              1476,
+              1008
+            ]
+          },
+          "editReference": {
+            "assetId": "chibi-chess-cat-ivory-royal-v1",
+            "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb",
+            "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png"
+          }
+        },
+        {
+          "id": "chibi-chess-cat-cocoa-guard-v1",
+          "label": "猫咪国际象棋 · 可可棕方马、车、兵",
+          "group": "library",
+          "styleId": "chibi-fantasy",
+          "categoryId": "interface",
+          "pieceKeys": [
+            "bN",
+            "bR",
+            "bP"
+          ],
+          "benchmarkId": null,
+          "promptVersion": "chibi-chess-cat-cocoa-guard-v1",
+          "requestedSize": [
+            1536,
+            1024
+          ],
+          "transparentBackground": true,
+          "prompt": "Use case: style-transfer. Image 1 is the exact edit target and design master of these three original cat chessmen. Make ONLY a team colorway change, giving the opposing dark team of this mobile chess game. Return a single 1536x1024 wide TRANSPARENT RGBA PNG sprite sheet. Keep exactly the same three figurines in the SAME ORDER, sizes, pose, layout, horizontal spacing, eye shapes, engraved lines, headgear silhouettes, ear shapes, facial expressions, pedestals, shading style, and base alignment as the reference. No redesign. Preserve the entire silhouette of each piece and the empty transparent air between all three figures. \n\nRepaint ALL the vanilla ivory surfaces of all three figurines, including cat fur, hats, pedestals and base disks, in rich deep roasted cocoa brown with visible warm chestnut highlights and espresso edge shadows. The dark side should look clearly dark brown from a distance yet still adorable. Keep small peach cheek blushes, pink inner ears, dark eyes with clear white catchlights, a small light caramel muzzle and thin gold bands on the bases. Retain all honey-gold decoration as gold and any small existing colored gem unchanged. A restrained warm rim highlight makes the dark shapes read against a wood board. Keep the hand-painted toy depth and crisp clean contours. The horse-shaped KNIGHT, castle ROOK and bare-headed PAWN must all remain distinct. Background fully transparent. No flat fill background, board, checker pattern, ground, cast shadow, glow, halo, lettering, logo, numbers, grid, additional pieces or props.",
+          "editTargetId": "chibi-chess-cat-ivory-guard-v1",
+          "promptSha256": "d0f7257590aa0a27702dcdef27104b25952c41dcd9313c304e670e65118a0799",
+          "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "model": "unreported",
+          "randomSeed": null,
+          "bytes": 1759922,
+          "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f",
+          "recordedAt": "2026-12-29T10:22:37+08:00",
+          "generationWindow": {
+            "startedAt": "2026-12-29T10:22:07+08:00",
+            "resultObservedAt": "2026-12-29T10:22:36+08:00"
+          },
+          "sourceFile": "exec-3c57e69c-755c-4bb3-9f24-c8179d68f3ba.png",
+          "validation": {
+            "decoded": true,
+            "sizeVerified": true,
+            "fileHashVerified": true,
+            "promptHashVerified": true,
+            "originalBytesPreserved": true,
+            "pngMode": "RGBA",
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixelRatio": 0.5773436228434244,
+            "visibleAlphaBounds": [
+              53,
+              88,
+              1460,
+              942
+            ]
+          },
+          "editReference": {
+            "assetId": "chibi-chess-cat-ivory-guard-v1",
+            "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f",
+            "path": "assets/daily/2026/12/29/20261229-101953-chess-cats/library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png"
+          }
+        }
+      ],
+      "evaluation": [
+        {
+          "assetId": "chibi-chess-cat-ivory-royal-v1",
+          "type": "library-review",
+          "observations": [
+            "三枚猫棋依次用金十字、蓝宝石王冠、斜槽象帽区分，白王最高。三座底边齐平，十字顶端离上边约 16 像素。",
+            "缩到手机棋格时，主要靠冠饰和帽形识别。金色细线与奶油白的反差较低。"
+          ],
+          "visualValidation": {
+            "columns": 3,
+            "rows": 1,
+            "visibleBounds": [
+              [
+                44,
+                16,
+                468,
+                1009
+              ],
+              [
+                553,
+                190,
+                988,
+                1009
+              ],
+              [
+                1073,
+                203,
+                1476,
+                1009
+              ]
+            ],
+            "threshold": 8,
+            "zeroAlphaPixels": 760122,
+            "edgeAlphaMax": 1,
+            "maxAlphaAtEqualThirds": [
+              0,
+              0
+            ],
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0,
+            "horizontalGuttersPx": [
+              85,
+              85
+            ],
+            "gridOrder": [
+              "wK",
+              "wQ",
+              "wB"
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "visibleBoundsOrder": "left,top,rightExclusive,bottomExclusive",
+            "observed": "3 separate pieces, complete contours, no visible text or watermark",
+            "equalThirdsSafe": true,
+            "layoutFile": "assets/daily/2026/12/29/20261229-101953-chess-cats/layout.json"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-ivory-guard-v1",
+          "type": "library-review",
+          "observations": [
+            "马为左向马头头盔，猫脸从头盔内露出。车顶有三个方形垛口，兵只有小卷毛。底座齐平。",
+            "按三等分取图会切掉白马部分鬃毛，实际轮廓越过第一条分界线 24 像素，应按 layout.json 读取。"
+          ],
+          "visualValidation": {
+            "columns": 3,
+            "rows": 1,
+            "visibleBounds": [
+              [
+                53,
+                88,
+                536,
+                941
+              ],
+              [
+                595,
+                253,
+                1005,
+                941
+              ],
+              [
+                1099,
+                425,
+                1459,
+                941
+              ]
+            ],
+            "threshold": 8,
+            "zeroAlphaPixels": 911710,
+            "edgeAlphaMax": 1,
+            "maxAlphaAtEqualThirds": [
+              253,
+              0
+            ],
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0,
+            "horizontalGuttersPx": [
+              59,
+              94
+            ],
+            "gridOrder": [
+              "wN",
+              "wR",
+              "wP"
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "visibleBoundsOrder": "left,top,rightExclusive,bottomExclusive",
+            "observed": "3 separate pieces, complete contours, no visible text or watermark",
+            "equalThirdsSafe": false,
+            "layoutFile": "assets/daily/2026/12/29/20261229-101953-chess-cats/layout.json"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-cocoa-royal-v1",
+          "type": "library-review",
+          "observations": [
+            "可可棕方王、后、象的帽饰与白方相对应。猫脸新增浅焦糖口鼻，深色眼睛在小尺寸下与毛色反差较小。",
+            "外形与白方接近，局部边界有几像素差异，已单独测量。金十字完整，顶端余量约 15 像素。"
+          ],
+          "visualValidation": {
+            "columns": 3,
+            "rows": 1,
+            "visibleBounds": [
+              [
+                42,
+                15,
+                470,
+                1008
+              ],
+              [
+                553,
+                187,
+                988,
+                1008
+              ],
+              [
+                1073,
+                200,
+                1476,
+                1008
+              ]
+            ],
+            "threshold": 8,
+            "zeroAlphaPixels": 748612,
+            "edgeAlphaMax": 1,
+            "maxAlphaAtEqualThirds": [
+              0,
+              0
+            ],
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0,
+            "horizontalGuttersPx": [
+              83,
+              85
+            ],
+            "gridOrder": [
+              "bK",
+              "bQ",
+              "bB"
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "visibleBoundsOrder": "left,top,rightExclusive,bottomExclusive",
+            "observed": "3 separate pieces, complete contours, no visible text or watermark",
+            "equalThirdsSafe": true,
+            "layoutFile": "assets/daily/2026/12/29/20261229-101953-chess-cats/layout.json"
+          }
+        },
+        {
+          "assetId": "chibi-chess-cat-cocoa-guard-v1",
+          "type": "library-review",
+          "observations": [
+            "可可棕方的马头罩、城垛和兵的双耳均完整。车和兵眼睛周围色调偏深，浅色脸颊在暮蓝底上仍可辨。",
+            "棕马外轮廓越过第一条三等分线 26 像素。车和兵的底边比马约高 1 像素，展示时已对齐。"
+          ],
+          "visualValidation": {
+            "columns": 3,
+            "rows": 1,
+            "visibleBounds": [
+              [
+                53,
+                88,
+                538,
+                942
+              ],
+              [
+                595,
+                253,
+                1005,
+                941
+              ],
+              [
+                1097,
+                425,
+                1460,
+                941
+              ]
+            ],
+            "threshold": 8,
+            "zeroAlphaPixels": 908083,
+            "edgeAlphaMax": 1,
+            "maxAlphaAtEqualThirds": [
+              253,
+              0
+            ],
+            "framePaddingPx": 8,
+            "remainingPixelsAboveThreshold": 0,
+            "horizontalGuttersPx": [
+              57,
+              92
+            ],
+            "gridOrder": [
+              "bN",
+              "bR",
+              "bP"
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "visibleBoundsOrder": "left,top,rightExclusive,bottomExclusive",
+            "observed": "3 separate pieces, complete contours, no visible text or watermark",
+            "equalThirdsSafe": false,
+            "layoutFile": "assets/daily/2026/12/29/20261229-101953-chess-cats/layout.json"
+          }
+        }
+      ],
+      "notes": [
+        "本次手动追加两方各六种猫咪国际象棋棋子，按四份原始图集归档，独立于每日定时批次。",
+        "白方两张为全新设计，棕方分别以对应白方图集为改色参考。按棋盘界面用途归入界面参考。",
+        "棋子取图以图集左上角为原点，在 alpha 大于 8 的主体外各留 8 像素。两张马车兵图集均无法沿三等分线安全取图。",
+        "四张原始 PNG 均为 1536 × 1024。画布边缘有少量 alpha 为 1 的像素，保留原图。棕方是内置工具参考白方原图重新生成的改色版本，不能直接共用白方取图坐标。",
+        "index.html 可离线查看开局摆放。Chrome 离线测试覆盖 320、390、1190 像素三种窗口宽度及两种朝向，未在微信小程序实机测试。"
+      ],
+      "authorization": {
+        "type": "explicit-manual-addition",
+        "request": "继续生成一些Q版棋类游戏素材",
+        "plannedAdditionalCalls": 4,
+        "callsAlreadyToday": 12
+      },
+      "validation": {
+        "successfulDecodedAssets": 4,
+        "attempts": 4,
+        "originalFilesPreserved": true,
+        "styleArchiveVerified": true,
+        "newStyleId": "chibi-fantasy",
+        "noResampling": true,
+        "reviewedAt": "2026-12-29T10:25:15+08:00",
+        "historyPageVerified": true,
+        "historyVerificationMethod": "HTTP data and unchanged history page source",
+        "browserVisualVerification": true,
+        "browserScope": "Offline batch preview in Chrome. Standard opening, 12 piece keys, 3 themes, flip, source coordinates. No WeChat device test.",
+        "previousRunsUnchanged": true,
+        "localDateTotalToolCalls": 16,
+        "scheduledCallsToday": 4,
+        "priorManualCallsToday": 8,
+        "manualCallsThisRun": 4
+      },
+      "completedAt": "2026-12-29T10:25:15+08:00"
     }
   ]
 }

@@ -248,6 +248,10 @@
     "chibi-chess-opening-knights-v1": "feedback",
     "chibi-chess-turn-bishop-v1": "feedback",
     "chibi-chess-check-king-v1": "feedback",
-    "chibi-chess-timeout-clock-v1": "feedback"
+    "chibi-chess-timeout-clock-v1": "feedback",
+    "chibi-chess-cat-ivory-royal-v1": "interface",
+    "chibi-chess-cat-ivory-guard-v1": "interface",
+    "chibi-chess-cat-cocoa-royal-v1": "interface",
+    "chibi-chess-cat-cocoa-guard-v1": "interface"
   }
 }

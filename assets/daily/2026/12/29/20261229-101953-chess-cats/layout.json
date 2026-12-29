@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261229-101953-chess-cats",
+  "styleId": "chibi-fantasy",
+  "cell": [
+    96,
+    96
+  ],
+  "units": "pixels",
+  "origin": "top-left",
+  "rectOrder": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "sourceRoot": "relative to layout.json",
+  "items": {
+    "wK": {
+      "label": "奶油白 · 王",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        36,
+        8,
+        440,
+        1009
+      ],
+      "dest": [
+        28.73,
+        4.31,
+        38.11,
+        87.39
+      ],
+      "assetId": "chibi-chess-cat-ivory-royal-v1",
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wQ": {
+      "label": "奶油白 · 后",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        545,
+        182,
+        451,
+        835
+      ],
+      "dest": [
+        26.32,
+        10.22,
+        44.05,
+        81.56
+      ],
+      "assetId": "chibi-chess-cat-ivory-royal-v1",
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wB": {
+      "label": "奶油白 · 象",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-royal-v1.png",
+      "frame": [
+        1065,
+        195,
+        419,
+        822
+      ],
+      "dest": [
+        28.34,
+        14.25,
+        39.51,
+        77.51
+      ],
+      "assetId": "chibi-chess-cat-ivory-royal-v1",
+      "sha256": "a4bc9c7e115d6664c203e6fb938ebac8a4731849604768d978c01aea1f68d5cb"
+    },
+    "wN": {
+      "label": "奶油白 · 马",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        45,
+        80,
+        499,
+        869
+      ],
+      "dest": [
+        27.73,
+        14.29,
+        44.46,
+        77.43
+      ],
+      "assetId": "chibi-chess-cat-ivory-guard-v1",
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "wR": {
+      "label": "奶油白 · 车",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        587,
+        245,
+        426,
+        704
+      ],
+      "dest": [
+        26.79,
+        20.19,
+        43.34,
+        71.63
+      ],
+      "assetId": "chibi-chess-cat-ivory-guard-v1",
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "wP": {
+      "label": "奶油白 · 兵",
+      "source": "library/chibi-fantasy/chibi-chess-cat-ivory-guard-v1.png",
+      "frame": [
+        1091,
+        417,
+        376,
+        532
+      ],
+      "dest": [
+        26.87,
+        32.1,
+        42.26,
+        59.8
+      ],
+      "assetId": "chibi-chess-cat-ivory-guard-v1",
+      "sha256": "7a34f54828cac12f09e89e25de7139df9efd0db9ec3d3dca26672560ba99031f"
+    },
+    "bK": {
+      "label": "可可棕 · 王",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        34,
+        7,
+        444,
+        1009
+      ],
+      "dest": [
+        28.73,
+        4.31,
+        38.45,
+        87.39
+      ],
+      "assetId": "chibi-chess-cat-cocoa-royal-v1",
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bQ": {
+      "label": "可可棕 · 后",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        545,
+        179,
+        451,
+        837
+      ],
+      "dest": [
+        26.27,
+        10.22,
+        43.95,
+        81.56
+      ],
+      "assetId": "chibi-chess-cat-cocoa-royal-v1",
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bB": {
+      "label": "可可棕 · 象",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-royal-v1.png",
+      "frame": [
+        1065,
+        192,
+        419,
+        824
+      ],
+      "dest": [
+        28.34,
+        14.25,
+        39.41,
+        77.5
+      ],
+      "assetId": "chibi-chess-cat-cocoa-royal-v1",
+      "sha256": "dbc85da493c28088e2ba71db128f0eafd118b7887ecb83f8437293f34117d8f1"
+    },
+    "bN": {
+      "label": "可可棕 · 马",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        45,
+        80,
+        501,
+        870
+      ],
+      "dest": [
+        27.8,
+        14.29,
+        44.59,
+        77.42
+      ],
+      "assetId": "chibi-chess-cat-cocoa-guard-v1",
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    },
+    "bR": {
+      "label": "可可棕 · 车",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        587,
+        245,
+        426,
+        704
+      ],
+      "dest": [
+        26.84,
+        20.19,
+        43.34,
+        71.63
+      ],
+      "assetId": "chibi-chess-cat-cocoa-guard-v1",
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    },
+    "bP": {
+      "label": "可可棕 · 兵",
+      "source": "library/chibi-fantasy/chibi-chess-cat-cocoa-guard-v1.png",
+      "frame": [
+        1089,
+        417,
+        379,
+        532
+      ],
+      "dest": [
+        26.7,
+        32.1,
+        42.6,
+        59.8
+      ],
+      "assetId": "chibi-chess-cat-cocoa-guard-v1",
+      "sha256": "8b64f81100242b41ffa1b4f289fcc50431c5f106ab04d7325b516904f62ac95f"
+    }
+  }
+}
