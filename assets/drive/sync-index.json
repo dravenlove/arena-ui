@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "lastSyncedAt": "2026-12-30T04:42:12+08:00",
+  "lastSyncedAt": "2026-12-31T04:40:31+08:00",
   "archiveBatches": [
     {
       "runId": "20261024-initial-session",
@@ -1438,6 +1438,25 @@
       "remoteSizeVerified": true,
       "remoteParentVerified": true,
       "remoteChecksum": "0712fa4c7b34b0bae592b85ac5a7d87e745d78a39c1f4efbcdd01e6eda7af708",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "runId": "20261231-043430",
+      "date": "2026-12-31",
+      "assetCount": 4,
+      "sourceManifestSha256": "e2475eb697a9df7f730af3173f962871962c390e571fa1ec00605abd41e01772",
+      "fileName": "2026-12-31__20261231-043430__scheduled.zip",
+      "bytes": 4986136,
+      "sha256": "a28c22f2dce9a58fea66332563c9bab484054d1c6dbeaf930747115f375f680b",
+      "md5": "c59e5e3b55aea69a5b2e1e3bc10b884d",
+      "driveFileId": "1xuEC21F4_gsVroHe9TOUHhkG7RD58JT3",
+      "driveUrl": "https://drive.google.com/file/d/1xuEC21F4_gsVroHe9TOUHhkG7RD58JT3/view?usp=drivesdk",
+      "parentFolderId": "1qnJT4mEbFlyL3UXvt3Wx-kZELg5rEm63",
+      "uploadedAt": "2026-12-30T20:39:52.493Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "a28c22f2dce9a58fea66332563c9bab484054d1c6dbeaf930747115f375f680b",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
     }
@@ -4226,6 +4245,74 @@
       "remoteChecksum": "7f33e7b8f312dae535eddadb3f8c3e63a9bb06c043c235c6b93514c8cc1cf354",
       "remoteChecksumAlgorithm": "sha256",
       "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "ui-kit-board-v1",
+      "runId": "20261231-043430",
+      "styleId": "dark-metal",
+      "categoryId": "interface",
+      "sha256": "13204302bea3beeda02483bd282c0b8d3346080f5b045c5120b5eca52f44510f",
+      "driveFileId": "1fnF_Y7Ak9lhQcs-uWJGqtJNXAHpqdse9",
+      "driveUrl": "https://drive.google.com/file/d/1fnF_Y7Ak9lhQcs-uWJGqtJNXAHpqdse9/view?usp=drivesdk",
+      "bytes": 1640096,
+      "parentFolderId": "11gfL1XbDwOAR0g6GlVvDjKsyD7MMLkcv",
+      "uploadedAt": "2026-12-30T20:39:55.531Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "13204302bea3beeda02483bd282c0b8d3346080f5b045c5120b5eca52f44510f",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "equipment-atlas-v1",
+      "runId": "20261231-043430",
+      "styleId": "dark-metal",
+      "categoryId": "equipment",
+      "sha256": "fe3ac40ccc1e5dc86cb846ec4775d18ec18d512788eb6ab25f85b68ba7554ab2",
+      "driveFileId": "14X58BdX0vKhbtMrD6_2F9b7hjcU_kC6f",
+      "driveUrl": "https://drive.google.com/file/d/14X58BdX0vKhbtMrD6_2F9b7hjcU_kC6f/view?usp=drivesdk",
+      "bytes": 1493291,
+      "parentFolderId": "11gfL1XbDwOAR0g6GlVvDjKsyD7MMLkcv",
+      "uploadedAt": "2026-12-30T20:39:46.638Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "fe3ac40ccc1e5dc86cb846ec4775d18ec18d512788eb6ab25f85b68ba7554ab2",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-cat-chess-gambit-weapons-v1",
+      "runId": "20261231-043430",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "sha256": "fe77693511f7b17dba423a55ea4ff25b96de0a327eb04e7d0504515fe07e5c39",
+      "driveFileId": "1ESmiaDMsDXVwC0RRrtouPbeW9RhkFFcg",
+      "driveUrl": "https://drive.google.com/file/d/1ESmiaDMsDXVwC0RRrtouPbeW9RhkFFcg/view?usp=drivesdk",
+      "bytes": 1190642,
+      "parentFolderId": "1ogFvHWjUf5bO5-8RXQHK9JtzUxr79WTE",
+      "uploadedAt": "2026-12-30T20:40:04.212Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "fe77693511f7b17dba423a55ea4ff25b96de0a327eb04e7d0504515fe07e5c39",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
+    },
+    {
+      "assetId": "chibi-cat-chess-castle-armor-v1",
+      "runId": "20261231-043430",
+      "styleId": "chibi-fantasy",
+      "categoryId": "equipment",
+      "sha256": "98a5881c616c9f95ff7be257837b4868f22ea0d6b4011d83bdaecc367c82510b",
+      "driveFileId": "1_LTGuORh8b7n0-2rF_Ja6MLxJzGBCCxb",
+      "driveUrl": "https://drive.google.com/file/d/1_LTGuORh8b7n0-2rF_Ja6MLxJzGBCCxb/view?usp=drivesdk",
+      "bytes": 1220164,
+      "parentFolderId": "1ogFvHWjUf5bO5-8RXQHK9JtzUxr79WTE",
+      "uploadedAt": "2026-12-30T20:40:00.484Z",
+      "remoteSizeVerified": true,
+      "remoteParentVerified": true,
+      "remoteChecksum": "98a5881c616c9f95ff7be257837b4868f22ea0d6b4011d83bdaecc367c82510b",
+      "remoteChecksumAlgorithm": "sha256",
+      "remoteChecksumVerified": true
     }
   ],
   "verification": "Local SHA-256 and ZIP readback; remote metadata size and parent checked; remote checksum unreported",
@@ -5512,6 +5599,31 @@
           "remoteSizeVerified": true,
           "remoteParentVerified": true,
           "remoteChecksum": "afd708fd6caaa758fb241541a81e8c124f5cd6652dd6d2c8014a577d9e9dcf3d",
+          "remoteChecksumAlgorithm": "sha256",
+          "remoteChecksumVerified": true
+        }
+      ]
+    },
+    {
+      "runId": "20261231-043430",
+      "folderId": "1l4tW-FhBvVDQ1U1kXlzt-ZP3nG-gQtj2",
+      "folderUrl": "https://drive.google.com/drive/folders/1l4tW-FhBvVDQ1U1kXlzt-ZP3nG-gQtj2",
+      "styleFolders": {
+        "dark-metal": "11gfL1XbDwOAR0g6GlVvDjKsyD7MMLkcv",
+        "chibi-fantasy": "1ogFvHWjUf5bO5-8RXQHK9JtzUxr79WTE"
+      },
+      "records": [
+        {
+          "name": "manifest.json",
+          "sha256": "e2475eb697a9df7f730af3173f962871962c390e571fa1ec00605abd41e01772",
+          "driveFileId": "17zZZ1NDAnaNcPYQ40xvW6A9zesJl8iSK",
+          "driveUrl": "https://drive.google.com/file/d/17zZZ1NDAnaNcPYQ40xvW6A9zesJl8iSK/view?usp=drivesdk",
+          "bytes": 66148,
+          "parentFolderId": "1l4tW-FhBvVDQ1U1kXlzt-ZP3nG-gQtj2",
+          "uploadedAt": "2026-12-30T20:40:07.248Z",
+          "remoteSizeVerified": true,
+          "remoteParentVerified": true,
+          "remoteChecksum": "e2475eb697a9df7f730af3173f962871962c390e571fa1ec00605abd41e01772",
           "remoteChecksumAlgorithm": "sha256",
           "remoteChecksumVerified": true
         }

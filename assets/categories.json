@@ -286,6 +286,8 @@
     "chibi-chess-cat-room-duel-v1": "interface",
     "chibi-chess-cat-room-watch-v1": "interface",
     "chibi-cat-chess-modes-v1": "navigation",
-    "chibi-cat-chess-room-tools-v1": "navigation"
+    "chibi-cat-chess-room-tools-v1": "navigation",
+    "chibi-cat-chess-gambit-weapons-v1": "equipment",
+    "chibi-cat-chess-castle-armor-v1": "equipment"
   }
 }
