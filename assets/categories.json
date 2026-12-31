@@ -288,6 +288,8 @@
     "chibi-cat-chess-modes-v1": "navigation",
     "chibi-cat-chess-room-tools-v1": "navigation",
     "chibi-cat-chess-gambit-weapons-v1": "equipment",
-    "chibi-cat-chess-castle-armor-v1": "equipment"
+    "chibi-cat-chess-castle-armor-v1": "equipment",
+    "chibi-cat-chess-tactical-strikes-v1": "abilities",
+    "chibi-cat-chess-team-support-v1": "abilities"
   }
 }
