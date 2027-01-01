@@ -16,7 +16,7 @@
       "fileName": "素材总索引.json",
       "fileId": "1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX",
       "url": "https://drive.google.com/file/d/1jA2txxR2P1jCfsN3Avi9N5shbBjhszoX/view?usp=drivesdk",
-      "size": 3887305
+      "size": 3974821
     },
     {
       "path": "assets/styles.json",
@@ -30,7 +30,7 @@
       "fileName": "用途分类.json",
       "fileId": "14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl",
       "url": "https://drive.google.com/file/d/14BPDieJr5rz62cVyZFPJ-nBj-wPyIWXl/view?usp=drivesdk",
-      "size": 12590
+      "size": 12705
     },
     {
       "path": "assets/daily/config.json",
@@ -44,7 +44,7 @@
       "fileName": "Drive同步清单.json",
       "fileId": "1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz",
       "url": "https://drive.google.com/file/d/1FWGCNwqWNAyEDX0ubpuiUYG3bbdIk9xz/view?usp=drivesdk",
-      "size": 268665
+      "size": 273929
     },
     {
       "path": "docs/GOOGLE_DRIVE_SYNC.md",
@@ -83,12 +83,12 @@
     }
   ],
   "todayFolders": {
-    "runId": "20270101-043359",
-    "folderId": "1uFArmmZQXSwaZC6fx-ZMsRa4jxQSyiFR",
+    "runId": "20270102-043122",
+    "folderId": "1LkGSVLxkz3O_eyICuDyHx_K6R7vw1u5N",
     "styleFolders": {
-      "dark-metal": "1SF9-hfZHeczFolFD9MRtFzuB5QsLzuDx",
-      "chibi-fantasy": "1dwMRj7u8yU_CSxMrX2W6fdab3I6w56hL"
+      "dark-metal": "1s_OFCkIgNxwZWA-lBExD9L7oIOfkV6ak",
+      "chibi-fantasy": "1WGEV1aKF9jXDDR2U_mCAzmB7roSJGZRm"
     },
-    "manifestFileId": "1QJJDqoEH3dmWBMWM0KgRy76L1mjHxnQd"
+    "manifestFileId": "1pAqlB7MsvLES9uiQqeJwKA89B2WPMhGj"
   }
 }

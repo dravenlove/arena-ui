@@ -290,6 +290,8 @@
     "chibi-cat-chess-gambit-weapons-v1": "equipment",
     "chibi-cat-chess-castle-armor-v1": "equipment",
     "chibi-cat-chess-tactical-strikes-v1": "abilities",
-    "chibi-cat-chess-team-support-v1": "abilities"
+    "chibi-cat-chess-team-support-v1": "abilities",
+    "chibi-cat-chess-season-materials-v1": "progression",
+    "chibi-cat-chess-season-chests-v1": "progression"
   }
 }
